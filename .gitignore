@@ -1,0 +1,66 @@
+# ---- OS / 编辑器 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+~$*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- 原始日志 / 本机数据 ----
+# 原始测量日志与仪器导出文件默认不入库；摘要写 logs/共享_*.md
+logs/*
+!logs/README.md
+!logs/共享_*.md
+
+# ---- 临时文件 ----
+tmp/
+temp/
+*.tmp
+*.bak
+*.autosave
+*.autosave.*
+*_autosave*
+参考资料/临时解析文件/
+
+# ---- EDA / 仿真缓存 ----
+# 保留 EDA 工程源文件（.epro / .epro2 等），忽略自动保存、备份与导出缓存
+*.bak.*
+*.history/
+*_backup/
+*.~*
+*.lck
+*.lock
+*.log
+!logs/共享_*.md
+
+# ---- 大文件 / 外部存储 ----
+# 超过 20MB 的文件不要直接入库；用 Release / 外部存储，仓库只放摘要或链接
+*.mp4
+*.mov
+*.avi
+*.iso
+*.exe
+*.msi
+*.dmg
+
+# ---- 明确保留 ----
+!README.md
+!AGENTS.md
+!.gitignore
+!.gitattributes
+!.editorconfig
