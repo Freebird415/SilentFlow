@@ -45,7 +45,7 @@
 | 项 | 状态（2026-11-15） |
 |---|---|
 | 仓库骨架 | ✅ 已建立（docs / hardware / test / tools / 项目记录 / 计划和任务 / 参考资料 / 交付 / logs） |
-| GitHub 私有仓库 | ✅ 已创建 [`Freebird415/SilentFlow`](https://github.com/Freebird415/SilentFlow)（private） |
+| GitHub 私有仓库 | ✅ 已创建并推送 `main` [`Freebird415/SilentFlow`](https://github.com/Freebird415/SilentFlow)（private） |
 | 赛题原文 | ✅ 已转写入库，原始链接见参考资料 |
 | 报名 | ⬜ 进行中；用户口述“距报名结束约两周”（约 2026-11-29，**以官方通知为准**） |
 | 分工 | ⬜ 待定（李沛阳、王政淋） |
@@ -122,7 +122,7 @@ python tools/check_repo.py --strict
 
 ## 仓库与协作
 
-- **GitHub**：私有仓库 [`Freebird415/SilentFlow`](https://github.com/Freebird415/SilentFlow)（已创建；本地提交后推送）。
+- **GitHub**：私有仓库 [`Freebird415/SilentFlow`](https://github.com/Freebird415/SilentFlow)（已创建并推送 `main`）。
 - **提交信息**：`类型: 内容`，类型用 `feat` / `fix` / `docs` / `hw` / `test` / `chore`。
 - **不提交**：原始测量日志、仪器安装包、EDA 自动保存/缓存、构建产物、密钥与个人信息。
 - **数据与结论**：仿真 ≠ 实测；单次 ≠ 稳定；推断必须标“证据指向 / 疑似 / 待验证”。
