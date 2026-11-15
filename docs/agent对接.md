@@ -15,7 +15,7 @@
 再跑 git status / git log --oneline -5 / git remote -v。
 这是 2026 芯生杯电源赛道 SilentFlow（无澜）：MP4420A，12V DC → 5V/1A。
 当前是仓库骨架阶段，不要假设已有原理图/PCB/仿真；先核对现有文件，再按我的当前请求做事。
-不要自动 commit / push。
+到可回滚检查点自动 commit（消息注明 [自动提交] + 当前进度）；push 先问我。
 ```
 
 Reasonix 也一样：**以仓库文件和当前请求为准，不要依赖上一轮对话/记忆**。
@@ -185,7 +185,7 @@ grep -RIn --exclude-dir=.git -E "TODO|FIXME|XXX" .
 9. **不要提交 `.reasonix/` 等 agent 私有目录**：`.gitignore` 已覆盖；新工具目录先加 ignore，再提交。
 10. **Windows 脚本/Git 陷阱**：`.bat` 编码/换行、`.gitignore` 只对未跟踪文件生效、`filter-repo` 会删 remote 等，见 `docs/工具链与环境.md` §6。
 11. **不要在未确认 `git status` 的情况下 `git add -A`**：可能把临时文件/大文件带进去。
-12. **不要自动 `commit` / `push`**：用户明确说“提交/推送”才做；push 被拒不用 `--force`。
+12. **自动 `commit`、`push` 需确认**：到可回滚检查点自动 commit（注明 `[自动提交]` + 当前进度）；push 前问用户；push 被拒不用 `--force`。
 
 ---
 
