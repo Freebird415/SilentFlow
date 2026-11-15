@@ -50,6 +50,7 @@ FORBIDDEN_TRACKED = [
 ]
 BUILD_ARTIFACT = [
     re.compile(r"(^|/)(build|dist|__pycache__|\.venv|venv)/"),
+    re.compile(r"(^|/)(\.reasonix|\.codebuddy|\.cursor|\.claude)/"),
     re.compile(r"\.(pyc|pyo|o|obj|bin|hex|elf|map)$"),
     re.compile(r"(^|/)(Thumbs\.db|desktop\.ini|\.DS_Store)$"),
     re.compile(r"(^|/)~\$"),
@@ -62,6 +63,9 @@ REQUIRED = [
     ".gitignore",
     ".gitattributes",
     ".editorconfig",
+    "拉取.bat",
+    "提交.bat",
+    "工具箱.bat",
     "docs/README.md",
     "docs/agent对接.md",
     "docs/技术约定.md",
@@ -238,6 +242,9 @@ def check_encoding() -> list[str]:
     errors: list[str] = []
     for path in iter_files():
         if path.suffix.lower() not in TEXT_EXTS:
+            continue
+        # Windows 批处理按约定使用 GBK，不参与 UTF-8 编码检查
+        if path.suffix.lower() in {".bat", ".ps1"}:
             continue
         try:
             path.read_text(encoding="utf-8")

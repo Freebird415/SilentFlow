@@ -4,6 +4,10 @@ desktop.ini
 .DS_Store
 .vscode/
 .idea/
+.reasonix/
+.codebuddy/
+.cursor/
+.claude/
 *.swp
 *.swo
 *~
