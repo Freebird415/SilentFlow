@@ -28,6 +28,16 @@ python tools/check_repo.py --strict
 
 退出码：`0` 无 error；`1` 有问题；`2` 无法运行。`--strict` 时 warning 也算失败。
 
+## Windows 一键脚本
+
+| 脚本 | 用途 |
+|---|---|
+| `拉取.bat` | 开工前与 GitHub 私有仓同步；有本地未提交改动会先警告 |
+| `提交.bat` | 先跑仓库自检 → 选提交类型 → commit → push；失败会提示 |
+| `工具箱.bat` | 菜单：自检 / 单元测试 / git 状态 / 打开文档 / GitHub |
+
+> 三个脚本按约定为 **GBK 编码 + CRLF**；`tools/tests/test_bat_scripts.py` 会校验。改动后不要用 UTF-8 另存。
+
 ## 计划中的工具（按需添加）
 
 | 工具 | 用途 | 触发条件 |

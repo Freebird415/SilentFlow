@@ -36,7 +36,7 @@ Reasonix 也一样：**以仓库文件和当前请求为准，不要依赖上一
 | 设计文件 | ❌ 无原理图、无 PCB、无 BOM、无仿真工程 |
 | 测试数据 | ❌ 无 |
 | 报告 / 开源 | ❌ 无 |
-| 当前可运行的工具 | `python tools/check_repo.py`、`python hardware/设计计算/divider.py` |
+| 当前可运行的工具 | `python tools/check_repo.py`、`python hardware/设计计算/divider.py`；Windows 一键脚本 `拉取.bat` / `提交.bat` / `工具箱.bat` |
 
 > 当前最容易被误当成事实的东西：**目标指标**（±0.5%、效率、温升）只是赛题要求，不是已经达到的结果。
 
