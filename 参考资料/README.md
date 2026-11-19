@@ -3,7 +3,7 @@
 > 放赛题、datasheet、EVB、官方链接与外部资料索引。
 > **原文件只读**；解析产物放 `临时解析文件/`（不入库，`.gitignore` 已忽略）。
 >
-> 最后更新：2026-11-19 · v1.1（补 MP4420A datasheet、官方 PPT、宣讲会纪要）
+> 最后更新：2026-11-19 · v1.2（补低噪声布局经验参考）
 
 ---
 
@@ -28,11 +28,14 @@
 | MP4420A datasheet（本地） | [`原文件/MP4420A.pdf`](原文件/MP4420A.pdf) | **设计依据**；Rev. 1.0（2016-04-26），已入库 |
 | MP4420A datasheet（官方） | <https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MP4420A/document_id/1041/> | 官方下载页 |
 | “MPS杯”赛题解析 PPT（本地） | [`原文件/“MPS杯”基础DC-DC电源设计赛题解析 .pptx`](原文件/“MPS杯”基础DC-DC电源设计赛题解析%20.pptx) | 官方宣讲 PPT：赛程/测试/学习路径 |
+| 低噪声电源布局经验（参考） | [`原文件/低噪声电源布局设计经验.md`](原文件/低噪声电源布局设计经验.md) | B 站 UP 主经验；**boost+LDO 案例，非官方**，只借鉴判断依据 |
 | EV4420A-J-00A 评估板 | <https://www.monolithicpower.com/en/ev4420a-j-00a.html> | 官方 EVB：原理图/BOM/布局参考 |
 | MPSmart v9 | <https://www.monolithicpower.com/en/mpsmart-v9.html> | 仿真工具；待确认 MP4420A 模型 |
 | MPS 官网 | <https://www.monolithicpower.com/en/> | 产品/资料入口 |
 
 > datasheet/EVB 文件下载后放 `原文件/`；在文件名或 README 记录版本/日期。
+
+> 低噪声布局经验是 B 站 UP 主的 **boost + LDO** 案例，非官方；只能借鉴判断依据，不能照抄坐标/数值。详见 `原文件/低噪声电源布局设计经验.md`。
 
 ---
 
