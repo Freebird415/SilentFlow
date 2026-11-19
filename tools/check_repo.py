@@ -26,6 +26,9 @@ SKIP_DIRS = {
     ".cache", ".idea", ".vscode",
 }
 
+# 官方参考资料（datasheet/PPT/手册）允许 5–20MB；仍禁止 >20MB
+OFFICIAL_REF_PREFIX = "参考资料/原文件/"
+
 LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 TEXT_EXTS = {
     ".md", ".py", ".csv", ".json", ".jsonl", ".yml", ".yaml",
@@ -216,7 +219,7 @@ def check_large(tracked: list[str] | None) -> tuple[list[str], list[str]]:
         rel = path.relative_to(ROOT).as_posix()
         if size > 20 * 1024 * 1024:
             errors.append(f"large: {rel}: {size / 1048576:.1f} MB (>20MB)")
-        elif size > 5 * 1024 * 1024:
+        elif size > 5 * 1024 * 1024 and not rel.startswith(OFFICIAL_REF_PREFIX):
             warnings.append(f"large: {rel}: {size / 1048576:.1f} MB (>5MB)")
     return errors, warnings
 

@@ -27,6 +27,11 @@ class TestDivider(unittest.TestCase):
         vout = self.divider.vout_for(100_000, 18_700, 0.79)
         self.assertAlmostEqual(vout, 5.014599, places=5)
 
+    def test_vout_for_meeting_recommendation(self) -> None:
+        # 会议推荐 43k/8.2k；datasheet VFB 0.8V typ
+        vout = self.divider.vout_for(43_000, 8_200, 0.8)
+        self.assertAlmostEqual(vout, 4.995122, places=5)
+
     def test_vout_for_rejects_zero_bottom(self) -> None:
         with self.assertRaises(ValueError):
             self.divider.vout_for(100_000, 0, 0.79)

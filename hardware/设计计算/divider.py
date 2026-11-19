@@ -11,8 +11,11 @@ VOUT = VREF * (1 + RTOP / RBOTTOM)
 
 用法：
     python hardware/设计计算/divider.py
-    python hardware/设计计算/divider.py --vout 5 --vref 0.79 --limit 20
+    python hardware/设计计算/divider.py --vout 5 --vref 0.8 --limit 20
     python hardware/设计计算/divider.py --max-error 0.1 --limit 30
+
+VREF 默认 0.8V（datasheet 内部参考 typ）；datasheet 式(1) 用 0.792V；
+产品页 0.79V 为约值。最终必须结合公差/仿真/实测。
 """
 
 from __future__ import annotations
@@ -65,7 +68,7 @@ def fmt_ohm(value: int) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description="E96 feedback divider candidates (nominal)")
     parser.add_argument("--vout", type=float, default=5.0, help="target output voltage (V)")
-    parser.add_argument("--vref", type=float, default=0.79, help="feedback reference voltage (V)")
+    parser.add_argument("--vref", type=float, default=0.8, help="feedback reference voltage (V; datasheet 0.8V typ, Eq.1 0.792V)")
     parser.add_argument("--min-ohm", type=int, default=1_000, help="minimum resistor value (ohm)")
     parser.add_argument("--max-ohm", type=int, default=1_000_000, help="maximum resistor value (ohm)")
     parser.add_argument("--max-error", type=float, default=0.5, help="max nominal error (%%)")
@@ -94,7 +97,7 @@ def main() -> int:
     rows.sort(key=lambda row: (row[0], row[1] + row[2]))
 
     print(f"target VOUT = {args.vout:.4f} V")
-    print(f"VREF        = {args.vref:.4f} V (verify against datasheet)")
+    print(f"VREF        = {args.vref:.4f} V (datasheet 0.8V typ; Eq.1 0.792V)")
     print(f"ideal RTOP/RBOTTOM = {ideal_ratio:.6f}")
     print(f"range       = {fmt_ohm(args.min_ohm)} .. {fmt_ohm(args.max_ohm)} (E96)")
     print(f"filter      = |nominal error| <= {args.max_error:.3f}%")
