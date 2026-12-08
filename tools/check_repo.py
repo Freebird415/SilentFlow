@@ -93,6 +93,8 @@ REQUIRED = [
     "handoff/绘图注意事项.md",
     "handoff/验收清单.md",
     "handoff/Codex提示词.md",
+    "handoff/v1.0_审核意见.md",
+    "handoff/留言板.md",
     "hardware/schematic/SilentFlow_SCH_v0.1.pdf",
     "hardware/schematic/SilentFlow_SCH_v0.1.png",
     "hardware/pcb/README.md",

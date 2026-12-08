@@ -82,14 +82,14 @@ feedback,R2,1,FB_NODE,feedback bottom,7.68k 0402 C2998097
 feedback,R2,2,GND,feedback bottom,
 feedback,RT,1,FB_NODE,t-type resistor,52.3k 0402 C50670333
 feedback,RT,2,FB,t-type resistor,
-snubber,R_SNUB,1,SW,snubber resistor,2.2R 0402
+snubber,R_SNUB,1,SW,snubber resistor,4.7R 0603 C2907035
 snubber,R_SNUB,2,SNUB,snubber resistor,
 snubber,C_SNUB,1,SNUB,snubber capacitor,220pF 0603
 snubber,C_SNUB,2,GND,snubber capacitor,
 led,R_LED,1,VOUT_LOAD,led resistor,1k 0603 C21190
 led,R_LED,2,LED_A,led resistor,
-led,D_LED,A,LED_A,green led,green 0603
-led,D_LED,K,GND,green led,
+led,D_LED,A,LED_A,red led,red 0603 C90692
+led,D_LED,K,GND,red led,
 output,J3,1,VOUT_LOAD,output terminal positive,5.08mm 2P C8465
 output,J3,2,GND,output terminal ground,
 output,J4,1,VOUT_LOAD,output header positive,2.54mm 2P C2337 cut

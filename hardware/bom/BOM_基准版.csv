@@ -1,7 +1,7 @@
 item,refdes,qty,value,description,mpn,package,rating,tolerance,lcsc,source,notes
 1,U1,3,MP4420AGJ-Z,2A 36V synchronous buck,MP4420AGJ-Z,TSOT23-8,VIN 36V/IOUT 2A,-,C7231688,MPS 申请表,主芯片；单板 1 个；3x 申请
 2,L1,3,10uH,MPL-SE5040-100 10uH 3.6A 56mohm,MPL-SE5040-100,5x5mm,3.6A/56mohm,-,C17692103,MPS 申请表,官方推荐；3x 申请；LCSC 仅参考
-3,L2,3,1uH,1uH 3A <=20mohm output post filter,SRP4020-1R0M,4x4mm,3A/<=20mohm,-,待核对,立创采购,后置 LC；DCR 必须 <=20mohm
+3,L2,3,1uH,1uH 9.6A 13.25mohm output post filter,XAL4020-102MEC,4x4mm,9.6A/13.25mohm,-,C4555951,立创采购,后置 LC；DCR 必须 <=20mohm；WZL v1.0 首选
 4,C22U,8,22uF,22uF 25V X5R 1210,CL32B226KAJNNNE,1210,25V,10%,C309062,立创采购,输入/输出主电容；每板 4 个
 5,C0U1,16,0.1uF,0.1uF 50V X7R 0603,CL10B104KB8NNNC,0603,50V,10%,C1591,立创采购,输入/输出/VCC/BST 共用
 6,C10U,6,10uF,10uF 25V X5R 0805,HGC0805R5106K250NSLJ,0805,25V,10%,C19103847,立创采购,后置 LC 电容
@@ -10,8 +10,8 @@ item,refdes,qty,value,description,mpn,package,rating,tolerance,lcsc,source,notes
 9,R_FB1,20,41.2k,41.2k 1% 0402,0402WGF4122TCE,0402,50V,1%,C26978,立创采购,反馈上臂；筛选/配对
 10,R_FB2,20,7.68k,7.68k 1% 0402,FRC0402F7681TS,0402,50V,1%,C2998097,立创采购,反馈下臂；筛选/配对
 11,R_RT,20,52.3k,52.3k 1% 0402,CQ02WGF5232TCE,0402,50V,1%,C50670333,立创采购,T 型 RT；E96
-12,R_R1P,10,1.91M,1.91M 1% 0402,待核对,0402,50V,1%,待核对,立创采购,R1 并联；把 0.8V 名义拉到 5.000V
-13,R_EN,10,511k,511k 1% 0402,待核对,0402,50V,1%,待核对,立创采购,EN 上分压；UVLO≈10V
+12,R_R1P,10,1.91M,1.91M 1% 0402,RC0402FR-071M91L,0402,50V,1%,C477599,立创采购,R1 并联；把 0.8V 名义拉到 5.000V
+13,R_EN,10,511k,511k 1% 0402,0402WGF5113TCE,0402,50V,1%,C64042,立创采购,EN 上分压；UVLO≈10V
 14,R_100K,20,100k,100k 1% 0402,0402WGF1003TCE,0402,50V,1%,C25741,立创采购,R6 + R_PG
 15,R_GATE,5,10k,10k 1% 0603,RC0603FR-0710KL,0603,50V,1%,C98220,立创采购,反接 P-MOS 栅极
 16,R_SNUB,5,4.7R,4.7ohm 1% 0603,FRC0603F4R70TS,0603,50V,1%,C2907035,立创采购,SW snubber
