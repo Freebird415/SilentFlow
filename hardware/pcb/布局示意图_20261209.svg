@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620">
+  <defs>
+    <style>
+      .board { fill:#0b3d2e; stroke:#111; stroke-width:2; }
+      .core { fill:none; stroke:#e11d48; stroke-width:2.5; stroke-dasharray:8 5; }
+      .part { fill:#e5e7eb; stroke:#111; stroke-width:1.2; }
+      .part-hot { fill:#fca5a5; stroke:#7f1d1d; stroke-width:1.5; }
+      .part-power { fill:#fde68a; stroke:#92400e; stroke-width:1.5; }
+      .part-ic { fill:#93c5fd; stroke:#1e3a8a; stroke-width:1.8; }
+      .part-out { fill:#bbf7d0; stroke:#14532d; stroke-width:1.2; }
+      .label { font: 12px "Microsoft YaHei", Arial, sans-serif; fill:#111; }
+      .label-white { font: 12px "Microsoft YaHei", Arial, sans-serif; fill:#fff; }
+      .small { font: 10px "Microsoft YaHei", Arial, sans-serif; fill:#374151; }
+      .dim { stroke:#111; stroke-width:1; marker-end:url(#arrow); }
+      .flow { stroke:#2563eb; stroke-width:2.5; fill:none; marker-end:url(#arrowBlue); }
+      .tp { fill:#f97316; stroke:#7c2d12; stroke-width:1; }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#111"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="620" fill="#f8fafc"/>
+  <text x="24" y="28" class="label" font-size="18" font-weight="bold">SilentFlow · 30×25mm 布局参考（2026-12-09）</text>
+  <text x="24" y="48" class="small">单位 mm；原点左下；15×15 红色虚线为 DCDC 核心评分区（不含防反接/接口）</text>
+
+  <g transform="translate(60,60)">
+    <!-- board 30x25, scale 20 px/mm -->
+    <rect x="0" y="0" width="600" height="500" rx="20" class="board"/>
+    <text x="8" y="18" class="label-white">30 mm</text>
+
+    <!-- 15x15 core: (7.5,5) to (22.5,20) -->
+    <rect x="150" y="100" width="300" height="300" class="core"/>
+    <text x="156" y="118" class="small" fill="#be123c" font-weight="bold">15×15 DCDC 核心区</text>
+
+    <!-- power flow arrows -->
+    <path d="M 70 300 L 140 300 L 140 250 L 160 250" class="flow"/>
+    <path d="M 190 250 L 230 250" class="flow"/>
+    <path d="M 270 250 L 330 250" class="flow"/>
+    <path d="M 380 250 L 400 250" class="flow"/>
+    <path d="M 430 250 L 460 250" class="flow"/>
+    <path d="M 500 250 L 530 250" class="flow"/>
+
+    <!-- connectors -->
+    <rect x="30" y="280" width="40" height="40" class="part"/>
+    <text x="36" y="296" class="label">J1</text><text x="36" y="310" class="small">VIN</text>
+    <rect x="30" y="180" width="40" height="40" class="part"/>
+    <text x="36" y="196" class="label">J2</text><text x="36" y="210" class="small">VIN</text>
+    <rect x="530" y="280" width="40" height="40" class="part"/>
+    <text x="536" y="296" class="label">J3</text><text x="536" y="310" class="small">VOUT</text>
+    <rect x="530" y="180" width="40" height="40" class="part"/>
+    <text x="536" y="196" class="label">J4</text><text x="536" y="210" class="small">VOUT</text>
+
+    <!-- protection -->
+    <rect x="85" y="240" width="30" height="20" class="part-hot"/>
+    <text x="88" y="254" class="label">F1</text>
+    <rect x="105" y="300" width="30" height="20" class="part-hot"/>
+    <text x="108" y="314" class="label">D1</text>
+    <rect x="105" y="190" width="30" height="20" class="part-hot"/>
+    <text x="108" y="204" class="label">Q1</text>
+
+    <!-- input caps -->
+    <rect x="164" y="230" width="24" height="40" class="part-power"/>
+    <text x="168" y="254" class="label">CIN1</text>
+    <rect x="164" y="180" width="24" height="40" class="part-power"/>
+    <text x="168" y="204" class="label">CIN2</text>
+    <rect x="188" y="278" width="16" height="24" class="part-power"/>
+    <text x="190" y="294" class="small">CIN3</text>
+
+    <!-- U1 -->
+    <rect x="230" y="230" width="40" height="40" class="part-ic"/>
+    <text x="235" y="248" class="label" font-weight="bold">U1</text>
+    <text x="235" y="262" class="small">MP4420A</text>
+
+    <!-- BST/VCC -->
+    <rect x="206" y="170" width="64" height="22" class="part"/>
+    <text x="210" y="185" class="small">R_BST/C_BST</text>
+    <rect x="276" y="190" width="16" height="24" class="part"/>
+    <text x="278" y="206" class="small">CVCC</text>
+
+    <!-- EN -->
+    <rect x="186" y="130" width="60" height="22" class="part"/>
+    <text x="190" y="145" class="small">R5/R6 EN</text>
+
+    <!-- feedback -->
+    <rect x="186" y="292" width="64" height="26" class="part"/>
+    <text x="190" y="309" class="small">R1/R2/RT/R1P</text>
+
+    <!-- L1 -->
+    <rect x="330" y="230" width="50" height="40" class="part-power"/>
+    <text x="340" y="248" class="label" font-weight="bold">L1</text>
+    <text x="338" y="262" class="small">10µH</text>
+
+    <!-- output caps -->
+    <rect x="400" y="230" width="24" height="40" class="part-power"/>
+    <text x="404" y="254" class="label">CO1</text>
+    <rect x="400" y="180" width="24" height="40" class="part-power"/>
+    <text x="404" y="204" class="label">CO2</text>
+    <rect x="428" y="278" width="16" height="24" class="part-power"/>
+    <text x="430" y="294" class="small">CO3</text>
+
+    <!-- snubber -->
+    <rect x="310" y="292" width="42" height="24" class="part"/>
+    <text x="314" y="308" class="small">SNUB</text>
+
+    <!-- output LC -->
+    <rect x="470" y="230" width="40" height="40" class="part-out"/>
+    <text x="478" y="248" class="label">L2</text>
+    <text x="474" y="262" class="small">1µH</text>
+    <rect x="514" y="230" width="24" height="40" class="part-out"/>
+    <text x="518" y="254" class="label">CO4</text>
+    <rect x="514" y="180" width="24" height="40" class="part-out"/>
+    <text x="518" y="204" class="label">CO5</text>
+
+    <!-- LED -->
+    <rect x="520" y="130" width="30" height="22" class="part-out"/>
+    <text x="524" y="145" class="small">LED</text>
+
+    <!-- test points -->
+    <circle cx="80" cy="80" r="7" class="tp"/><text x="92" y="84" class="small">TP_VIN_RAW</text>
+    <circle cx="160" cy="80" r="7" class="tp"/><text x="172" y="84" class="small">TP_VIN</text>
+    <circle cx="420" cy="80" r="7" class="tp"/><text x="432" y="84" class="small">TP_VOUT_CORE</text>
+    <circle cx="540" cy="80" r="7" class="tp"/><text x="552" y="84" class="small">TP_VOUT</text>
+    <circle cx="300" cy="470" r="7" class="tp"/><text x="312" y="474" class="small">TP_GND</text>
+    <circle cx="300" cy="30" r="7" class="tp"/><text x="312" y="34" class="small">TP_GND</text>
+    <circle cx="340" cy="160" r="7" class="tp"/><text x="352" y="164" class="small">TP_SW</text>
+
+    <!-- mounting holes -->
+    <circle cx="50" cy="450" r="10" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    <circle cx="550" cy="450" r="10" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    <circle cx="50" cy="50" r="10" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    <circle cx="550" cy="50" r="10" fill="#fff" stroke="#111" stroke-width="1.5"/>
+
+    <!-- dimensions -->
+    <line x1="0" y1="530" x2="600" y2="530" class="dim"/>
+    <text x="270" y="548" class="label">30 mm</text>
+    <line x1="-30" y1="0" x2="-30" y2="500" class="dim"/>
+    <text x="-52" y="250" class="label" transform="rotate(-90 -52 250)">25 mm</text>
+    <line x1="150" y1="420" x2="450" y2="420" class="dim"/>
+    <text x="270" y="438" class="label" fill="#be123c">15 mm 核心</text>
+  </g>
+
+  <g transform="translate(60,585)">
+    <rect x="0" y="0" width="18" height="12" class="part-power"/><text x="24" y="10" class="small">功率/电容</text>
+    <rect x="120" y="0" width="18" height="12" class="part-ic"/><text x="144" y="10" class="small">MP4420A</text>
+    <rect x="240" y="0" width="18" height="12" class="part-hot"/><text x="264" y="10" class="small">保护</text>
+    <rect x="340" y="0" width="18" height="12" class="part-out"/><text x="364" y="10" class="small">输出 LC/LED</text>
+    <circle cx="500" cy="6" r="6" class="tp"/><text x="512" y="10" class="small">测试点</text>
+  </g>
+</svg>

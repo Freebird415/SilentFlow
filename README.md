@@ -124,6 +124,7 @@ python tools/check_repo.py --strict
 | **12/09 冲刺** | [`计划和任务/12月09日冲刺.md`](计划和任务/12月09日冲刺.md) |
 | **采购规则 / 基准 BOM** | [`hardware/bom/采购规则_20261208.md`](hardware/bom/采购规则_20261208.md) · [`hardware/bom/BOM_基准版.csv`](hardware/bom/BOM_基准版.csv) |
 | **基准原理图 / PCB 计划** | [`hardware/schematic/基准设计.md`](hardware/schematic/基准设计.md) · [`hardware/pcb/布局计划_20261209.md`](hardware/pcb/布局计划_20261209.md) |
+| **Layout 资料包** | [`hardware/pcb/MP4420A_手册摘要.md`](hardware/pcb/MP4420A_手册摘要.md) · [`hardware/pcb/布局坐标_20261209.md`](hardware/pcb/布局坐标_20261209.md) · [`hardware/pcb/走线规范_20261209.md`](hardware/pcb/走线规范_20261209.md) · [`hardware/pcb/布局示意图_20261209.svg`](hardware/pcb/布局示意图_20261209.svg) |
 | 收工前整理 | [`docs/项目整理.md`](docs/项目整理.md) |
 | 看当前进度 / 风险 | [`项目记录/进度.md`](项目记录/进度.md) · [`项目记录/风险与待确认.md`](项目记录/风险与待确认.md) |
 
