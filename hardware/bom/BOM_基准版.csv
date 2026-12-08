@@ -1,20 +1,17 @@
-item,refdes,qty,value,description,package,rating,tolerance,lcsc,source,notes
-1,U1,3,MP4420AGJ-Z,2A 36V synchronous buck,TSOT23-8,VIN 36V/IOUT 2A,-,-,MPS 申请表,主芯片；单板 1 个，3× 申请
-2,L1,3,MPL-AL5050-8R2,8.2uH 5.8A 28mohm shielded,5x5x4mm,5.8A/7.2A sat,-,-,MPS 申请表,官方推荐电感；3× 申请
-3,CIN1/CIN2,6,22uF,22uF 25V X7R ceramic,1210,25V,10%,待填,立创采购,输入电容 2/板
-4,COUT1/COUT2,6,22uF,22uF 16V X7R ceramic,1210,16V,10%,待填,立创采购,输出电容 2/板
-5,CIN3/COUT3/CVCC/CBST,20,0.1uF,0.1uF 50V X7R ceramic,0603,50V,10%,待填,立创采购,输入/输出/VCC/BST 共用
-6,R_BST,10,20R,20ohm 1% thick film,0603,50V,1%,待填,立创采购,BST 串联电阻
-7,R_FB1,20,41.2k,41.2k 1% thick film,0603,50V,1%,待填,立创采购,反馈上臂；筛选
-8,R_FB2,20,7.87k,7.87k 1% thick film,0603,50V,1%,待填,立创采购,反馈下臂；筛选
-9,R_RT,20,51.1k,51.1k 1% thick film,0603,50V,1%,待填,立创采购,T 型 RT；E96
-10,R_EN/PG,20,100k,100k 1% thick film,0603,50V,1%,待填,立创采购,EN 上拉 + PG 上拉
-11,R_GATE,5,10k,10k 1% thick film,0603,50V,1%,待填,立创采购,反接 P-MOS 栅极
-12,R_LED,5,1k,1k 1% thick film,0603,50V,1%,待填,立创采购,LED 限流
-13,D_TVS,3,SMBJ15A,15V standoff TVS,SMB,15V,-,待填,立创采购,输入浪涌
-14,Q_REV,3,AO3401,-30V -4A P-MOS,SOT-23,-30V,-,待填,立创采购,防反接
-15,D_ZENER,3,BZX84C12,12V zener,SOT-23,12V,-,待填,立创采购,防反接 Vgs 保护
-16,F1,3,1A slow-blow,1A slow-blow fuse,1206,1A,-,待填,立创采购,输入保险
-17,LED1,3,Green LED,green 0603 LED,0603,-,-,待填,立创采购,VOUT 指示
-18,J_IN/J_OUT,4,5.08mm 2P,5.08mm 2P screw terminal,THT,300V/10A,-,待填,立创采购,输入/输出各 2
-19,J_HDR,2,1x40pin,2.54mm 1x40pin header,THT,-,-,待填,立创采购,剪成 2P 使用
+item,refdes,qty,value,description,mpn,package,rating,tolerance,lcsc,source,notes
+1,U1,3,MP4420AGJ-Z,2A 36V synchronous buck,MP4420AGJ-Z,TSOT23-8,VIN 36V/IOUT 2A,-,C7231688,MPS 申请表,主芯片；单板 1 个；3x 申请
+2,L1,3,10uH,MPL-SE5040-100 10uH 3.6A 56mohm,MPL-SE5040-100,5x5mm,3.6A/56mohm,-,C17692103,MPS 申请表,官方推荐；3x 申请；LCSC 仅参考
+3,C22U,8,22uF,22uF 25V X5R 1210,CL32B226KAJNNNE,1210,25V,10%,C309062,立创采购,输入/输出共用；每板 4 个
+4,C0U1,12,0.1uF,0.1uF 50V X7R 0603,CL10B104KB8NNNC,0603,50V,10%,C1591,立创采购,输入/输出/VCC/BST 共用
+5,R_BST,10,20R,20ohm 1% 0402,FRC0402F20R0TS,0402,50V,1%,C2909334,立创采购,BST 串联电阻
+6,R_FB1,20,41.2k,41.2k 1% 0402,0402WGF4122TCE,0402,50V,1%,C26978,立创采购,反馈上臂；筛选/配对
+7,R_FB2,20,7.68k,7.68k 1% 0402,FRC0402F7681TS,0402,50V,1%,C2998097,立创采购,反馈下臂；筛选/配对
+8,R_RT,20,52.3k,52.3k 1% 0402,CQ02WGF5232TCE,0402,50V,1%,C50670333,立创采购,T 型 RT；E96
+9,R_EN_PG,20,100k,100k 1% 0402,0402WGF1003TCE,0402,50V,1%,C25741,立创采购,EN 上拉 + PG 上拉
+10,R_GATE,5,10k,10k 1% 0603,RC0603FR-0710KL,0603,50V,1%,C98220,立创采购,反接 P-MOS 栅极
+11,D_TVS,3,SMBJ15A,15V standoff TVS,SMBJ15A,SMB,15V,-,C113988,立创采购,输入浪涌
+12,Q_REV,3,AO3401A,-30V -4A P-MOS,AO3401A,SOT-23,-30V,-,C15127,立创采购,防反接
+13,D_ZENER,3,BZX84-C10,10V zener,BZX84-C10-215,SOT-23,10V,-,C86780,立创采购,防反接 Vgs 保护
+14,F1,3,1206L150/30NR,self-resetting fuse 1.5A 30V,1206L150/30NR,1206,1.5A,-,C53280174,立创采购,输入保险
+15,J_IN_OUT,4,WJ500V-5.08-2P,5.08mm 2P screw terminal,WJ500V-5.08-2P,THT,300V/10A,-,C8465,立创采购,输入/输出各 2
+16,J_HDR,2,2.54-1x40P,2.54mm 1x40P header,2.54-1x40PZ,THT,-,-,C2337,立创采购,剪成 2P 使用
