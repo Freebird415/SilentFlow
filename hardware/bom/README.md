@@ -1,9 +1,9 @@
 # bom —— BOM 与物料
 
 > 放 BOM、替代料、物料来源、装配说明。
-> 当前状态：**空**（尚未选型）。
+> 当前状态：**基准 BOM 已有；立创编号待填/核对**；采购规则见 [`采购规则_20261208.md`](采购规则_20261208.md)。
 >
-> 最后更新：2026-11-15 · v1.0
+> 最后更新：2026-12-08 · v1.1
 
 ## BOM 列定义
 
@@ -57,6 +57,9 @@ item,refdes,qty,value,description,mpn,package,rating,tolerance,alternate,source,
 
 ## 相关文档
 
+- 采购规则：[`采购规则_20261208.md`](采购规则_20261208.md)
+- 基准 BOM：[`BOM_基准版.csv`](BOM_基准版.csv)
+- 原理图基准：[`../schematic/基准设计.md`](../schematic/基准设计.md)
 - 硬件设计规范：[`../../docs/硬件设计规范.md`](../../docs/硬件设计规范.md)
 - 原理图：[`../schematic/README.md`](../schematic/README.md)
 - PCB：[`../pcb/README.md`](../pcb/README.md)

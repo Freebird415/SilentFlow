@@ -1,0 +1,20 @@
+item,refdes,qty,value,description,package,rating,tolerance,lcsc,source,notes
+1,U1,3,MP4420AGJ-Z,2A 36V synchronous buck,TSOT23-8,VIN 36V/IOUT 2A,-,-,MPS 申请表,主芯片；单板 1 个，3× 申请
+2,L1,3,MPL-AL5050-8R2,8.2uH 5.8A 28mohm shielded,5x5x4mm,5.8A/7.2A sat,-,-,MPS 申请表,官方推荐电感；3× 申请
+3,CIN1/CIN2,6,22uF,22uF 25V X7R ceramic,1210,25V,10%,待填,立创采购,输入电容 2/板
+4,COUT1/COUT2,6,22uF,22uF 16V X7R ceramic,1210,16V,10%,待填,立创采购,输出电容 2/板
+5,CIN3/COUT3/CVCC/CBST,20,0.1uF,0.1uF 50V X7R ceramic,0603,50V,10%,待填,立创采购,输入/输出/VCC/BST 共用
+6,R_BST,10,20R,20ohm 1% thick film,0603,50V,1%,待填,立创采购,BST 串联电阻
+7,R_FB1,20,41.2k,41.2k 1% thick film,0603,50V,1%,待填,立创采购,反馈上臂；筛选
+8,R_FB2,20,7.87k,7.87k 1% thick film,0603,50V,1%,待填,立创采购,反馈下臂；筛选
+9,R_RT,20,51.1k,51.1k 1% thick film,0603,50V,1%,待填,立创采购,T 型 RT；E96
+10,R_EN/PG,20,100k,100k 1% thick film,0603,50V,1%,待填,立创采购,EN 上拉 + PG 上拉
+11,R_GATE,5,10k,10k 1% thick film,0603,50V,1%,待填,立创采购,反接 P-MOS 栅极
+12,R_LED,5,1k,1k 1% thick film,0603,50V,1%,待填,立创采购,LED 限流
+13,D_TVS,3,SMBJ15A,15V standoff TVS,SMB,15V,-,待填,立创采购,输入浪涌
+14,Q_REV,3,AO3401,-30V -4A P-MOS,SOT-23,-30V,-,待填,立创采购,防反接
+15,D_ZENER,3,BZX84C12,12V zener,SOT-23,12V,-,待填,立创采购,防反接 Vgs 保护
+16,F1,3,1A slow-blow,1A slow-blow fuse,1206,1A,-,待填,立创采购,输入保险
+17,LED1,3,Green LED,green 0603 LED,0603,-,-,待填,立创采购,VOUT 指示
+18,J_IN/J_OUT,4,5.08mm 2P,5.08mm 2P screw terminal,THT,300V/10A,-,待填,立创采购,输入/输出各 2
+19,J_HDR,2,1x40pin,2.54mm 1x40pin header,THT,-,-,待填,立创采购,剪成 2P 使用
