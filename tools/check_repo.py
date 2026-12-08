@@ -80,6 +80,7 @@ REQUIRED = [
     "docs/交付与开源.md",
     "hardware/README.md",
     "hardware/接口与测试点.md",
+    "hardware/设计复核_20261209.md",
     "hardware/schematic/README.md",
     "hardware/schematic/基准设计.md",
     "hardware/schematic/完整电气设计_20261209.md",
