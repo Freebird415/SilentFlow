@@ -1,0 +1,108 @@
+block,refdes,pin,net,function,note
+input,J1,1,VIN_RAW,input terminal positive,5.08mm 2P C8465
+input,J1,2,GND,input terminal ground,5.08mm 2P C8465
+input,J2,1,VIN_RAW,input header positive,2.54mm 2P C2337 cut
+input,J2,2,GND,input header ground,2.54mm 2P C2337 cut
+input,F1,1,VIN_RAW,fuse input,1206L150/30NR C53280174
+input,F1,2,VIN_F,fuse output,
+input,D1,K,VIN_F,TVS cathode,SMBJ15A C113988
+input,D1,A,GND,TVS anode,
+input,FB1,1,VIN_F,input ferrite in,DNP
+input,FB1,2,VIN_P,input ferrite out,DNP
+input,R_FB1_BYP,1,VIN_F,ferrite bypass,0R C95177
+input,R_FB1_BYP,2,VIN_P,ferrite bypass,
+input,C_IN4,1,VIN_P,input pi capacitor,DNP 10uF 25V X7R
+input,C_IN4,2,GND,input pi ground,DNP
+input,Q1,D,VIN_P,reverse protection drain,input side
+input,Q1,S,VIN,reverse protection source,output side
+input,Q1,G,GATE,reverse protection gate,
+input,R_GATE,1,GATE,gate pulldown,10k C98220
+input,R_GATE,2,GND,gate pulldown,
+input,D2,K,VIN,gate zener cathode,BZX84-C10 C86780
+input,D2,A,GATE,gate zener anode,
+input,C_IN1,1,VIN,input capacitor,22uF 25V X5R 1210 C309062
+input,C_IN1,2,GND,input capacitor,
+input,C_IN2,1,VIN,input capacitor,22uF 25V X5R 1210 C309062
+input,C_IN2,2,GND,input capacitor,
+input,C_IN3,1,VIN,input high frequency capacitor,0.1uF 50V X7R 0603 C1591
+input,C_IN3,2,GND,input high frequency capacitor,
+ic,U1,1,PG,power good,open drain
+ic,U1,2,VIN,input supply,
+ic,U1,3,SW,switch node,
+ic,U1,4,GND,ground,
+ic,U1,5,BST,bootstrap,
+ic,U1,6,EN,enable sync,
+ic,U1,7,VCC,internal vcc,
+ic,U1,8,FB,feedback,
+bst,R_BST,1,BST,bootstrap resistor,20R 0402 C2909334
+bst,R_BST,2,BST_C,bootstrap resistor,
+bst,C_BST,1,BST_C,bootstrap capacitor,0.1uF 50V 0603 C1591
+bst,C_BST,2,SW,bootstrap capacitor,
+enable,R5,1,VIN,enable divider top,511k 0402
+enable,R5,2,EN,enable divider top,
+enable,R6,1,EN,enable divider bottom,100k 0402 C25741
+enable,R6,2,GND,enable divider bottom,
+enable,C_EN,1,EN,enable noise capacitor,DNP 10nF 0603
+enable,C_EN,2,GND,enable noise capacitor,DNP
+pg,R_PG,1,VCC,pg pullup,100k 0402 C25741
+pg,R_PG,2,PG,pg pullup,
+vcc,C_VCC,1,VCC,vcc capacitor,0.1uF 50V 0603 C1591
+vcc,C_VCC,2,GND,vcc capacitor,
+power,L1,1,SW,main inductor,MPL-SE5040-100 10uH
+power,L1,2,VOUT_CORE,main inductor,
+power,C_OUT1,1,VOUT_CORE,output capacitor,22uF 25V X5R 1210 C309062
+power,C_OUT1,2,GND,output capacitor,
+power,C_OUT2,1,VOUT_CORE,output capacitor,22uF 25V X5R 1210 C309062
+power,C_OUT2,2,GND,output capacitor,
+power,C_OUT3,1,VOUT_CORE,output high frequency capacitor,0.1uF 50V 0603 C1591
+power,C_OUT3,2,GND,output high frequency capacitor,
+power,L2,1,VOUT_CORE,post filter inductor,1uH 3A <=15mohm
+power,L2,2,VOUT_LOAD,post filter inductor,
+power,C_OUT4,1,VOUT_LOAD,post filter capacitor,10uF 25V X7R 0805
+power,C_OUT4,2,GND,post filter capacitor,
+power,C_OUT5,1,VOUT_LOAD,post filter high frequency capacitor,0.1uF 50V 0603 C1591
+power,C_OUT5,2,GND,post filter high frequency capacitor,
+power,R_L2_BYP,1,VOUT_CORE,post filter bypass,0R DNP C95177
+power,R_L2_BYP,2,VOUT_LOAD,post filter bypass,DNP
+feedback,R_FB_A,1,VOUT_CORE,feedback select core,0R C95177
+feedback,R_FB_A,2,R1_TOP,feedback select core,
+feedback,R_FB_B,1,VOUT_LOAD,feedback select load,0R DNP C95177
+feedback,R_FB_B,2,R1_TOP,feedback select load,DNP
+feedback,R1,1,R1_TOP,feedback top,41.2k 0402 C26978
+feedback,R1,2,FB_NODE,feedback top,
+feedback,R1P,1,R1_TOP,feedback top parallel,1.91M 0402
+feedback,R1P,2,FB_NODE,feedback top parallel,
+feedback,R1P_TRIM,1,R1_TOP,feedback trim,1.2M-4.3M DNP
+feedback,R1P_TRIM,2,FB_NODE,feedback trim,DNP
+feedback,R2P_TRIM,1,FB_NODE,feedback bottom trim,1M-10M DNP
+feedback,R2P_TRIM,2,GND,feedback bottom trim,DNP
+feedback,C_FF,1,R1_TOP,feedforward capacitor,100pF DNP
+feedback,C_FF,2,FB_NODE,feedforward capacitor,DNP
+feedback,R2,1,FB_NODE,feedback bottom,7.68k 0402 C2998097
+feedback,R2,2,GND,feedback bottom,
+feedback,RT,1,FB_NODE,t-type resistor,52.3k 0402 C50670333
+feedback,RT,2,FB,t-type resistor,
+snubber,R_SNUB,1,SW,snubber resistor,2.2R 0402
+snubber,R_SNUB,2,SNUB,snubber resistor,
+snubber,C_SNUB,1,SNUB,snubber capacitor,220pF 0603
+snubber,C_SNUB,2,GND,snubber capacitor,
+led,R_LED,1,VOUT_LOAD,led resistor,1k 0603 C21190
+led,R_LED,2,LED_A,led resistor,
+led,D_LED,A,LED_A,green led,green 0603
+led,D_LED,K,GND,green led,
+output,J3,1,VOUT_LOAD,output terminal positive,5.08mm 2P C8465
+output,J3,2,GND,output terminal ground,
+output,J4,1,VOUT_LOAD,output header positive,2.54mm 2P C2337 cut
+output,J4,2,GND,output header ground,
+test,TP_VIN_RAW,1,VIN_RAW,test point,
+test,TP_VIN,1,VIN,test point,
+test,TP_VOUT_CORE,1,VOUT_CORE,test point,
+test,TP_VOUT,1,VOUT_LOAD,test point,
+test,TP_GND1,1,GND,test point,
+test,TP_GND2,1,GND,test point,
+test,TP_SW,1,SW,test point,
+test,TP_EN,1,EN,test point,
+test,TP_PG,1,PG,test point,
+test,TP_FB,1,FB,test point,
+test,TP_VCC,1,VCC,test point,
+test,TP_BST,1,BST,test point,
