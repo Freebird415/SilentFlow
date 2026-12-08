@@ -12,6 +12,11 @@
 | [`完整电气设计_20261209.md`](完整电气设计_20261209.md) | **电气连接唯一出处**：逐引脚、全部器件、计算、BOM、风险 |
 | [`电气连接表.csv`](电气连接表.csv) | 机器可读 netlist：`refdes.pin → net` |
 | [`ERC检查清单.md`](ERC检查清单.md) | 画完原理图后逐项检查 |
+| [`原理图说明.md`](原理图说明.md) | EDA 工程/导出说明；**当前为 DRAFT，未过 ERC** |
+| [`ERC报告_20261209.md`](ERC报告_20261209.md) | 47 条 DRC/ERC 结果与网表异常 |
+| [`SilentFlow_SCH_20261209/`](SilentFlow_SCH_20261209/) | 嘉立创 EDA V4.1.126 工程源（`.eprj3`） |
+| [`SilentFlow_SCH_v0.1.pdf`](SilentFlow_SCH_v0.1.pdf) | 原理图 PDF（初稿） |
+| [`SilentFlow_SCH_v0.1.png`](SilentFlow_SCH_v0.1.png) | 原理图 PNG（初稿） |
 | [`基准设计.md`](基准设计.md) | 早期草稿；冲突以完整电气设计为准 |
 
 ## 放什么

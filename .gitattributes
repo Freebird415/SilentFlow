@@ -61,6 +61,16 @@
 *.xlsx -diff
 *.docx -diff
 *.pptx -diff
+# 嘉立创 EDA 专业版源文件：格式要求 LF，禁止 CRLF 转换；机器生成，不参与 diff 空白检查
+*.eprj3 text eol=lf -diff
+*.esch2 text eol=lf -diff
+*.epcb2 text eol=lf -diff
+*.epan2 text eol=lf -diff
+*.ecfg text eol=lf -diff
+*.evar text eol=lf -diff
+*.net text eol=lf -diff
+hardware/schematic/SilentFlow_SCH_20261209/*.csv -diff
+
 # 仓库根配置文件
 .gitignore text eol=lf
 .gitattributes text eol=lf

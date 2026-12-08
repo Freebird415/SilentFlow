@@ -1,0 +1,2883 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+J1
+FOOTPRINT
+CONN-TH_2P-P5.00_WJ500V-5.08-2P
+PARTTYPE
+WJ500V-5.08-2P
+DESCRIPTION
+结构:1x2P;间距:5.08mm;颜色:绿色;安装类型:直插;排数:1;每排PIN数:2;额定电流:18A;额定电压:250V;线规 - AWG:14~30;线规 - 平方毫米:2.5;工作温度:-40℃~+105℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+WJ500V-5.08-2P
+PCB Layer
+Default
+Symbol
+WJ500V-5.08-2P-14-00A
+Designator
+J1
+Unique ID
+gge1
+LCSC Part Name
+1x2P 5.08mm 直插 排数:1 每排P数:2
+Supplier Part
+C8465
+Manufacturer
+KANGNEX(康奈克斯电气)
+Manufacturer Part
+WJ500V-5.08-2P
+Supplier Footprint
+插件,P=5.08mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/WJ500V-5.08-2P/8959.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_2P-P5.00_WJ500V-5.08-2P
+Number of Positions or Pins
+1x2P
+Pitch
+5.08mm
+Color
+绿色
+Mounting Type
+直插
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Screw Specification
+M2.5
+Current Rating
+18A
+Voltage Rating (Max)
+250V
+Wire Gauge - AWG
+14~30
+Wire Gauge - mm2
+2.5
+Operating Temperature
+-40℃~+105℃
+Height Above Board
+14.07mm
+Name
+WJ500V-5.08-2P
+Description
+结构:1x2P;间距:5.08mm;颜色:绿色;安装类型:直插;排数:1;每排PIN数:2;额定电流:18A;额定电压:250V;线规 - AWG:14~30;线规 - 平方毫米:2.5;工作温度:-40℃~+105℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+F1
+FOOTPRINT
+F1206
+PARTTYPE
+1206L150/30NR
+DESCRIPTION
+耐压(Vmax):30V;最大电流(Imax):40A;保持电流(Ihold):1.5A;跳闸电流(Itrip):3A;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+1206L150/30NR
+PCB Layer
+Default
+Symbol
+1206L150/30NR
+Designator
+F1
+Unique ID
+gge2
+LCSC Part Name
+30V 1.50A 1206自恢复保险丝
+Supplier Part
+C53280174
+Manufacturer
+LUTE(陆特)
+Manufacturer Part
+1206L150/30NR
+Supplier Footprint
+1206
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/1206L150%252F30NR/56346690.html
+Supplier
+LCSC
+3D Model Title
+F1206_L3.2-W1.7-H0.6
+Voltage - Max
+30V
+Current - Max
+40A
+Hold Current
+1.5A
+Trip Current
+3A
+Power Dissipation
+1.2W
+Resistance - Initial (Ri) (Min)
+25mΩ
+Resistance - Post Trip (R1) (Max)
+130mΩ
+Time to Trip(Max)
+300ms
+Operating Temperature
+-40℃~+85℃
+Length
+3.6mm
+Width
+1.9mm
+Height
+1.6mm
+Pitch
+-
+Name
+1206L150/30NR
+Description
+耐压(Vmax):30V;最大电流(Imax):40A;保持电流(Ihold):1.5A;跳闸电流(Itrip):3A;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+SMB_L4.6-W3.6-LS5.3-RD
+PARTTYPE
+SMBJ15A_C113988
+DESCRIPTION
+极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):24.6A@10/1000us;峰值脉冲功率(Ppp):600W@10/1000us;击穿电压(VBR):18.5V;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+SMBJ15A_C113988
+PCB Layer
+Default
+Name
+SMBJ15A_C113988
+Designator
+D1
+Symbol
+SMBJ15A_C113988
+Unique ID
+gge3
+LCSC Part Name
+单向TVS 15V截止 峰值脉冲电流：24.6A@10/1000us
+Supplier Part
+C113988
+Manufacturer
+MDD(辰达半导体)
+Manufacturer Part
+SMBJ15A
+Supplier Footprint
+DO-214AA(SMB)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/SMBJ15A/115227.html
+Supplier
+LCSC
+3D Model Title
+SMB_L4.6-W3.6-LS5.3-RD
+Polarity
+单向
+Reverse Stand-Off Voltage (Vrwm)
+15V
+Clamping Voltage
+24.4V
+Peak Pulse Current (Ipp)
+24.6A@10/1000us
+Peak Pulse Power Dissipation (Ppp)
+600W@10/1000us
+Voltage - Breakdown
+18.5V
+Reverse Leakage Current (Ir)
+1uA
+Number of Channels
+单路
+Operating Temperature
+-65℃~+150℃
+level of protection
+-
+Type
+TVS
+Junction Capacitance
+-
+Description
+极性:单向;反向截止电压(Vrwm):15V;钳位电压:24.4V;峰值脉冲电流(Ipp):24.6A@10/1000us;峰值脉冲功率(Ppp):600W@10/1000us;击穿电压(VBR):18.5V;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q1
+FOOTPRINT
+AO3401A_SOT-23-3
+PARTTYPE
+AO3401A_P
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+Q1
+PCB Layer
+Default
+Device
+AO3401A_P
+Symbol
+P_MOS
+Unique ID
+gge4
+Supplier Footprint
+SOT-23-3L
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Supplier Part
+C15127
+Name
+
+Description
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+D2
+FOOTPRINT
+SOT-23_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+BZX84-C10,215
+DESCRIPTION
+二极管配置:1个独立式;稳压值(标称值):10V;稳压值(范围值):9.4V~10.6V;耗散功率(Pd):250mW;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+BZX84-C10,215
+PCB Layer
+Default
+Symbol
+BZX84-C10,215
+Designator
+D2
+Unique ID
+gge5
+LCSC Part Name
+稳压二极管
+Supplier Part
+C86780
+Manufacturer
+Nexperia(安世)
+Manufacturer Part
+BZX84-C10,215
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/BZX84-C10%252C215/87957.html
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+Diode Configuration
+1个独立式
+Zener Voltage(Nom)
+10V
+Reverse Leakage Current (Ir)
+200nA@7V
+Zener Voltage(Range)
+9.4V~10.6V
+Pd - Power Dissipation
+250mW
+Impedance(Zzt)
+20Ω
+Impedance(Zzk)
+-
+Operating Junction Temperature Range
+-40℃~+150℃
+Tolerance
+±5%
+Name
+BZX84-C10,215
+Description
+二极管配置:1个独立式;稳压值(标称值):10V;稳压值(范围值):9.4V~10.6V;耗散功率(Pd):250mW;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_GATE
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603FR-0710KL
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RC0603FR-0710KL
+PCB Layer
+Default
+Symbol
+RC0603FR-0710KL
+Designator
+R_GATE
+Unique ID
+gge6
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C98220
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603FR-0710KL
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RC0603FR-0710KL/99429.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+10kΩ
+Description
+电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_IN1
+FOOTPRINT
+C1210
+PARTTYPE
+CL32B226KAJNNNE
+DESCRIPTION
+容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL32B226KAJNNNE
+PCB Layer
+Default
+Symbol
+CL32B226KAJNNNE
+Designator
+C_IN1
+Unique ID
+gge7
+LCSC Part Name
+22uF ±10% 25V
+Supplier Part
+C309062
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL32B226KAJNNNE
+Supplier Footprint
+1210
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL32B226KAJNNNE/292813.html
+Supplier
+LCSC
+3D Model Title
+C1210_L3.2-W2.5-H2.5
+Value
+22uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X7R
+Name
+22uF
+Description
+容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_IN2
+FOOTPRINT
+C1210
+PARTTYPE
+CL32B226KAJNNNE
+DESCRIPTION
+容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL32B226KAJNNNE
+PCB Layer
+Default
+Symbol
+CL32B226KAJNNNE
+Designator
+C_IN2
+Unique ID
+gge8
+LCSC Part Name
+22uF ±10% 25V
+Supplier Part
+C309062
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL32B226KAJNNNE
+Supplier Footprint
+1210
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL32B226KAJNNNE/292813.html
+Supplier
+LCSC
+3D Model Title
+C1210_L3.2-W2.5-H2.5
+Value
+22uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X7R
+Name
+22uF
+Description
+容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_IN3
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_IN3
+Unique ID
+gge9
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U1
+FOOTPRINT
+TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BR
+PARTTYPE
+MP4420AGJ-Z
+DESCRIPTION
+功能类型:降压型;工作电压:4V~36V;输出电压:800mV~32.4V;输出电流:2A;输出类型:可调;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+MP4420AGJ-Z
+PCB Layer
+Default
+Symbol
+MP4420AGJ-Z
+Designator
+U1
+Unique ID
+gge10
+LCSC Part Name
+降压型 2A 4V~36V
+Supplier Part
+C7231688
+Manufacturer
+MPS(芯源)
+Manufacturer Part
+MP4420AGJ-Z
+Supplier Footprint
+TSOT-23-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MP4420AGJ-Z/8200460.html
+Supplier
+LCSC
+3D Model Title
+TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BR
+Function
+降压型
+Voltage - Supply
+4V~36V
+Output Voltage
+800mV~32.4V
+Output Current
+2A
+Frequency - Switching
+410kHz
+Operating Temperature
+-40℃~+125℃@(TJ)
+Synchronous Rectifier
+是
+Number of Outputs
+1
+Topology
+降压式
+Quiescent Current
+600uA
+Switch tube (built-in/external)
+内置
+Output Type
+可调
+Features
+频率同步；逐波限流；过流保护；工作状态指示；打嗝限流
+Name
+MP4420AGJ-Z
+Description
+功能类型:降压型;工作电压:4V~36V;输出电压:800mV~32.4V;输出电流:2A;输出类型:可调;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+L1
+FOOTPRINT
+IND-SMD_L4.9-W4.9_MPL-SE5040-6R8
+PARTTYPE
+MPL-SE5040-100
+DESCRIPTION
+电感值:10uH;精度:-;额定电流:3.2A;饱和电流(Isat):3.6A;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+MPL-SE5040-100
+PCB Layer
+Default
+Symbol
+MPL-SE5040-100
+Designator
+L1
+Unique ID
+gge11
+LCSC Part Name
+10uH 3.6A
+Supplier Part
+C17692103
+Manufacturer
+MPS(芯源)
+Manufacturer Part
+MPL-SE5040-100
+Supplier Footprint
+SMD,4.9x4.9mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MPL-SE5040-100/18821377.html
+Supplier
+LCSC
+3D Model Title
+IND-SMD_L4.9-W4.9_MPL-SE5040-6R8
+Value
+10uH
+Tolerance
+-
+Current Rating
+3.2A
+Current - Saturation(Isat)
+3.6A
+DC Resistance(DCR)
+56mΩ
+Ratings
+-
+Name
+10uH
+Description
+电感值:10uH;精度:-;额定电流:3.2A;饱和电流(Isat):3.6A;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_OUT1
+FOOTPRINT
+C1210
+PARTTYPE
+CL32B226KAJNNNE
+DESCRIPTION
+容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL32B226KAJNNNE
+PCB Layer
+Default
+Symbol
+CL32B226KAJNNNE
+Designator
+C_OUT1
+Unique ID
+gge12
+LCSC Part Name
+22uF ±10% 25V
+Supplier Part
+C309062
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL32B226KAJNNNE
+Supplier Footprint
+1210
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL32B226KAJNNNE/292813.html
+Supplier
+LCSC
+3D Model Title
+C1210_L3.2-W2.5-H2.5
+Value
+22uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X7R
+Name
+22uF
+Description
+容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_OUT2
+FOOTPRINT
+C1210
+PARTTYPE
+CL32B226KAJNNNE
+DESCRIPTION
+容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL32B226KAJNNNE
+PCB Layer
+Default
+Symbol
+CL32B226KAJNNNE
+Designator
+C_OUT2
+Unique ID
+gge13
+LCSC Part Name
+22uF ±10% 25V
+Supplier Part
+C309062
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL32B226KAJNNNE
+Supplier Footprint
+1210
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL32B226KAJNNNE/292813.html
+Supplier
+LCSC
+3D Model Title
+C1210_L3.2-W2.5-H2.5
+Value
+22uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X7R
+Name
+22uF
+Description
+容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_OUT3
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_OUT3
+Unique ID
+gge14
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+L2
+FOOTPRINT
+IND-SMD_L2.0-W1.6
+PARTTYPE
+FNRH201610S-1R0MT
+DESCRIPTION
+电感值:1uH;精度:±20%;额定电流:1.6A;饱和电流(Isat):1.85A;类型:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+FNRH201610S-1R0MT
+PCB Layer
+Default
+Name
+FNRH201610S-1R0MT
+Designator
+L2
+Symbol
+FNRH201610S-1R0MT
+Unique ID
+gge15
+LCSC Part Name
+1uH ±20% 1.85A
+Supplier Part
+C843280
+Manufacturer
+cjiang(长江微电)
+Manufacturer Part
+FNRH201610S-1R0MT
+Supplier Footprint
+SMD,2x1.6x1mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/FNRH201610S-1R0MT/902282.html
+Supplier
+LCSC
+3D Model Title
+IND-SMD_L2.0-W1.6-H1.1
+Value
+1uH
+Tolerance
+±20%
+Current Rating
+1.6A
+Current - Saturation(Isat)
+1.85A
+DC Resistance(DCR)
+114mΩ
+Type
+-
+Description
+电感值:1uH;精度:±20%;额定电流:1.6A;饱和电流(Isat):1.85A;类型:-;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_OUT4
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K250NSLJ
+DESCRIPTION
+容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HGC0805R5106K250NSLJ
+PCB Layer
+Default
+Symbol
+HGC0805R5106K250NSLJ
+Designator
+C_OUT4
+Unique ID
+gge16
+LCSC Part Name
+10uF ±10% 25V
+Supplier Part
+C19103847
+Manufacturer
+Chinocera(华瓷)
+Manufacturer Part
+HGC0805R5106K250NSLJ
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/HGC0805R5106K250NSLJ/20314359.html
+Supplier
+LCSC
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+10uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+10uF
+Description
+容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_OUT5
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_OUT5
+Unique ID
+gge17
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J3
+FOOTPRINT
+CONN-TH_2P-P5.00_WJ500V-5.08-2P
+PARTTYPE
+WJ500V-5.08-2P
+DESCRIPTION
+结构:1x2P;间距:5.08mm;颜色:绿色;安装类型:直插;排数:1;每排PIN数:2;额定电流:18A;额定电压:250V;线规 - AWG:14~30;线规 - 平方毫米:2.5;工作温度:-40℃~+105℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+WJ500V-5.08-2P
+PCB Layer
+Default
+Symbol
+WJ500V-5.08-2P-14-00A
+Designator
+J3
+Unique ID
+gge18
+LCSC Part Name
+1x2P 5.08mm 直插 排数:1 每排P数:2
+Supplier Part
+C8465
+Manufacturer
+KANGNEX(康奈克斯电气)
+Manufacturer Part
+WJ500V-5.08-2P
+Supplier Footprint
+插件,P=5.08mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/WJ500V-5.08-2P/8959.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_2P-P5.00_WJ500V-5.08-2P
+Number of Positions or Pins
+1x2P
+Pitch
+5.08mm
+Color
+绿色
+Mounting Type
+直插
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Screw Specification
+M2.5
+Current Rating
+18A
+Voltage Rating (Max)
+250V
+Wire Gauge - AWG
+14~30
+Wire Gauge - mm2
+2.5
+Operating Temperature
+-40℃~+105℃
+Height Above Board
+14.07mm
+Name
+WJ500V-5.08-2P
+Description
+结构:1x2P;间距:5.08mm;颜色:绿色;安装类型:直插;排数:1;每排PIN数:2;额定电流:18A;额定电压:250V;线规 - AWG:14~30;线规 - 平方毫米:2.5;工作温度:-40℃~+105℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J4
+FOOTPRINT
+CONN-TH_2P-P5.00_WJ500V-5.08-2P
+PARTTYPE
+WJ500V-5.08-2P
+DESCRIPTION
+结构:1x2P;间距:5.08mm;颜色:绿色;安装类型:直插;排数:1;每排PIN数:2;额定电流:18A;额定电压:250V;线规 - AWG:14~30;线规 - 平方毫米:2.5;工作温度:-40℃~+105℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+WJ500V-5.08-2P
+PCB Layer
+Default
+Symbol
+WJ500V-5.08-2P-14-00A
+Designator
+J4
+Unique ID
+gge19
+LCSC Part Name
+1x2P 5.08mm 直插 排数:1 每排P数:2
+Supplier Part
+C8465
+Manufacturer
+KANGNEX(康奈克斯电气)
+Manufacturer Part
+WJ500V-5.08-2P
+Supplier Footprint
+插件,P=5.08mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/WJ500V-5.08-2P/8959.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_2P-P5.00_WJ500V-5.08-2P
+Number of Positions or Pins
+1x2P
+Pitch
+5.08mm
+Color
+绿色
+Mounting Type
+直插
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Screw Specification
+M2.5
+Current Rating
+18A
+Voltage Rating (Max)
+250V
+Wire Gauge - AWG
+14~30
+Wire Gauge - mm2
+2.5
+Operating Temperature
+-40℃~+105℃
+Height Above Board
+14.07mm
+Name
+WJ500V-5.08-2P
+Description
+结构:1x2P;间距:5.08mm;颜色:绿色;安装类型:直插;排数:1;每排PIN数:2;额定电流:18A;额定电压:250V;线规 - AWG:14~30;线规 - 平方毫米:2.5;工作温度:-40℃~+105℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0402
+PARTTYPE
+0402WGF4122TCE
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:41.2kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0402WGF4122TCE
+PCB Layer
+Default
+Symbol
+0402WGF4122TCE
+Designator
+R1
+Unique ID
+gge20
+LCSC Part Name
+厚膜电阻 41.2kΩ ±1%
+Supplier Part
+C26978
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0402WGF4122TCE
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/0402WGF4122TCE/27727.html
+Supplier
+LCSC
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+Type
+厚膜电阻
+Value
+41.2kΩ
+Tolerance
+±1%
+Power(Watts)
+62.5mW
+Voltage-Supply(Max)
+50V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+41.2kΩ
+Description
+电阻类型:厚膜电阻;阻值:41.2kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0402
+PARTTYPE
+FRC0402F7681TS
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:7.68kΩ;精度:±1%;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+FRC0402F7681TS
+PCB Layer
+Default
+Name
+FRC0402F7681TS
+Designator
+R2
+Symbol
+FRC0402F7681TS
+Unique ID
+gge21
+LCSC Part Name
+厚膜电阻 7.68kΩ ±1% 62.5mW
+Supplier Part
+C2998097
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0402F7681TS
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/FRC0402F7681TS/3471455.html
+Supplier
+LCSC
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+Type
+厚膜电阻
+Value
+7.68kΩ
+Tolerance
+±1%
+Power(Watts)
+62.5mW
+Voltage-Supply(Max)
+50V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:7.68kΩ;精度:±1%;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+RT
+FOOTPRINT
+R0402
+PARTTYPE
+CQ02WGF5232TCE
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:52.3kΩ;精度:±1%;功率:62.5mW;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CQ02WGF5232TCE
+PCB Layer
+Default
+Symbol
+CQ02WGF5232TCE
+Designator
+RT
+Unique ID
+gge22
+LCSC Part Name
+厚膜电阻 52.3kΩ ±1% 62.5mW
+Supplier Part
+C50670333
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+CQ02WGF5232TCE
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CQ02WGF5232TCE/53304398.html
+Supplier
+LCSC
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+Type
+厚膜电阻
+Value
+52.3kΩ
+Tolerance
+±1%
+Power(Watts)
+62.5mW
+Operating Temperature
+-55℃~+155℃
+Name
+52.3kΩ
+Description
+电阻类型:厚膜电阻;阻值:52.3kΩ;精度:±1%;功率:62.5mW;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R1P
+FOOTPRINT
+R0402
+PARTTYPE
+RMC04022M1%N
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:2MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±200ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RMC04022M1%N
+PCB Layer
+Default
+Symbol
+RMC04022M1%N
+Designator
+R1P
+Unique ID
+gge23
+LCSC Part Name
+厚膜电阻 2MΩ ±1% 62.5mW
+Supplier Part
+C269401
+Manufacturer
+Tyohm(幸亚电阻)
+Manufacturer Part
+RMC04022M1%N
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RMC04022M1%2525N/258841.html
+Supplier
+LCSC
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+Type
+厚膜电阻
+Value
+2MΩ
+Tolerance
+±1%
+Power(Watts)
+62.5mW
+Voltage-Supply(Max)
+50V
+Temperature Coefficient
+±200ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+2MΩ
+Description
+电阻类型:厚膜电阻;阻值:2MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±200ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_FB_A
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603JR-070RL
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:0Ω;精度:±5%;功率:100mW;工作电压:75V;温度系数:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RC0603JR-070RL
+PCB Layer
+Default
+Symbol
+RC0603JR-070RL
+Designator
+R_FB_A
+Unique ID
+gge24
+LCSC Part Name
+厚膜电阻 0Ω ±5% 100mW
+Supplier Part
+C95177
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603JR-070RL
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RC0603JR-070RL/96378.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+0Ω
+Tolerance
+±5%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+-
+Operating Temperature
+-55℃~+155℃
+Name
+0Ω
+Description
+电阻类型:厚膜电阻;阻值:0Ω;精度:±5%;功率:100mW;工作电压:75V;温度系数:-;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0402
+PARTTYPE
+AC0402FR-07511KL
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:511kΩ;精度:±1%;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AC0402FR-07511KL
+PCB Layer
+Default
+Symbol
+AC0402FR-07511KL
+Designator
+R5
+Unique ID
+gge25
+LCSC Part Name
+厚膜电阻 511kΩ ±1% 62.5mW
+Supplier Part
+C144750
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+AC0402FR-07511KL
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/AC0402FR-07511KL/156082.html
+Supplier
+LCSC
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+Type
+厚膜电阻
+Value
+511kΩ
+Tolerance
+±1%
+Power(Watts)
+62.5mW
+Voltage-Supply(Max)
+50V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+511kΩ
+Description
+电阻类型:厚膜电阻;阻值:511kΩ;精度:±1%;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0402
+PARTTYPE
+0402WGF1003TCE
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0402WGF1003TCE
+PCB Layer
+Default
+Symbol
+0402WGF1003TCE
+Designator
+R6
+Unique ID
+gge26
+LCSC Part Name
+厚膜电阻 100kΩ ±1%
+Supplier Part
+C25741
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0402WGF1003TCE
+Supplier Footprint
+0402
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html
+Supplier
+LCSC
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+Type
+厚膜电阻
+Value
+100kΩ
+Tolerance
+±1%
+Power(Watts)
+62.5mW
+Voltage-Supply(Max)
+50V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+100kΩ
+Description
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_PG
+FOOTPRINT
+R0402
+PARTTYPE
+0402WGF1003TCE
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0402WGF1003TCE
+PCB Layer
+Default
+Symbol
+0402WGF1003TCE
+Designator
+R_PG
+Unique ID
+gge27
+LCSC Part Name
+厚膜电阻 100kΩ ±1%
+Supplier Part
+C25741
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0402WGF1003TCE
+Supplier Footprint
+0402
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html
+Supplier
+LCSC
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+Type
+厚膜电阻
+Value
+100kΩ
+Tolerance
+±1%
+Power(Watts)
+62.5mW
+Voltage-Supply(Max)
+50V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+100kΩ
+Description
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_BST
+FOOTPRINT
+R0402
+PARTTYPE
+FRC0402F20R0TS
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:20Ω;精度:±1%;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+FRC0402F20R0TS
+PCB Layer
+Default
+Symbol
+FRC0402F20R0TS
+Designator
+R_BST
+Unique ID
+gge28
+LCSC Part Name
+厚膜电阻 20Ω ±1% 62.5mW
+Supplier Part
+C2909334
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0402F20R0TS
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/FRC0402F20R0TS/3186269.html
+Supplier
+LCSC
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+Type
+厚膜电阻
+Value
+20Ω
+Tolerance
+±1%
+Power(Watts)
+62.5mW
+Voltage-Supply(Max)
+50V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+20Ω
+Description
+电阻类型:厚膜电阻;阻值:20Ω;精度:±1%;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_BST
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_BST
+Unique ID
+gge29
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_VCC
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_VCC
+Unique ID
+gge30
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_SNUB
+FOOTPRINT
+R0603
+PARTTYPE
+FRC0603F4R70TS
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:4.7Ω;精度:±1%;精度:±1%;功率:100mW;工作电压:75V;温度系数:±400ppm/℃;温度系数:±400ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+FRC0603F4R70TS
+PCB Layer
+Default
+Symbol
+FRC0603F4R70TS
+Designator
+R_SNUB
+Unique ID
+gge31
+LCSC Part Name
+厚膜电阻 4.7Ω ±1% 100mW
+Supplier Part
+C2907035
+Manufacturer
+FOJAN(富捷)
+Manufacturer Part
+FRC0603F4R70TS
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/FRC0603F4R70TS/3180548.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+4.7Ω
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±400ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+4.7Ω
+Description
+电阻类型:厚膜电阻;阻值:4.7Ω;精度:±1%;精度:±1%;功率:100mW;工作电压:75V;温度系数:±400ppm/℃;温度系数:±400ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C_SNUB
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603JRNPO9BN221
+DESCRIPTION
+容值:220pF;精度:±5%;额定电压:50V;温度系数:NP0;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603JRNPO9BN221
+PCB Layer
+Default
+Symbol
+CC0603JRNPO9BN221
+Designator
+C_SNUB
+Unique ID
+gge32
+LCSC Part Name
+220pF ±5% 50V
+Supplier Part
+C106210
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603JRNPO9BN221
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603JRNPO9BN221/107425.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+220pF
+Tolerance
+±5%
+Voltage Rating
+50V
+Temperature Coefficient
+NP0
+Name
+220pF
+Description
+容值:220pF;精度:±5%;额定电压:50V;温度系数:NP0;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R_LED
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1001T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF1001T5E
+PCB Layer
+Default
+Symbol
+0603WAF1001T5E
+Designator
+R_LED
+Unique ID
+gge33
+LCSC Part Name
+1kΩ ±1% 100mW 厚膜电阻
+Supplier Part
+C21190
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1001T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+1kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+1kΩ
+Description
+电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+D_LED
+FOOTPRINT
+LED0603-RD
+PARTTYPE
+NCD0603R2
+DESCRIPTION
+灯头类型:1mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.6V~2.6V;正向压降(Vf):1.6V~2.6V;功率:65mW;测试电流:25mA;波长:615nm~630nm;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;色温:-;发光强度:150mcd;发光强度:150mcd;发光角度:130°;载带方式:正贴;工作温度:-30℃~+85℃;工作温度:-30℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+NCD0603R2
+PCB Layer
+Default
+Symbol
+FC-1608HRK-620H
+Designator
+D_LED
+Unique ID
+gge34
+LCSC Part Name
+片式发光二极管
+Supplier Part
+C90692
+Manufacturer
+国星光电
+Manufacturer Part
+NCD0603R2
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/NCD0603R2/91880.html
+Supplier
+LCSC
+3D Model Title
+LED0603-RD
+Lamp Holder Type
+1mmx0.8mm方形灯头
+Illumination Color
+红色
+Voltage - Forward(Vf)
+1.6V~2.6V
+Power(Watts)
+65mW
+Test Current
+25mA
+Wavelength - Dominant
+615nm~630nm
+Peak Wavelength
+630nm
+Diode Configuration
+独立二极管
+Lens Color
+无色透明透镜
+Color Temperature
+-
+Luminous Intensity
+150mcd
+Viewing Angle
+130°
+Mounting Style
+正贴
+Operating Temperature
+-30℃~+85℃
+Half wave width
+15nm
+Emitting Material
+-
+Lumens
+-
+ESD Withstand Voltage
+-
+Name
+NCD0603R2
+Description
+灯头类型:1mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.6V~2.6V;正向压降(Vf):1.6V~2.6V;功率:65mW;测试电流:25mA;波长:615nm~630nm;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;色温:-;发光强度:150mcd;发光强度:150mcd;发光角度:130°;载带方式:正贴;工作温度:-30℃~+85℃;工作温度:-30℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP_VIN
+FOOTPRINT
+HDR-TH_LAIL-PZ2.54-1P-L
+PARTTYPE
+LAIL-PZ2.54-1P-L
+DESCRIPTION
+插针结构:1x1P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LAIL-PZ2.54-1P-L
+PCB Layer
+Default
+Name
+LAIL-PZ2.54-1P-L
+Designator
+TP_VIN
+Symbol
+LAIL-PZ2.54-1P-L
+Unique ID
+gge35
+LCSC Part Name
+1x1P 间距:2.54mm 方针 直插
+Supplier Part
+C54950614
+Manufacturer
+LAILAN(莱联)
+Manufacturer Part
+LAIL-PZ2.54-1P-L
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LAIL-PZ2.54-1P-L/58519967.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_LAIL-PZ2.54-1P-L
+Pin Structure
+1x1P
+Pitch
+2.54mm
+Circluar Pins/Square Pins
+方针
+Mounting Type
+直插
+Number of Rows
+单排
+Number of Pins
+1P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+黄铜
+Contact Plating
+金
+Operating Temperature
+-25℃~+80℃
+Color
+黑色
+Description
+插针结构:1x1P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP_VOUT
+FOOTPRINT
+HDR-TH_LAIL-PZ2.54-1P-L
+PARTTYPE
+LAIL-PZ2.54-1P-L
+DESCRIPTION
+插针结构:1x1P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LAIL-PZ2.54-1P-L
+PCB Layer
+Default
+Name
+LAIL-PZ2.54-1P-L
+Designator
+TP_VOUT
+Symbol
+LAIL-PZ2.54-1P-L
+Unique ID
+gge36
+LCSC Part Name
+1x1P 间距:2.54mm 方针 直插
+Supplier Part
+C54950614
+Manufacturer
+LAILAN(莱联)
+Manufacturer Part
+LAIL-PZ2.54-1P-L
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LAIL-PZ2.54-1P-L/58519967.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_LAIL-PZ2.54-1P-L
+Pin Structure
+1x1P
+Pitch
+2.54mm
+Circluar Pins/Square Pins
+方针
+Mounting Type
+直插
+Number of Rows
+单排
+Number of Pins
+1P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+黄铜
+Contact Plating
+金
+Operating Temperature
+-25℃~+80℃
+Color
+黑色
+Description
+插针结构:1x1P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP_SW
+FOOTPRINT
+HDR-TH_LAIL-PZ2.54-1P-L
+PARTTYPE
+LAIL-PZ2.54-1P-L
+DESCRIPTION
+插针结构:1x1P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LAIL-PZ2.54-1P-L
+PCB Layer
+Default
+Name
+LAIL-PZ2.54-1P-L
+Designator
+TP_SW
+Symbol
+LAIL-PZ2.54-1P-L
+Unique ID
+gge37
+LCSC Part Name
+1x1P 间距:2.54mm 方针 直插
+Supplier Part
+C54950614
+Manufacturer
+LAILAN(莱联)
+Manufacturer Part
+LAIL-PZ2.54-1P-L
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LAIL-PZ2.54-1P-L/58519967.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_LAIL-PZ2.54-1P-L
+Pin Structure
+1x1P
+Pitch
+2.54mm
+Circluar Pins/Square Pins
+方针
+Mounting Type
+直插
+Number of Rows
+单排
+Number of Pins
+1P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+黄铜
+Contact Plating
+金
+Operating Temperature
+-25℃~+80℃
+Color
+黑色
+Description
+插针结构:1x1P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+TP_GND
+FOOTPRINT
+HDR-TH_LAIL-PZ2.54-1P-L
+PARTTYPE
+LAIL-PZ2.54-1P-L
+DESCRIPTION
+插针结构:1x1P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LAIL-PZ2.54-1P-L
+PCB Layer
+Default
+Name
+LAIL-PZ2.54-1P-L
+Designator
+TP_GND
+Symbol
+LAIL-PZ2.54-1P-L
+Unique ID
+gge38
+LCSC Part Name
+1x1P 间距:2.54mm 方针 直插
+Supplier Part
+C54950614
+Manufacturer
+LAILAN(莱联)
+Manufacturer Part
+LAIL-PZ2.54-1P-L
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LAIL-PZ2.54-1P-L/58519967.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_LAIL-PZ2.54-1P-L
+Pin Structure
+1x1P
+Pitch
+2.54mm
+Circluar Pins/Square Pins
+方针
+Mounting Type
+直插
+Number of Rows
+单排
+Number of Pins
+1P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6mm
+Insulation Height
+2.5mm
+Length of End Connection Pin
+3mm
+Contact Material
+黄铜
+Contact Plating
+金
+Operating Temperature
+-25℃~+80℃
+Color
+黑色
+Description
+插针结构:1x1P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:1P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J2
+FOOTPRINT
+CONN-TH_2P-P5.00_WJ500V-5.08-2P
+PARTTYPE
+WJ500V-5.08-2P
+DESCRIPTION
+结构:1x2P;间距:5.08mm;颜色:绿色;安装类型:直插;排数:1;每排PIN数:2;额定电流:18A;额定电压:250V;线规 - AWG:14~30;线规 - 平方毫米:2.5;工作温度:-40℃~+105℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+WJ500V-5.08-2P
+PCB Layer
+Default
+Symbol
+WJ500V-5.08-2P-14-00A
+Designator
+J2
+Unique ID
+gge39
+LCSC Part Name
+1x2P 5.08mm 直插 排数:1 每排P数:2
+Supplier Part
+C8465
+Manufacturer
+KANGNEX(康奈克斯电气)
+Manufacturer Part
+WJ500V-5.08-2P
+Supplier Footprint
+插件,P=5.08mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/WJ500V-5.08-2P/8959.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_2P-P5.00_WJ500V-5.08-2P
+Number of Positions or Pins
+1x2P
+Pitch
+5.08mm
+Color
+绿色
+Mounting Type
+直插
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Screw Specification
+M2.5
+Current Rating
+18A
+Voltage Rating (Max)
+250V
+Wire Gauge - AWG
+14~30
+Wire Gauge - mm2
+2.5
+Operating Temperature
+-40℃~+105℃
+Height Above Board
+14.07mm
+Name
+WJ500V-5.08-2P
+Description
+结构:1x2P;间距:5.08mm;颜色:绿色;安装类型:直插;排数:1;每排PIN数:2;额定电流:18A;额定电压:250V;线规 - AWG:14~30;线规 - 平方毫米:2.5;工作温度:-40℃~+105℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+(
+VIN_RAW 
+J1-1 WJ500V-5.08-2P-1 Passive 
+F1-1 1206L150/30NR-1 Passive 
+J2-1 WJ500V-5.08-2P-1 Passive 
+)
+(
+VIN_F 
+F1-2 1206L150/30NR-2 Passive 
+Q1-3 AO3401A_P-D Input   
+)
+(
+VIN 
+Q1-2 AO3401A_P-S Input   
+C_IN1-1 CL32B226KAJNNNE-1 Passive 
+)
+(
+GATE 
+Q1-1 AO3401A_P-G Input   
+D2-1 BZX84-C10,215-A Passive 
+R_GATE-1 RC0603FR-0710KL-1 Input   
+)
+(
+GND 
+C_IN3-2 CL10B104KB8NNNC-2 Passive 
+R1-2 0402WGF4122TCE-2 Input   
+R1-1 0402WGF4122TCE-1 Input   
+R2-2 FRC0402F7681TS-2 Passive 
+R2-1 FRC0402F7681TS-1 Passive 
+RT-1 CQ02WGF5232TCE-1 Passive 
+R1P-2 RMC04022M1%N-2 Passive 
+R1P-1 RMC04022M1%N-1 Passive 
+R_FB_A-2 RC0603JR-070RL-2 Input   
+R5-2 AC0402FR-07511KL-2 Passive 
+R6-2 0402WGF1003TCE-2 Input   
+R6-1 0402WGF1003TCE-1 Input   
+R_SNUB-2 FRC0603F4R70TS-2 Passive 
+C_SNUB-1 CC0603JRNPO9BN221-1 Input   
+C_SNUB-2 CC0603JRNPO9BN221-2 Input   
+)
+(
+PG 
+U1-1 MP4420AGJ-Z-PG Passive 
+R_PG-2 0402WGF1003TCE-2 Input   
+)
+(
+SW 
+U1-3 MP4420AGJ-Z-SW Passive 
+L1-1 MPL-SE5040-100-1 Passive 
+RT-2 CQ02WGF5232TCE-2 Passive 
+C_BST-2 CL10B104KB8NNNC-2 Passive 
+TP_SW-1 LAIL-PZ2.54-1P-L-1 Passive 
+)
+(
+BST 
+U1-5 MP4420AGJ-Z-BST Passive 
+R_BST-1 FRC0402F20R0TS-1 Passive 
+)
+(
+FB 
+U1-8 MP4420AGJ-Z-FB Passive 
+)
+(
+BST_C 
+R_BST-2 FRC0402F20R0TS-2 Passive 
+C_BST-1 CL10B104KB8NNNC-1 Passive 
+)
+(
+LED_A 
+R_LED-2 0603WAF1001T5E-2 Input   
+D_LED-2 NCD0603R2-+ Passive 
+)
