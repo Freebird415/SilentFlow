@@ -1,0 +1,94 @@
+{
+  "name": "SilentFlow_SCH_WZL_v1.0",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-09 00:34:59",
+  "updated_at": "2026-12-09 00:34:59",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "7c7ed989a680fb81",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": {
+    "defaultSheet": "7c7ed989a680fb81",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true
+        }
+      }
+    }
+  },
+  "profile": {
+    "boards": {
+      "7c8d39245eecdf0a": {
+        "uuid": "7c8d39245eecdf0a",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "12fdb7f1580a99c6": {
+        "uuid": "12fdb7f1580a99c6",
+        "name": "Schematic1",
+        "board": "7c8d39245eecdf0a",
+        "source": "",
+        "version": "1796747931224",
+        "updateTime": 1796747931224
+      }
+    },
+    "sheets": {
+      "1d732f5fcd5838ab": {
+        "uuid": "1d732f5fcd5838ab",
+        "title": "P1",
+        "schematic_uuid": "12fdb7f1580a99c6",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796747931224",
+        "updateTime": 1796747931224
+      }
+    },
+    "pcbs": {
+      "5c0c42dd4a72b01c": {
+        "uuid": "5c0c42dd4a72b01c",
+        "title": "PCB1",
+        "board": "7c8d39245eecdf0a",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796740740498",
+        "updateTime": 1796740740498
+      }
+    },
+    "panels": {
+      "100ddbf96721fa08": {
+        "uuid": "100ddbf96721fa08",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}
