@@ -3,7 +3,7 @@
 > 跑自检、写测量/分析脚本前读本文件。
 > 原则：**工具只做可复现的事**；原始数据只读，派生数据另存；不把密钥/本机路径写死。
 >
-> 最后更新：2026-11-15 · v1.0
+> 最后更新：2026-12-09 · v1.1
 
 ## 现有工具
 
@@ -27,6 +27,18 @@ python tools/check_repo.py --strict
 ```
 
 退出码：`0` 无 error；`1` 有问题；`2` 无法运行。`--strict` 时 warning 也算失败。
+
+### `check_netlist.py`
+
+对比 EasyEDA/Protel2 网表与 [`../hardware/schematic/电气连接表.csv`](../hardware/schematic/电气连接表.csv)：
+
+```bash
+python tools/check_netlist.py --netlist path/to/SilentFlow.net --strict
+```
+
+- 默认忽略 DNP 行和 `TP_*` 测试点；`--include-testpoints` 可要求测试点；
+- 检查 missing / wrong net / multiple nets / extra pins / 关键网络成员；
+- 输出 `RESULT: PASS` 才算网表对齐；交接验收必须贴完整输出。
 
 ## Windows 一键脚本
 

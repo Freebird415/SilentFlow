@@ -1,9 +1,16 @@
 # schematic —— 原理图
 
 > 放 EDA 原理图源文件、导出的 PDF、网表与 ERC 报告。
-> 当前状态：**完整电气设计 / 连接表 / ERC 清单已建立；嘉立创 EDA 原理图待画**。
+> 当前状态：**完整电气设计/连接表/ERC 清单已建立；原理图 v1.0 由王政淋重画（交接中）**。
 >
-> 最后更新：2026-12-09 · v1.1
+> 最后更新：2026-12-09 · v1.2
+
+## 交接
+
+- 王政淋/Codex 入口：[`../../handoff/README.md`](../../handoff/README.md)
+- 新工程：`SilentFlow_SCH_WZL_v1.0/`（待交付）
+- 旧 [`SilentFlow_SCH_20261209/`](SilentFlow_SCH_20261209/) 是 v0.1 失败稿，**只读，不要继续修**。
+- 验收：`python tools/check_netlist.py --netlist <net> --strict` 必须输出 `RESULT: PASS`。
 
 ## 当前文件
 
