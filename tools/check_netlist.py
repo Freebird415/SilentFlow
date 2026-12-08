@@ -27,6 +27,14 @@ KEY_NETS = [
 ]
 DNP_MARKERS = ("DNP",)
 NC_NETS = {"NC", "NO_CONNECT", "NO CONNECT", "N/C"}
+# EasyEDA/Protel2 exports physical pin numbers; the CSV uses readable
+# A/K/D/S/G names for polarized parts.  Map netlist numbers -> CSV names.
+PIN_ALIASES = {
+    "D1": {"1": "K", "2": "A"},
+    "Q1": {"1": "G", "2": "S", "3": "D"},
+    "D2": {"1": "A", "2": "NC", "3": "K"},
+    "D_LED": {"1": "K", "2": "A"},
+}
 
 
 def _is_optional(ref: str) -> bool:
@@ -60,13 +68,36 @@ def load_expected(path: Path, include_testpoints: bool = False) -> dict[tuple[st
     return expected
 
 
+def load_ignored_refs(path: Path, include_testpoints: bool = False) -> set[str]:
+    """Refs whose pins may be present in the netlist but are not assembly pins."""
+    ignored: set[str] = set()
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            ref = (row.get("refdes") or "").strip()
+            note = (row.get("note") or "").strip()
+            if not ref:
+                continue
+            if any(marker in note.upper() for marker in DNP_MARKERS):
+                ignored.add(ref)
+            elif not include_testpoints and _is_optional(ref):
+                ignored.add(ref)
+    return ignored
+
+
 def load_netlist(path: Path) -> dict[str, set[tuple[str, str]]]:
     nets: dict[str, set[tuple[str, str]]] = defaultdict(set)
     current: str | None = None
+    started = False
     pattern = re.compile(r"^([A-Za-z0-9_]+)-([A-Za-z0-9]+)(?:\s|$)")
     for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
         line = raw.strip()
         if not line:
+            continue
+        if not started:
+            # EasyEDA/Protel2 files start with a "PROTEL NETLIST 2.0" line and
+            # one or more [...] component-attribute blocks before the netlist.
+            if line == "(":
+                started = True
             continue
         if line == "(":
             current = None
@@ -79,7 +110,10 @@ def load_netlist(path: Path) -> dict[str, set[tuple[str, str]]]:
             continue
         match = pattern.match(line)
         if match:
-            nets[current].add((match.group(1), match.group(2)))
+            ref = match.group(1)
+            pin = match.group(2)
+            pin = PIN_ALIASES.get(ref, {}).get(pin, pin)
+            nets[current].add((ref, pin))
     return dict(nets)
 
 
@@ -103,13 +137,17 @@ def compare(
                 multiple.append(f"{ref}.{pin}: {actual[key]} / {net}")
             actual[key] = net
 
-    missing = sorted(set(expected) - set(actual))
+    ignored = load_ignored_refs(csv_path, include_testpoints=include_testpoints)
+    actual_visible = {key: net for key, net in actual.items() if key[0] not in ignored}
+    multiple = [m for m in multiple if m.split(".", 1)[0] not in ignored]
+
+    missing = sorted(set(expected) - set(actual_visible))
     wrong = sorted(
-        (key, expected[key], actual[key])
-        for key in set(expected) & set(actual)
-        if expected[key] != actual[key]
+        (key, expected[key], actual_visible[key])
+        for key in set(expected) & set(actual_visible)
+        if expected[key] != actual_visible[key]
     )
-    extras = sorted(set(actual) - set(expected))
+    extras = sorted(set(actual_visible) - set(expected))
 
     expected_by_net: dict[str, set[tuple[str, str]]] = defaultdict(set)
     for key, net in expected.items():
@@ -118,10 +156,7 @@ def compare(
     key_ok = True
     for net in KEY_NETS:
         exp = expected_by_net.get(net, set())
-        act = set(nets.get(net, set()))
-        if include_testpoints:
-            exp = {p for p in exp if not _is_optional(p[0])}
-            act = {p for p in act if not _is_optional(p[0])}
+        act = {p for p in nets.get(net, set()) if p[0] not in ignored}
         missing_key = sorted(exp - act)
         extra_key = sorted(act - exp)
         ok = not missing_key and not extra_key
@@ -144,6 +179,8 @@ def compare(
         "netlist": str(netlist_path),
         "expected_pins": len(expected),
         "actual_pins": len(actual),
+        "visible_pins": len(actual_visible),
+        "ignored_pins": len(actual) - len(actual_visible),
         "missing": missing,
         "wrong": wrong,
         "extras": extras,
