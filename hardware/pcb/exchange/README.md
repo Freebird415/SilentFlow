@@ -35,7 +35,8 @@ SilentFlow_PCB_2L_routed_20261210.epro2
 
 | 文件 | 内容 | 来源 |
 |---|---|---|
-| `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-09.epro2` | 李沛阳的 2 层板 PCB 导出（原始文件名） | 2026-12-09 |
+| `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10.epro2` | **最新** 2 层板：L1 改 TDK C404485、圆角、过孔移出小焊盘、个性丝印 | 2026-12-10 |
+| `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-09.epro2` | 上一版 2 层板（历史归档） | 2026-12-09 |
 
 ## 打开方式
 

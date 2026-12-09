@@ -97,6 +97,8 @@ REQUIRED = [
     "handoff/WZL_v2_工作说明.md",
     "handoff/WZL_v2_执行单.md",
     "handoff/v2_最终交付清单.md",
+    "handoff/PCB布线评审_任务卡.md",
+    "handoff/PCB布线评审_WZL_20261210.md",
     "handoff/v2_收到成果后的验收流程.md",
     "handoff/v1.0_审核意见.md",
     "handoff/留言板.md",
