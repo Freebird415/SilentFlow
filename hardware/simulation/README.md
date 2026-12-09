@@ -1,9 +1,9 @@
 # simulation —— 仿真
 
 > 放 MPSmart 工程、模型版本、仿真波形/截图、仿真报告。
-> 当前状态：**空**（MPSmart 未安装/未确认 MP4420A 模型）。
+> 当前状态：**已完成 SilentFlow v2 的 MPSmart 9.20（`MPQ4420A`）核心仿真**，详见 [`SilentFlow_SIM_WZL_v2.md`](SilentFlow_SIM_WZL_v2.md) 与 [`waveforms/`](waveforms/)。
 >
-> 最后更新：2026-11-15 · v1.0
+> 最后更新：2026-12-09 · v2.0
 
 ## 放什么
 
