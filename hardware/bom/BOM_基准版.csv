@@ -1,6 +1,6 @@
 item,refdes,qty,value,description,mpn,package,rating,tolerance,lcsc,source,notes
 1,U1,3,MP4420AGJ-Z,2A 36V synchronous buck,MP4420AGJ-Z,TSOT23-8,VIN 36V/IOUT 2A,-,C7231688,MPS 申请表,主芯片；单板 1 个；3x 申请
-2,L1,3,10uH,MPL-SE5040-100 10uH 3.6A 56mohm,MPL-SE5040-100,5x5mm,3.6A/56mohm,-,C17692103,MPS 申请表,官方推荐；3x 申请；LCSC 仅参考
+2,L1,3,10uH,VLS5045EX-100M 10uH 2.5A 61mohm,VLS5045EX-100M,5x5mm,3.1A sat/2.5A/61mohm,-,C404485,立创采购,替换 MPL-SE5040-100；MPS 上海仓无样品
 3,L2,3,1uH,1uH 9.6A 13.25mohm output post filter,XAL4020-102MEC,4x4mm,9.6A/13.25mohm,-,C4555951,立创采购,后置 LC；DCR 必须 <=20mohm；WZL v1.0 首选
 4,C22U,8,22uF,22uF 25V X5R 1210,CL32B226KAJNNNE,1210,25V,10%,C309062,立创采购,输入/输出主电容；每板 4 个
 5,C0U1,16,0.1uF,0.1uF 50V X7R 0603,CL10B104KB8NNNC,0603,50V,10%,C1591,立创采购,输入/输出/VCC/BST 共用
