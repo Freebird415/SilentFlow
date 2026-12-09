@@ -94,6 +94,7 @@ REQUIRED = [
     "handoff/验收清单.md",
     "handoff/Codex提示词.md",
     "handoff/v2_重做任务书.md",
+    "handoff/WZL_v2_工作说明.md",
     "handoff/v1.0_审核意见.md",
     "handoff/留言板.md",
     "hardware/schematic/SilentFlow_SCH_v0.1.pdf",
