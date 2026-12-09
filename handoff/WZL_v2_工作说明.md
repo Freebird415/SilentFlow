@@ -79,6 +79,8 @@ python tools/check_repo.py --strict
 
 ## 6. 下一步
 
+> 交付前逐项过 [`v2_最终交付清单.md`](v2_最终交付清单.md)；任何一项未过 = 未交付。
+
 1.
 2.
 3.
