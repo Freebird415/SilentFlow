@@ -1,0 +1,25 @@
+item,refdes,qty_per_board,qty_order_2boards,value,description,mpn,manufacturer,package,rating,tolerance,lcsc,channel,notes
+1,U1,1,3,MP4420AGJ-Z,2A 36V synchronous buck converter,MP4420AGJ-Z,MPS,TSOT23-8,36V / 2A,-,C7231688,MPS申请表,单板1颗;MPS表按3x申请(需贴PCB截图);不进普通采购表
+2,L1,1,3,10uH,10uH 3.6A 56mOhm shielded inductor,MPL-SE5040-100,MPS,IND-SMD_L4.9-W4.9_MPL-SE5040,3.6A / 56mOhm,20%,C17692103,MPS申请表,单板1颗;MPS表按3x申请(需贴PCB截图);不进普通采购表
+3,L2,1,3,1uH,1uH 9.6A 13.25mOhm post-filter inductor,XAL4020-102MEC,Coilcraft,IND-SMD_L4.0-W4.0-A,9.6A / 13.25mOhm,20%,C4555951,自购/原厂样品,Coilcraft不进普通采购表;自购/样品优先;未到位时DNP并焊R_L2_BYP=0R兜底
+4,"C_IN1,C_IN2,C_OUT1,C_OUT2",4,8,22uF,22uF 25V X5R 1210 MLCC,CL32B226KAJNNNE,Samsung,C1210,25V,10%,C309062,普通立创采购,输入/输出主储能统一规格;单板4颗,2板8颗(<=20)
+5,"C_IN3,C_OUT3,C_OUT5,C_BST,C_VCC",5,12,0.1uF,100nF 50V X7R 0603 MLCC,CL10B104KB8NNNC,Samsung,C0603,50V,10%,C1591,普通立创采购,高频旁路/BST/VCC统一规格;单板5颗,2板含备件12颗(<=20)
+6,C_OUT4,1,4,10uF,10uF 25V X5R 0805 MLCC,HGC0805R5106K250NSLJ,Chinocera,C0805,25V,10%,C19103847,普通立创采购,后置LC主电容;单板1颗,2板含备件4颗(<=20)
+7,C_SNUB,1,4,220pF,220pF 50V C0G 0603 MLCC,CC0603JRNPO9BN221,YAGEO,C0603,50V,5%,C106210,普通立创采购,SW RC snubber低损耗C0G电容;单板1颗,2板含备件4颗(<=20)
+8,R_BST,1,6,20R,20ohm 1% 0402 E96 resistor,FRC0402F20R0TS,FOJAN,R0402,50V / 62.5mW,1%,C2909334,普通立创采购,BST串联限斜率电阻(手册p.17);单板1颗,2板含备件6颗(<=20)
+9,R1,1,16,41.2k,41.2k 1% 0402 E96 resistor,0402WGF4122TCE,UNI-ROYAL,R0402,50V / 62.5mW,1%,C26978,普通立创采购,反馈上臂主电阻(手册Table 1);留量供万用表配对筛选(<=20)
+10,R2,1,16,7.68k,7.68k 1% 0402 E96 resistor,FRC0402F7681TS,FOJAN,R0402,50V / 62.5mW,1%,C2998097,普通立创采购,反馈下臂主电阻(手册Table 1);留量供万用表配对筛选(<=20)
+11,RT,1,10,52.3k,52.3k 1% 0402 E96 resistor,CQ02WGF5232TCE,UNI-ROYAL,R0402,50V / 62.5mW,1%,C50670333,普通立创采购,T型补偿RT(E96替代手册51k E24);单板1颗(<=20)
+12,R1P,1,10,5.11M,5.11M 1% 0402 E96 resistor,0402WGF5114TCE,UNI-ROYAL,R0402,50V / 62.5mW,1%,C407678,普通立创采购,v2修正:按VFB=0.792V(手册p.4)标称拉至5.007V(0A)/4.989V(1A);E96 1%
+13,R5,1,6,511k,511k 1% 0402 E96 resistor,0402WGF5113TCE,UNI-ROYAL,R0402,50V / 62.5mW,1%,C64042,普通立创采购,EN上分压(12V输入UVLO升10.0V/降8.9V);E96 1%
+14,"R6,R_PG",2,10,100k,100k 1% 0402 E96 resistor,0402WGF1003TCE,UNI-ROYAL,R0402,50V / 62.5mW,1%,C25741,普通立创采购,EN下分压+PG上拉至VCC共用;单板2颗,2板含备件10颗(<=20)
+15,R_GATE,1,4,10k,10k 1% 0603 E96 resistor,RC0603FR-0710KL,YAGEO,R0603,50V / 100mW,1%,C98220,普通立创采购,防反接P-MOS栅极下拉电阻;E96 1%
+16,R_SNUB,1,4,4.75R,4.75ohm 1% 0603 E96 resistor,FRC0603F4R75TS,FOJAN,R0603,75V / 100mW,1%,C5126125,普通立创采购,v2合规替换4.7R E24;1% E96阻尼电阻
+17,R_LED,1,4,1k,1k 1% 0603 E96 resistor,0603WAF1001T5E,UNI-ROYAL,R0603,50V / 100mW,1%,C21190,普通立创采购,5V输出LED限流(~3mA);E96 1%
+18,"R_FB1_BYP,R_FB_A",2,10,0R,0ohm jumper 0603,RC0603JR-070RL,YAGEO,R0603,50V / 1A,Jumper,C95177,普通立创采购,0Ω跳线(按规则备注跳线);默认装2颗,留量兼作R_L2_BYP兜底
+19,D1,1,3,SMBJ15A,15V standoff 600W TVS diode,SMBJ15A,MDD,SMB_L4.6-W3.6-LS5.3-RD,15V / 600W,-,C113988,普通立创采购,输入浪涌保护;2板含备件3颗(<=10)
+20,Q1,1,3,AO3401A,-30V -4A P-channel MOSFET,AO3401A,AOS,SOT-23_L2.9-W1.3-P1.90-LS2.4-BR,-30V / -4A,-,C15127,普通立创采购,输入防反接(D输入S输出,Rds(on)<=50mOhm@10V);2板含备件3颗
+21,D2,1,3,BZX84-C10,10V Zener diode SOT-23,BZX84-C10,215,Nexperia,SOT-23_L2.9-W1.3-P1.90-LS2.4-BR,10V / 250mW,5%,C86780,普通立创采购,Q1 Vgs钳位保护(Pin2 NC);2板含备件3颗(<=10)
+22,D_LED,1,4,RED 0603,Red LED 0603 indicator,NCD0603R2,Nationstar,LED0603-RD,2.0V / 20mA,-,C90692,普通立创采购,5V输出状态指示;2板含备件4颗(<=10)
+23,F1,1,3,1.5A/30V,1.5A hold 30V PPTC fuse,1206L150/30NR,LUTE,F1206,1.5A / 30V,-,C53280174,普通立创采购,输入过流自恢复保险(1A输出时输入约0.45A);2板含备件3颗
+24,"J2,J4",2,2,2.54-1x40P,2.54mm 1x40P pin header (cut 2P),2.54-1x40PZ,Generic,HDR-TH_2P-P2.54-V-M-1,3A / pin,-,C2337,普通立创采购,按规则统一买1x40P排针2条自行剪2P;J1/J3 5.08端子已删除

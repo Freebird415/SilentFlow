@@ -56,7 +56,7 @@ power,C_OUT3,1,VOUT_CORE,output high frequency capacitor,0.1uF 50V 0603 C1591
 power,C_OUT3,2,GND,output high frequency capacitor,
 power,L2,1,VOUT_CORE,post filter inductor,1uH 3A <=15mohm
 power,L2,2,VOUT_LOAD,post filter inductor,
-power,C_OUT4,1,VOUT_LOAD,post filter capacitor,10uF 25V X7R 0805
+power,C_OUT4,1,VOUT_LOAD,post filter capacitor,10uF 25V X5R 0805 C19103847
 power,C_OUT4,2,GND,post filter capacitor,
 power,C_OUT5,1,VOUT_LOAD,post filter high frequency capacitor,0.1uF 50V 0603 C1591
 power,C_OUT5,2,GND,post filter high frequency capacitor,
@@ -68,7 +68,7 @@ feedback,R_FB_B,1,VOUT_LOAD,feedback select load,0R DNP C95177
 feedback,R_FB_B,2,R1_TOP,feedback select load,DNP
 feedback,R1,1,R1_TOP,feedback top,41.2k 0402 C26978
 feedback,R1,2,FB_NODE,feedback top,
-feedback,R1P,1,R1_TOP,feedback top parallel,1.91M 0402
+feedback,R1P,1,R1_TOP,feedback top parallel,5.11M 0402 C407678
 feedback,R1P,2,FB_NODE,feedback top parallel,
 feedback,R1P_TRIM,1,R1_TOP,feedback trim,1.2M-4.3M DNP
 feedback,R1P_TRIM,2,FB_NODE,feedback trim,DNP
@@ -80,7 +80,7 @@ feedback,R2,1,FB_NODE,feedback bottom,7.68k 0402 C2998097
 feedback,R2,2,GND,feedback bottom,
 feedback,RT,1,FB_NODE,t-type resistor,52.3k 0402 C50670333
 feedback,RT,2,FB,t-type resistor,
-snubber,R_SNUB,1,SW,snubber resistor,4.7R 0603 C2907035
+snubber,R_SNUB,1,SW,snubber resistor,4.75R 0603 C5126125
 snubber,R_SNUB,2,SNUB,snubber resistor,
 snubber,C_SNUB,1,SNUB,snubber capacitor,220pF 0603
 snubber,C_SNUB,2,GND,snubber capacitor,
