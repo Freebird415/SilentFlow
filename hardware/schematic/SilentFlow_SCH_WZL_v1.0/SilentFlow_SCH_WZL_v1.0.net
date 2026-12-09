@@ -1557,7 +1557,7 @@ FITTED
 Review
 
 3D Model Title
-IND-SMD_L4.9-W4.9_MPL-SE5040-6R8
+IND-SMD_L4.9-W4.9_MPL-SE5040
 
 *
 ]
@@ -2883,7 +2883,7 @@ R0603
 PARTTYPE
 FRC0603F4R70TS
 DESCRIPTION
-
+电阻类型:厚膜电阻;阻值:4.75Ω;精度:±1%;精度:±1%;功率:100mW;工作电压:75V;温度系数:±400ppm/℃;温度系数:±400ppm/℃;
 Component Kind
 Standard
 Add into BOM
@@ -2901,7 +2901,7 @@ R_SNUB
 Unique ID
 gge43
 Name
-4.7R
+4.75R
 Reuse Block
 
 Group ID
@@ -2911,35 +2911,35 @@ Channel ID
 Manufacturer
 FOJAN
 Manufacturer Part
-FRC0603F4R70TS
+FRC0603F4R75TS
 Supplier
 LCSC
 Supplier Part
-C2907035
+C5126125
 LCSC Part Name
-
+厚膜电阻 4.75Ω ±1% 100mW
 Supplier Footprint
-
+0603
 JLCPCB Part Class
-
+Extended Part
 Datasheet
-
+https://item.szlcsc.com/5126125.html
 Type
-
+厚膜电阻
 Value
-4.7R
+4.75R
 Tolerance
-
+±1%
 Power(Watts)
-
+100mW
 Voltage-Supply(Max)
-
+75V
 Temperature Coefficient
-
+±400ppm/℃
 Operating Temperature
-
+-55℃~+155℃
 Description
-
+电阻类型:厚膜电阻;阻值:4.75Ω;精度:±1%;精度:±1%;功率:100mW;工作电压:75V;温度系数:±400ppm/℃;温度系数:±400ppm/℃;
 Assembly
 
 Review
