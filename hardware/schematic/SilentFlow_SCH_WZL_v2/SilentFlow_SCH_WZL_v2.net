@@ -141,6 +141,62 @@ HDR-M-2.54_1x2
 ]
 [
 DESIGNATOR
+J4
+FOOTPRINT
+HDR-TH_2P-P2.54-V-M-1
+PARTTYPE
+HDR-M_2.54_1x2P
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HDR-M_2.54_1x2P
+PCB Layer
+Default
+Symbol
+210S-1*2P L=11.6MMGold-plated black
+Designator
+J4
+Unique ID
+gge31
+Name
+2.54mm 2P
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Generic
+Manufacturer Part
+2.54-1x40PZ (cut 2P)
+Supplier
+LCSC
+Supplier Part
+C2337
+Supplier Footprint
+
+Description
+
+Value
+2.54mm 2P
+Assembly
+
+Review
+
+3D Model Title
+HDR-M-2.54_1x2
+
+*
+]
+[
+DESIGNATOR
 F1
 FOOTPRINT
 F1206
@@ -389,6 +445,228 @@ R0603
 ]
 [
 DESIGNATOR
+R_L2_BYP
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603JR-070RL
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+RC0603JR-070RL
+PCB Layer
+Default
+Symbol
+RC0603JR-070RL
+Designator
+R_L2_BYP
+Unique ID
+gge27
+Name
+DNP 0R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+YAGEO(å½å·¨)
+Manufacturer Part
+RC0603JR-070RL
+Supplier
+LCSC
+Supplier Part
+C95177
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+DNP 0R
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+Assembly
+DNP
+Review
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R_FB_A
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603JR-070RL
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+RC0603JR-070RL
+PCB Layer
+Default
+Symbol
+RC0603JR-070RL
+Designator
+R_FB_A
+Unique ID
+gge34
+Name
+0R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+YAGEO
+Manufacturer Part
+RC0603JR-070RL
+Supplier
+LCSC
+Supplier Part
+C95177
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+0R
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+Assembly
+FITTED
+Review
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R_FB_B
+FOOTPRINT
+R0603
+PARTTYPE
+RC0603JR-070RL
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+RC0603JR-070RL
+PCB Layer
+Default
+Symbol
+RC0603JR-070RL
+Designator
+R_FB_B
+Unique ID
+gge35
+Name
+DNP 0R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+YAGEO(å½å·¨)
+Manufacturer Part
+RC0603JR-070RL
+Supplier
+LCSC
+Supplier Part
+C95177
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+DNP 0R
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+Assembly
+DNP
+Review
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
 FB1
 FOOTPRINT
 L0603
@@ -522,6 +800,74 @@ Description
 
 Assembly
 DNP
+Review
+
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+
+*
+]
+[
+DESIGNATOR
+C_OUT4
+FOOTPRINT
+C0805
+PARTTYPE
+HGC0805R5106K250NSLJ
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+HGC0805R5106K250NSLJ
+PCB Layer
+Default
+Symbol
+HGC0805R5106K250NSLJ
+Designator
+C_OUT4
+Unique ID
+gge28
+Name
+10uF/25V X5R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Chinocera
+Manufacturer Part
+HGC0805R5106K250NSLJ
+Supplier
+LCSC
+Supplier Part
+C19103847
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+10uF/25V X5R
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+Assembly
+FITTED
 Review
 
 3D Model Title
@@ -907,572 +1253,6 @@ C1210_L3.2-W2.5-H2.5
 ]
 [
 DESIGNATOR
-C_IN3
-FOOTPRINT
-C0603
-PARTTYPE
-CL10B104KB8NNNC
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL10B104KB8NNNC
-PCB Layer
-Default
-Symbol
-CL10B104KB8NNNC
-Designator
-C_IN3
-Unique ID
-gge14
-Name
-100nF/50V
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-Samsung
-Manufacturer Part
-CL10B104KB8NNNC
-Supplier
-LCSC
-Supplier Part
-C1591
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Value
-100nF/50V
-Tolerance
-
-Voltage Rating
-
-Temperature Coefficient
-
-Description
-
-Assembly
-FITTED
-Review
-
-3D Model Title
-C0603_L1.6-W0.8-H0.8
-
-*
-]
-[
-DESIGNATOR
-R_BST
-FOOTPRINT
-R0402
-PARTTYPE
-FRC0402F20R0TS
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-FRC0402F20R0TS
-PCB Layer
-Default
-Symbol
-FRC0402F20R0TS
-Designator
-R_BST
-Unique ID
-gge15
-Name
-20R
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-FOJAN
-Manufacturer Part
-FRC0402F20R0TS
-Supplier
-LCSC
-Supplier Part
-C2909334
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Type
-
-Value
-20R
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Description
-
-Assembly
-FITTED
-Review
-
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-C_BST
-FOOTPRINT
-C0603
-PARTTYPE
-CL10B104KB8NNNC
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL10B104KB8NNNC
-PCB Layer
-Default
-Symbol
-CL10B104KB8NNNC
-Designator
-C_BST
-Unique ID
-gge16
-Name
-100nF/50V
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-Samsung
-Manufacturer Part
-CL10B104KB8NNNC
-Supplier
-LCSC
-Supplier Part
-C1591
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Value
-100nF/50V
-Tolerance
-
-Voltage Rating
-
-Temperature Coefficient
-
-Description
-
-Assembly
-FITTED
-Review
-
-3D Model Title
-C0603_L1.6-W0.8-H0.8
-
-*
-]
-[
-DESIGNATOR
-R6
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF1003TCE
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF1003TCE
-PCB Layer
-Default
-Symbol
-0402WGF1003TCE
-Designator
-R6
-Unique ID
-gge18
-Name
-100k
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL
-Manufacturer Part
-0402WGF1003TCE
-Supplier
-LCSC
-Supplier Part
-C25741
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Type
-
-Value
-100k
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Description
-
-Assembly
-FITTED
-Review
-
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-C_EN
-FOOTPRINT
-C0603
-PARTTYPE
-CL10B104KB8NNNC
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-no
-Convert to PCB
-yes
-Device
-CL10B104KB8NNNC
-PCB Layer
-Default
-Symbol
-CL10B104KB8NNNC
-Designator
-C_EN
-Unique ID
-gge19
-Name
-DNP 10nF
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(ä¸æ)
-Supplier
-LCSC
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Value
-DNP 10nF
-Tolerance
-
-Voltage Rating
-
-Temperature Coefficient
-
-Description
-
-Assembly
-DNP
-Review
-Value per inputs; final procurement/footprint review required
-Supplier Part
-C1591
-Manufacturer Part
-CL10B104KB8NNNC
-3D Model Title
-C0603_L1.6-W0.8-H0.8
-
-*
-]
-[
-DESIGNATOR
-R_PG
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF1003TCE
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF1003TCE
-PCB Layer
-Default
-Symbol
-0402WGF1003TCE
-Designator
-R_PG
-Unique ID
-gge20
-Name
-100k
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL
-Manufacturer Part
-0402WGF1003TCE
-Supplier
-LCSC
-Supplier Part
-C25741
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Type
-
-Value
-100k
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Description
-
-Assembly
-
-Review
-
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-C_VCC
-FOOTPRINT
-C0603
-PARTTYPE
-CL10B104KB8NNNC
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL10B104KB8NNNC
-PCB Layer
-Default
-Symbol
-CL10B104KB8NNNC
-Designator
-C_VCC
-Unique ID
-gge21
-Name
-100nF/50V
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-Samsung
-Manufacturer Part
-CL10B104KB8NNNC
-Supplier
-LCSC
-Supplier Part
-C1591
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Value
-100nF/50V
-Tolerance
-
-Voltage Rating
-
-Temperature Coefficient
-
-Description
-
-Assembly
-
-Review
-
-3D Model Title
-C0603_L1.6-W0.8-H0.8
-
-*
-]
-[
-DESIGNATOR
-L1
-FOOTPRINT
-IND-SMD_L4.9-W4.9_MPL-SE5040
-PARTTYPE
-MPL-SE5040-100
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-MPL-SE5040-100
-PCB Layer
-Default
-Symbol
-MPL-SE5040-100
-Designator
-L1
-Unique ID
-gge22
-Name
-10uH
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-MPS
-Manufacturer Part
-MPL-SE5040-100
-Supplier
-LCSC
-Supplier Part
-C17692103
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Value
-10uH
-Tolerance
-
-Current Rating
-
-Current - Saturation(Isat)
-
-DC Resistance(DCR)
-
-Ratings
-
-Description
-
-Assembly
-FITTED
-Review
-
-3D Model Title
-IND-SMD_L4.9-W4.9_MPL-SE5040
-
-*
-]
-[
-DESIGNATOR
 C_OUT1
 FOOTPRINT
 C1210
@@ -1609,6 +1389,278 @@ C1210_L3.2-W2.5-H2.5
 ]
 [
 DESIGNATOR
+C_IN3
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_IN3
+Unique ID
+gge14
+Name
+100nF/50V
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Samsung
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier
+LCSC
+Supplier Part
+C1591
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+100nF/50V
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+Assembly
+FITTED
+Review
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C_BST
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_BST
+Unique ID
+gge16
+Name
+100nF/50V
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Samsung
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier
+LCSC
+Supplier Part
+C1591
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+100nF/50V
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+Assembly
+FITTED
+Review
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C_EN
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_EN
+Unique ID
+gge19
+Name
+DNP 10nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+SAMSUNG(ä¸æ)
+Supplier
+LCSC
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+DNP 10nF
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+Assembly
+DNP
+Review
+Value per inputs; final procurement/footprint review required
+Supplier Part
+C1591
+Manufacturer Part
+CL10B104KB8NNNC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C_VCC
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C_VCC
+Unique ID
+gge21
+Name
+100nF/50V
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Samsung
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier
+LCSC
+Supplier Part
+C1591
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+100nF/50V
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+Assembly
+
+Review
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
 C_OUT3
 FOOTPRINT
 C0603
@@ -1672,148 +1724,6 @@ Review
 
 3D Model Title
 C0603_L1.6-W0.8-H0.8
-
-*
-]
-[
-DESIGNATOR
-R_L2_BYP
-FOOTPRINT
-R0603
-PARTTYPE
-RC0603JR-070RL
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-no
-Convert to PCB
-yes
-Device
-RC0603JR-070RL
-PCB Layer
-Default
-Symbol
-RC0603JR-070RL
-Designator
-R_L2_BYP
-Unique ID
-gge27
-Name
-DNP 0R
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-YAGEO(å½å·¨)
-Manufacturer Part
-RC0603JR-070RL
-Supplier
-LCSC
-Supplier Part
-C95177
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Type
-
-Value
-DNP 0R
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Description
-
-Assembly
-DNP
-Review
-
-3D Model Title
-R0603
-
-*
-]
-[
-DESIGNATOR
-C_OUT4
-FOOTPRINT
-C0805
-PARTTYPE
-HGC0805R5106K250NSLJ
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-HGC0805R5106K250NSLJ
-PCB Layer
-Default
-Symbol
-HGC0805R5106K250NSLJ
-Designator
-C_OUT4
-Unique ID
-gge28
-Name
-10uF/25V X5R
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-Chinocera
-Manufacturer Part
-HGC0805R5106K250NSLJ
-Supplier
-LCSC
-Supplier Part
-C19103847
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Value
-10uF/25V X5R
-Tolerance
-
-Voltage Rating
-
-Temperature Coefficient
-
-Description
-
-Assembly
-FITTED
-Review
-
-3D Model Title
-C0805_L2.0-W1.3-H1.3
 
 *
 ]
@@ -1887,11 +1797,11 @@ C0603_L1.6-W0.8-H0.8
 ]
 [
 DESIGNATOR
-J4
+R_BST
 FOOTPRINT
-HDR-TH_2P-P2.54-V-M-1
+R0402
 PARTTYPE
-HDR-M_2.54_1x2P
+FRC0402F20R0TS
 DESCRIPTION
 
 Component Kind
@@ -1901,17 +1811,17 @@ yes
 Convert to PCB
 yes
 Device
-HDR-M_2.54_1x2P
+FRC0402F20R0TS
 PCB Layer
 Default
 Symbol
-210S-1*2P L=11.6MMGold-plated black
+FRC0402F20R0TS
 Designator
-J4
+R_BST
 Unique ID
-gge31
+gge15
 Name
-2.54mm 2P
+20R
 Reuse Block
 
 Group ID
@@ -1919,25 +1829,263 @@ Group ID
 Channel ID
 
 Manufacturer
-Generic
+FOJAN
 Manufacturer Part
-2.54-1x40PZ (cut 2P)
+FRC0402F20R0TS
 Supplier
 LCSC
 Supplier Part
-C2337
+C2909334
+LCSC Part Name
+
 Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+20R
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
 
 Description
 
+Assembly
+FITTED
+Review
+
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0402
+PARTTYPE
+0402WGF1003TCE
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0402WGF1003TCE
+PCB Layer
+Default
+Symbol
+0402WGF1003TCE
+Designator
+R6
+Unique ID
+gge18
+Name
+100k
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL
+Manufacturer Part
+0402WGF1003TCE
+Supplier
+LCSC
+Supplier Part
+C25741
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
 Value
-2.54mm 2P
+100k
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+Assembly
+FITTED
+Review
+
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+
+*
+]
+[
+DESIGNATOR
+R_PG
+FOOTPRINT
+R0402
+PARTTYPE
+0402WGF1003TCE
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0402WGF1003TCE
+PCB Layer
+Default
+Symbol
+0402WGF1003TCE
+Designator
+R_PG
+Unique ID
+gge20
+Name
+100k
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL
+Manufacturer Part
+0402WGF1003TCE
+Supplier
+LCSC
+Supplier Part
+C25741
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+100k
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
 Assembly
 
 Review
 
 3D Model Title
-HDR-M-2.54_1x2
+R0402_L1.0-W0.5-H0.4
+
+*
+]
+[
+DESIGNATOR
+L1
+FOOTPRINT
+IND-SMD_L4.9-W4.9_MPL-SE5040
+PARTTYPE
+MPL-SE5040-100
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+MPL-SE5040-100
+PCB Layer
+Default
+Symbol
+MPL-SE5040-100
+Designator
+L1
+Unique ID
+gge22
+Name
+10uH
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+MPS
+Manufacturer Part
+MPL-SE5040-100
+Supplier
+LCSC
+Supplier Part
+C17692103
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+10uH
+Tolerance
+
+Current Rating
+
+Current - Saturation(Isat)
+
+DC Resistance(DCR)
+
+Ratings
+
+Description
+
+Assembly
+FITTED
+Review
+
+3D Model Title
+IND-SMD_L4.9-W4.9_MPL-SE5040
 
 *
 ]
@@ -2115,154 +2263,6 @@ LED0603-RD
 ]
 [
 DESIGNATOR
-R_FB_A
-FOOTPRINT
-R0603
-PARTTYPE
-RC0603JR-070RL
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-RC0603JR-070RL
-PCB Layer
-Default
-Symbol
-RC0603JR-070RL
-Designator
-R_FB_A
-Unique ID
-gge34
-Name
-0R
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-YAGEO
-Manufacturer Part
-RC0603JR-070RL
-Supplier
-LCSC
-Supplier Part
-C95177
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Type
-
-Value
-0R
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Description
-
-Assembly
-FITTED
-Review
-
-3D Model Title
-R0603
-
-*
-]
-[
-DESIGNATOR
-R_FB_B
-FOOTPRINT
-R0603
-PARTTYPE
-RC0603JR-070RL
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-no
-Convert to PCB
-yes
-Device
-RC0603JR-070RL
-PCB Layer
-Default
-Symbol
-RC0603JR-070RL
-Designator
-R_FB_B
-Unique ID
-gge35
-Name
-DNP 0R
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-YAGEO(å½å·¨)
-Manufacturer Part
-RC0603JR-070RL
-Supplier
-LCSC
-Supplier Part
-C95177
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Type
-
-Value
-DNP 0R
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Description
-
-Assembly
-DNP
-Review
-
-3D Model Title
-R0603
-
-*
-]
-[
-DESIGNATOR
 R1
 FOOTPRINT
 R0402
@@ -2411,6 +2411,80 @@ R0402_L1.0-W0.5-H0.4
 ]
 [
 DESIGNATOR
+R2P_TRIM
+FOOTPRINT
+R0402
+PARTTYPE
+0402WGF4122TCE
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+0402WGF4122TCE
+PCB Layer
+Default
+Symbol
+0402WGF4122TCE
+Designator
+R2P_TRIM
+Unique ID
+gge41
+Name
+DNP 1M-10M
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+UNI-ROYAL(åå£°)
+Supplier
+LCSC
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Type
+
+Value
+DNP 1M-10M
+Tolerance
+
+Power(Watts)
+
+Voltage-Supply(Max)
+
+Temperature Coefficient
+
+Operating Temperature
+
+Description
+
+Assembly
+DNP
+Review
+Value per inputs; final procurement/footprint review required
+Supplier Part
+C26978
+Manufacturer Part
+0402WGF4122TCE
+3D Model Title
+R0402_L1.0-W0.5-H0.4
+
+*
+]
+[
+DESIGNATOR
 C_FF
 FOOTPRINT
 C0603
@@ -2472,6 +2546,74 @@ Supplier Part
 C106210
 Manufacturer Part
 CC0603JRNPO9BN221
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C_SNUB
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603JRNPO9BN221
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603JRNPO9BN221
+PCB Layer
+Default
+Symbol
+CC0603JRNPO9BN221
+Designator
+C_SNUB
+Unique ID
+gge44
+Name
+220pF C0G
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+YAGEO
+Manufacturer Part
+CC0603JRNPO9BN221
+Supplier
+LCSC
+Supplier Part
+C106210
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Value
+220pF C0G
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+Assembly
+FITTED
+Review
+
 3D Model Title
 C0603_L1.6-W0.8-H0.8
 
@@ -2546,80 +2688,6 @@ Assembly
 FITTED
 Review
 
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-R2P_TRIM
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF4122TCE
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-no
-Convert to PCB
-yes
-Device
-0402WGF4122TCE
-PCB Layer
-Default
-Symbol
-0402WGF4122TCE
-Designator
-R2P_TRIM
-Unique ID
-gge41
-Name
-DNP 1M-10M
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(åå£°)
-Supplier
-LCSC
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Type
-
-Value
-DNP 1M-10M
-Tolerance
-
-Power(Watts)
-
-Voltage-Supply(Max)
-
-Temperature Coefficient
-
-Operating Temperature
-
-Description
-
-Assembly
-DNP
-Review
-Value per inputs; final procurement/footprint review required
-Supplier Part
-C26978
-Manufacturer Part
-0402WGF4122TCE
 3D Model Title
 R0402_L1.0-W0.5-H0.4
 
@@ -2766,74 +2834,6 @@ Review
 
 3D Model Title
 R0603
-
-*
-]
-[
-DESIGNATOR
-C_SNUB
-FOOTPRINT
-C0603
-PARTTYPE
-CC0603JRNPO9BN221
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CC0603JRNPO9BN221
-PCB Layer
-Default
-Symbol
-CC0603JRNPO9BN221
-Designator
-C_SNUB
-Unique ID
-gge44
-Name
-220pF C0G
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-YAGEO
-Manufacturer Part
-CC0603JRNPO9BN221
-Supplier
-LCSC
-Supplier Part
-C106210
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Value
-220pF C0G
-Tolerance
-
-Voltage Rating
-
-Temperature Coefficient
-
-Description
-
-Assembly
-FITTED
-Review
-
-3D Model Title
-C0603_L1.6-W0.8-H0.8
 
 *
 ]
@@ -3646,28 +3646,34 @@ Designator
 R1P
 Unique ID
 gge61
-LCSC Part Name
-5.11MΩ ±1% 62.5mW 厚膜电阻
-Supplier Part
-C407678
+Name
+5.11M
+Reuse Block
+
+Group ID
+
+Channel ID
+
 Manufacturer
-UNI-ROYAL
+UNI-ROYAL(厚声)
 Manufacturer Part
 0402WGF5114TCE
+Supplier
+LCSC
+Supplier Part
+C407678
+LCSC Part Name
+5.11MΩ ±1% 62.5mW 厚膜电阻
 Supplier Footprint
 0402
 JLCPCB Part Class
 Extended Part
 Datasheet
 https://item.szlcsc.com/datasheet/0402WGF5114TCE/396235.html
-Supplier
-LCSC
-3D Model Title
-R0402_L1.0-W0.5-H0.4
 Type
 厚膜电阻
 Value
-5.11M
+5.11MΩ
 Tolerance
 ±1%
 Power(Watts)
@@ -3678,16 +3684,10 @@ Temperature Coefficient
 ±100ppm/℃
 Operating Temperature
 -55℃~+155℃
-Name
-5.11M
 Description
 电阻类型:厚膜电阻;阻值:5.11MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Reuse Block
-
-Group ID
-
-Channel ID
-
+3D Model Title
+R0402_L1.0-W0.5-H0.4
 
 *
 ]
@@ -3720,25 +3720,25 @@ TP_SW-1 Test-Point-1 Input
 GND 
 U1-4 MP4420AGJ-Z-GND Passive 
 J2-2 HDR-M_2.54_1x2P-2 Passive 
+J4-2 HDR-M_2.54_1x2P-2 Passive 
 D1-2 SMBJ15A_C113988-A Passive 
 C_IN4-2 HGC0805R5106K250NSLJ-2 Passive 
+C_OUT4-2 HGC0805R5106K250NSLJ-2 Passive 
 R_GATE-2 RC0603FR-0710KL-2 Input   
 C_IN1-2 CL32B226KAJNNNE-2 Passive 
 C_IN2-2 CL32B226KAJNNNE-2 Passive 
-C_IN3-2 CL10B104KB8NNNC-2 Passive 
-R6-2 0402WGF1003TCE-2 Input   
-C_EN-2 CL10B104KB8NNNC-2 Passive 
-C_VCC-2 CL10B104KB8NNNC-2 Passive 
 C_OUT1-2 CL32B226KAJNNNE-2 Passive 
 C_OUT2-2 CL32B226KAJNNNE-2 Passive 
+C_IN3-2 CL10B104KB8NNNC-2 Passive 
+C_EN-2 CL10B104KB8NNNC-2 Passive 
+C_VCC-2 CL10B104KB8NNNC-2 Passive 
 C_OUT3-2 CL10B104KB8NNNC-2 Passive 
-C_OUT4-2 HGC0805R5106K250NSLJ-2 Passive 
 C_OUT5-2 CL10B104KB8NNNC-2 Passive 
-J4-2 HDR-M_2.54_1x2P-2 Passive 
+R6-2 0402WGF1003TCE-2 Input   
 D_LED-1 NCD0603R2-- Passive 
-R2-2 FRC0402F7681TS-2 Passive 
 R2P_TRIM-2 0402WGF4122TCE-2 Input   
 C_SNUB-2 CC0603JRNPO9BN221-2 Input   
+R2-2 FRC0402F7681TS-2 Passive 
 TP_GND1-1 Test-Point-1 Input   
 TP_GND2-1 Test-Point-1 Input   
 )
@@ -3751,16 +3751,16 @@ TP_BST-1 Test-Point-1 Input
 (
 EN 
 U1-6 MP4420AGJ-Z-EN/SYNC Passive 
-R6-1 0402WGF1003TCE-1 Input   
 C_EN-1 CL10B104KB8NNNC-1 Passive 
+R6-1 0402WGF1003TCE-1 Input   
 TP_EN-1 Test-Point-1 Input   
 R5-2 0402WGF5113TCE-2 Passive 
 )
 (
 VCC 
 U1-7 MP4420AGJ-Z-VCC Passive 
-R_PG-1 0402WGF1003TCE-1 Input   
 C_VCC-1 CL10B104KB8NNNC-1 Passive 
+R_PG-1 0402WGF1003TCE-1 Input   
 TP_VCC-1 Test-Point-1 Input   
 )
 (
@@ -3774,6 +3774,17 @@ VIN_RAW
 J2-1 HDR-M_2.54_1x2P-1 Passive 
 F1-1 1206L150/30NR-1 Passive 
 TP_VIN_RAW-1 Test-Point-1 Input   
+)
+(
+VOUT_LOAD 
+J4-1 HDR-M_2.54_1x2P-1 Passive 
+R_L2_BYP-2 RC0603JR-070RL-2 Input   
+R_FB_B-1 RC0603JR-070RL-1 Input   
+C_OUT4-1 HGC0805R5106K250NSLJ-1 Passive 
+C_OUT5-1 CL10B104KB8NNNC-1 Passive 
+R_LED-1 0603WAF1001T5E-1 Input   
+TP_VOUT-1 Test-Point-1 Input   
+L2-2 XAL4020-102MEC-2 Passive 
 )
 (
 VIN_F 
@@ -3790,42 +3801,15 @@ C_IN4-1 HGC0805R5106K250NSLJ-1 Passive
 Q1-3 AO3401A_C15127-D Passive 
 )
 (
-GATE 
-Q1-1 AO3401A_C15127-G Passive 
-D2-1 BZX84-C10,215-A Passive 
-R_GATE-1 RC0603FR-0710KL-1 Input   
-)
-(
-BST_C 
-R_BST-2 FRC0402F20R0TS-2 Passive 
-C_BST-1 CL10B104KB8NNNC-1 Passive 
-)
-(
 VOUT_CORE 
-L1-2 MPL-SE5040-100-2 Passive 
+R_L2_BYP-1 RC0603JR-070RL-1 Input   
+R_FB_A-1 RC0603JR-070RL-1 Input   
 C_OUT1-1 CL32B226KAJNNNE-1 Passive 
 C_OUT2-1 CL32B226KAJNNNE-1 Passive 
 C_OUT3-1 CL10B104KB8NNNC-1 Passive 
-R_L2_BYP-1 RC0603JR-070RL-1 Input   
-R_FB_A-1 RC0603JR-070RL-1 Input   
+L1-2 MPL-SE5040-100-2 Passive 
 TP_VOUT_CORE-1 Test-Point-1 Input   
 L2-1 XAL4020-102MEC-1 Passive 
-)
-(
-VOUT_LOAD 
-R_L2_BYP-2 RC0603JR-070RL-2 Input   
-C_OUT4-1 HGC0805R5106K250NSLJ-1 Passive 
-C_OUT5-1 CL10B104KB8NNNC-1 Passive 
-J4-1 HDR-M_2.54_1x2P-1 Passive 
-R_LED-1 0603WAF1001T5E-1 Input   
-R_FB_B-1 RC0603JR-070RL-1 Input   
-TP_VOUT-1 Test-Point-1 Input   
-L2-2 XAL4020-102MEC-2 Passive 
-)
-(
-LED_A 
-R_LED-2 0603WAF1001T5E-2 Input   
-D_LED-2 NCD0603R2-+ Passive 
 )
 (
 R1_TOP 
@@ -3837,17 +3821,33 @@ C_FF-1 CC0603JRNPO9BN221-1 Input
 R1P-1 0402WGF5114TCE-1 Passive 
 )
 (
+GATE 
+Q1-1 AO3401A_C15127-G Passive 
+D2-1 BZX84-C10,215-A Passive 
+R_GATE-1 RC0603FR-0710KL-1 Input   
+)
+(
+BST_C 
+C_BST-1 CL10B104KB8NNNC-1 Passive 
+R_BST-2 FRC0402F20R0TS-2 Passive 
+)
+(
+LED_A 
+R_LED-2 0603WAF1001T5E-2 Input   
+D_LED-2 NCD0603R2-+ Passive 
+)
+(
 FB_NODE 
 R1-2 0402WGF4122TCE-2 Input   
 R1P_TRIM-2 0402WGF4122TCE-2 Input   
+R2P_TRIM-1 0402WGF4122TCE-1 Input   
 C_FF-2 CC0603JRNPO9BN221-2 Input   
 R2-1 FRC0402F7681TS-1 Passive 
-R2P_TRIM-1 0402WGF4122TCE-1 Input   
 RT-1 CQ02WGF5232TCE-1 Passive 
 R1P-2 0402WGF5114TCE-2 Passive 
 )
 (
 SNUB 
-R_SNUB-2 FRC0603F4R70TS-2 Passive 
 C_SNUB-1 CC0603JRNPO9BN221-1 Input   
+R_SNUB-2 FRC0603F4R70TS-2 Passive 
 )

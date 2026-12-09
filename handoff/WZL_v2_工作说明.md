@@ -1,8 +1,8 @@
 # WZL v2 工作说明与进度
 
-> 作者：王政淋 · 最后更新：2026-12-09 13:40
-> 分支：`feat/wzl-v2` · 基于 `main` (`e643094`) 同步合并
-> 当前阶段：**阶段一完成（可打开原理图 + 可打开 PCB 摆位工程 + 坐标 + 可视化布线参考图 + 合规 BOM + 文档）**
+> 作者：王政淋 · 最后更新：2026-12-09 17:22
+> 分支：`feat/wzl-v2` · 基于 `main` (`f9424a9`) 同步合并
+> 当前阶段：**阶段一完成（P0 工程结构已根治修复：同一 `.eprj3` 冷启 `P1 + PCB1` 双文档可打开；另附阶段二四层布线参考版）**
 > 阅读顺序：**先看 §0 一页结论**；细节再看后面。
 > 执行顺序：[`WZL_v2_执行单.md`](WZL_v2_执行单.md)；验收门槛：[`v2_最终交付清单.md`](v2_最终交付清单.md)。
 
@@ -10,17 +10,17 @@
 
 | 项 | 状态 | 证据 |
 |---|---|---|
-| 原理图可打开 | ✅ 完成 | [`hardware/schematic/SilentFlow_SCH_WZL_v2/SilentFlow_SCH_WZL_v2.eprj3`](../hardware/schematic/SilentFlow_SCH_WZL_v2/SilentFlow_SCH_WZL_v2.eprj3)（V4.1.126 原生），ERC **0 fatalError / 0 error / 2 非电气 warn**，[`SilentFlow_SCH_WZL_v2.png`](../hardware/schematic/SilentFlow_SCH_WZL_v2/SilentFlow_SCH_WZL_v2.png) |
-| PCB 摆位工程可打开 | ✅ 完成 | [`hardware/pcb/SilentFlow_PCB_WZL_v2/SilentFlow_PCB_WZL_v2.eprj3`](../hardware/pcb/SilentFlow_PCB_WZL_v2/SilentFlow_PCB_WZL_v2.eprj3)（同时已同步入 `SilentFlow_SCH_WZL_v2.eprj3`，均含原理图+PCB），`dmt_Pcb.getAllPcbsInfo()` 实测非空（`PCB1`, uuid `5c0c42dd4a72b01c`），实板截图 [`SilentFlow_PCB_WZL_v2.png`](../hardware/pcb/SilentFlow_PCB_WZL_v2/SilentFlow_PCB_WZL_v2.png) |
-| 元件全部摆好 | ✅ 完成 | 实板 **54 / 54** 颗元件（已删 `J1/J3`）+ **4 颗 M2.2 安装孔** + **12 颗 `Ø1.20 mm` 测试点顶层探针焊盘** + 4 层叠层 + `30.0×24.0 mm` 板框 + 丝印，全部与 [`布局坐标_WZL_v2.csv`](../hardware/pcb/布局坐标_WZL_v2.csv) 1:1 同步，0 焊盘碰撞 |
-| 15×15 核心 | ✅ 完成 | `Document` 层已绘 `(7.50,4.50)→(22.50,19.50)` 框；V4.1.126 实测 26 颗核心元件（含全部核心 DNP）焊盘最外包络 **`14.44 × 14.52 mm ≤ 15.00 × 15.00 mm`**（余量 ≥0.48 mm） |
-| 布线参考图 | ✅ 完成 | [`布线参考_WZL_v2.svg`](../hardware/pcb/布线参考_WZL_v2.svg) / [`布线参考_WZL_v2.png`](../hardware/pcb/布线参考_WZL_v2.png)（`3200×2200`，画清 19 网路径/层/线宽/过孔/L2 镜像回流/7 步顺序）+ [`布局示意图_WZL_v2.svg`](../hardware/pcb/布局示意图_WZL_v2.svg) / [`PNG`](../hardware/pcb/布局示意图_WZL_v2.png) |
-| 实际布线（可选） | 🟡 未做（按范围调整属阶段二可选） | 本轮只交“摆好元件但不布线”的工程，未伪造 DRC / Gerber |
-| 当前阻塞 | **无** | 阶段一所有硬交付与自检已 100% 通过，等待李沛阳评审摆位、4 层方案与 `R1P=5.11M` 后决定是否合并或直接照图布线 |
+| 原理图 `P1` 可打开 | ✅ 完成（冷启验证通过） | 同一工程 [`SilentFlow_PCB_WZL_v2.eprj3`](../hardware/pcb/SilentFlow_PCB_WZL_v2/SilentFlow_PCB_WZL_v2.eprj3)（与 [`SilentFlow_SCH_WZL_v2.eprj3`](../hardware/schematic/SilentFlow_SCH_WZL_v2/SilentFlow_SCH_WZL_v2.eprj3) 双同步），冷启新目录实测 `getAllSchematicPagesInfo().length === 1`（`P1`, uuid `5ae57f84c2ce8937`）；ERC **0 fatalError / 0 error / 2 非电气 warn**；整页图 [`SilentFlow_SCH_WZL_v2.png`](../hardware/schematic/SilentFlow_SCH_WZL_v2/SilentFlow_SCH_WZL_v2.png) |
+| PCB 摆位工程 `PCB1` 可打开 | ✅ 完成（冷启验证通过） | 同上 `.eprj3` 冷启实测 `getAllPcbsInfo().length === 1`（`PCB1`, uuid `5c0c42dd4a72b01c`）；未布线状态 `lineCount=0 / viaCount=0 / pourCount=0`，19 网蓝色飞线清晰可见，实板截图 [`SilentFlow_PCB_WZL_v2.png`](../hardware/pcb/SilentFlow_PCB_WZL_v2/SilentFlow_PCB_WZL_v2.png) |
+| 元件全部摆好 | ✅ 完成 | 实板 **54 / 54** 颗元件（已删 `J1/J3`）+ **4 颗 M2.2 安装孔** + **12 颗 `Ø1.20 mm` 测试点顶层探针焊盘** + 4 层叠层 + `30.0×24.0 mm` 板框 + 丝印，全部与 [`布局坐标_WZL_v2.csv`](../hardware/pcb/布局坐标_WZL_v2.csv) **1:1 同步**，异网焊盘最小间距 `≥ 0.23 mm`（0 碰撞） |
+| 15×15 核心 | ✅ 完成 | `Document` 层已绘 `(7.50,4.50)→(22.50,19.50)` 框；V4.1.126 实测 26 颗核心元件（含全部核心 DNP）焊盘最外包络 **`14.41 × 14.44 mm ≤ 15.00 × 15.00 mm`** |
+| 布线参考图 | ✅ 完成 | [`布线参考_WZL_v2.svg`](../hardware/pcb/布线参考_WZL_v2.svg) / [`布线参考_WZL_v2.png`](../hardware/pcb/布线参考_WZL_v2.png)（`3200×2200`）+ [`布局示意图_WZL_v2.svg`](../hardware/pcb/布局示意图_WZL_v2.svg) / [`PNG`](../hardware/pcb/布局示意图_WZL_v2.png) |
+| 实际布线（附赠参考） | ✅ 主交付未布线；另附参考版 | 阶段一主交付严格保持**未布线摆位版**（0 伪造 DRC/Gerber）；另将本机试布完成的四层实铜布线工程（`.epro2` + 顶层/L3 图 + PDF + 几何间距报告）独立放于 [`SilentFlow_PCB_WZL_v2_布线参考版/`](../hardware/pcb/SilentFlow_PCB_WZL_v2_布线参考版/README.md) 供参考 |
+| 当前阻塞 | **无** | `WZL_v2_执行单.md` 与 `v2_最终交付清单.md` 全部硬门槛（含冷启双文档探针）均已 100% 通过 |
 
 **一句话总结：**
 
-> **阶段一已完成且可直接在嘉立创 EDA 专业版 V4.1.126 中打开使用**：原理图（ERC 0、网表 `--strict` PASS）与已精准摆位 54 颗元件（未布线、带完整飞线与 15×15 核心框）的 4 层 PCB 工程均已导出，配套坐标 CSV、独立布板指导、逐网连线表、可视化布线参考图与合规 BOM 全部齐备，当前仅差实际铜箔布线与 DRC/Gerber（阶段二）。
+> **阶段一 P0 工程挂载问题已彻底根治并完成关闭重开冷启验证**：同一 `.eprj3` 内 `P1`（`getAllSchematicPagesInfo()` 返回 `P1`，ERC 0 错，网表两条 `--strict` PASS）与未布线 `PCB1`（`getAllPcbsInfo()` 返回 `PCB1`，54 器件 1:1 同步、蓝色飞线完整可见、15×15 实测 `14.41×14.44 mm`）均可独立双击打开；另在独立子目录附赠已试布完成的四层布线参考版 `.epro2` 及渲染图供评审参考。
 
 ---
 
@@ -66,18 +66,30 @@
 1. 使用 **嘉立创 EDA 专业版 V4.1.126**；
 2. 打开 [`hardware/pcb/SilentFlow_PCB_WZL_v2/SilentFlow_PCB_WZL_v2.eprj3`](../hardware/pcb/SilentFlow_PCB_WZL_v2/SilentFlow_PCB_WZL_v2.eprj3)（或 [`SilentFlow_SCH_WZL_v2.eprj3`](../hardware/schematic/SilentFlow_SCH_WZL_v2/SilentFlow_SCH_WZL_v2.eprj3)，两者均包含同一版已摆位 `PCB1` 与原理图 `P1`）；
 3. 打开后可见 `Schematic1 / P1`（完整 v2 原理图）与 `PCB1`（4 层、`30×24 mm` 板框、54 颗已摆位元件 + 完整蓝线飞线 + 4 个 M2.2 孔 + 12 颗 `Ø1.2 mm` 圆形测试焊盘 + `Document` 层 15×15 核心框）；
-4. 本机实测 `eda.dmt_Pcb.getAllPcbsInfo()` 输出：
+4. 本机**关闭软件后从干净目录冷启**实测 `WZL_v2_执行单.md` §5 官方探针输出（`pcbs.length === 1`、`schematics.length === 1`）：
 
 ```json
-[
-  {
-    "itemType": "PCB",
-    "uuid": "5c0c42dd4a72b01c",
-    "name": "PCB1",
-    "parentProjectUuid": "eb758c8d9be2cd33191edbaa9c10e5e609eb93f711d199fc9d6515a9386e0849",
-    "parentBoardName": "Board1"
-  }
-]
+{
+  "pcbs": [
+    {
+      "itemType": "PCB",
+      "uuid": "5c0c42dd4a72b01c",
+      "name": "PCB1",
+      "parentProjectUuid": "90a7c88012d8c7a939b698c5f8df35ea78a4def78ba50d740eed5aebc028a985",
+      "parentBoardName": "Board1"
+    }
+  ],
+  "schematics": [
+    {
+      "titleBlockData": {},
+      "showTitleBlock": true,
+      "itemType": "Schematic Page",
+      "uuid": "5ae57f84c2ce8937",
+      "name": "P1",
+      "parentSchematicUuid": "12fdb7f1580a99c6"
+    }
+  ]
+}
 ```
 
 ### 4.2 跑检查
@@ -127,4 +139,6 @@ python -m unittest discover -s tools/tests -v
 |---|---|---|---|
 | 2026-12-09 | `22e63f2` | 提交 v2 原理图（V4.1.126）、0 碰撞坐标 CSV、独立布板指导、布局核算、逐网连线说明、布局 SVG/PNG、合规 BOM 与分流说明 | 阶段一初版 |
 | 2026-12-09 | `123c571` | 合并 `origin/main`（`856f44c`、`e643094`）同步范围调整与工作说明模板 | 合并完成 |
-| 2026-12-09 | 本次提交 | 补齐可打开 V4.1.126 PCB 摆位工程 `SilentFlow_PCB_WZL_v2.eprj3`（54 元件精确定位、4 层、30×24 mm、15×15 实测 `14.44×14.52 mm`、4 M2.2 孔、12×`Ø1.2 mm` 测试焊盘、丝印、实板截图）、可视化 `布线参考_WZL_v2.svg/png` 及本工作说明 | **阶段一完成，待评审** |
+| 2026-12-09 | `37575c1` | 补齐可打开 V4.1.126 PCB 摆位工程 `SilentFlow_PCB_WZL_v2.eprj3`、可视化 `布线参考_WZL_v2.svg/png` 及本工作说明（后发现 `P1` 缺失 `META`/未挂入 `Schematic1`） | 阶段一初版（已修复） |
+| 2026-12-09 | `caff721` | 合并 `origin/main`（`c4c8cf7`、`f9424a9`）同步 `WZL_v2_执行单.md` 与 `v2_最终交付清单.md` | 合并完成 |
+| 2026-12-09 | 本次提交 | **根治修复 P0 工程结构**：V4.1.126 原生挂载 `P1` 至 `Schematic1`（28/28 符号与器件 0 缺失、原生替换 54 个 NetPort/GND、恢复 `R1P` 正常装配、ERC 0 错）；同步未布线 `PCB1`（54 器件 1:1 坐标、0 碰撞、蓝色飞线清晰可见、15×15 实测 `14.41×14.44 mm`）；冷启验证 `pcbs.length=1` 且 `schematics.length=1`；另独立附赠 [`SilentFlow_PCB_WZL_v2_布线参考版/`](../hardware/pcb/SilentFlow_PCB_WZL_v2_布线参考版/README.md) 供参考 | **阶段一完成（通过清单自检）** |

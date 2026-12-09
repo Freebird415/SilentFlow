@@ -1,59 +1,59 @@
 refdes,x_mm,y_mm,rotation_deg,layer,footprint,value,dnp,notes
-MH1,1.90,1.90,0,Multi,NPTH_M2.2,M2.2 NPTH,no,"左下安装孔 Ø2.2mm(禁布Ø3.6mm);距板边1.9mm"
-MH2,28.10,1.90,0,Multi,NPTH_M2.2,M2.2 NPTH,no,"右下安装孔 Ø2.2mm(禁布Ø3.6mm);距板边1.9mm"
-MH3,1.90,22.10,0,Multi,NPTH_M2.2,M2.2 NPTH,no,"左上安装孔 Ø2.2mm(禁布Ø3.6mm);距板边1.9mm"
-MH4,28.10,22.10,0,Multi,NPTH_M2.2,M2.2 NPTH,no,"右上安装孔 Ø2.2mm(禁布Ø3.6mm);距板边1.9mm"
+MH1,1.90,1.90,0,Multi,NPTH_M2.2,M2.2 NPTH,no,左下安装孔 Ø2.2mm(禁布Ø3.6mm);距板边1.9mm
+MH2,28.10,1.90,0,Multi,NPTH_M2.2,M2.2 NPTH,no,右下安装孔 Ø2.2mm(禁布Ø3.6mm);距板边1.9mm
+MH3,1.90,22.10,0,Multi,NPTH_M2.2,M2.2 NPTH,no,左上安装孔 Ø2.2mm(禁布Ø3.6mm);距板边1.9mm
+MH4,28.10,22.10,0,Multi,NPTH_M2.2,M2.2 NPTH,no,右上安装孔 Ø2.2mm(禁布Ø3.6mm);距板边1.9mm
 J2,1.70,12.40,270,Top,HDR-TH_2P-P2.54-V-M-1,2.54mm 2P VIN,no,"唯一输入接口(2.54mm 2P);Pin1上=VIN_RAW(+),Pin2下=GND(-);丝印VIN 12V"
 J4,28.30,12.40,270,Top,HDR-TH_2P-P2.54-V-M-1,2.54mm 2P VOUT,no,"唯一输出接口(2.54mm 2P);Pin1上=VOUT_LOAD(+),Pin2下=GND(-);丝印VOUT 5V/1A"
-F1,5.20,18.50,0,Top,F1206,1.5A/30V PTC,no,"输入自恢复保险;紧邻J2.1进入VIN_RAW→VIN_F;核心区外"
-D1,5.20,6.90,270,Top,SMB_L4.6-W3.6-LS5.3-RD,SMBJ15A,no,"输入TVS浪涌钳位;阴极朝上接VIN_F,阳极朝下近J2.2就近入GND;核心区外"
-R_FB1_BYP,5.20,16.70,0,Top,R0603,0R,no,"默认0Ω直通VIN_F→VIN_P(旁路FB1);短粗走线"
-FB1,5.20,15.30,0,Top,L0603,DNP Ferrite,yes,"预留输入EMI磁珠焊盘(DNP),与R_FB1_BYP并联二选一"
-C_IN4,5.20,13.70,0,Top,C0805,DNP 10uF/25V,yes,"预留输入Pi滤波电容焊盘(DNP);VIN_P对GND"
+F1,5.20,18.50,0,Top,F1206,1.5A/30V PTC,no,输入自恢复保险;紧邻J2.1进入VIN_RAW→VIN_F;核心区外
+D1,5.20,6.35,270,Top,SMB_L4.6-W3.6-LS5.3-RD,SMBJ15A,no,"输入TVS浪涌钳位;阴极朝上接VIN_F,阳极朝下近J2.2就近入GND;核心区外"
+R_FB1_BYP,5.20,16.70,180,Top,R0603,0R,no,默认0Ω直通VIN_F→VIN_P(旁路FB1);短粗走线
+FB1,5.20,15.30,180,Top,L0603,DNP Ferrite,yes,"预留输入EMI磁珠焊盘(DNP),与R_FB1_BYP并联二选一"
+C_IN4,5.20,13.70,0,Top,C0805,DNP 10uF/25V,yes,预留输入Pi滤波电容焊盘(DNP);VIN_P对GND
 Q1,5.40,11.40,0,Top,SOT-23_L2.9-W1.3-P1.90-LS2.4-BR,AO3401A,no,"防反接P-MOS;D接VIN_P(左),S接VIN(右直入C_IN1/2),G接GATE"
 D2,5.60,21.30,0,Top,SOT-23_L2.9-W1.3-P1.90-LS2.4-BR,BZX84-C10,no,"Q1栅源10V稳压钳位;K→VIN,A→GATE,Pin2 NC;放保护区上方避让主功率"
-R_GATE,2.20,17.00,90,Top,R0603,10k,no,"Q1栅极10k下拉至GND;靠近Q1.G与D2.A"
-C_IN1,9.00,15.40,270,Top,C1210,22uF/25V,no,"输入主储能电容;上焊盘VIN,下焊盘GND(3个热/地过孔),直连C_IN3与U1.IN"
+R_GATE,1.31,17.51,90,Top,R0603,10k,no,Q1栅极10k下拉至GND;靠近Q1.G与D2.A
+C_IN1,9.13,16.92,270,Top,C1210,22uF/25V,no,"输入主储能电容;上焊盘VIN,下焊盘GND(3个热/地过孔),直连C_IN3与U1.IN"
 C_IN2,9.00,10.70,270,Top,C1210,22uF/25V,no,"输入并联主电容;紧邻C_IN1与C_IN3,降低12V输入RMS纹波与DC bias降容影响"
 C_IN3,11.25,13.00,270,Top,C0603,100nF/50V,no,"最高频hot-loop旁路电容;距U1.2(IN)与U1.4(GND)仅~1.2mm,地焊盘2过孔直下L2地平面"
 U1,13.75,13.00,180,Top,TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BR,MP4420AGJ-Z,no,"主芯片0°(左1PG/2IN/3SW/4GND,右8FB/7VCC/6EN/5BST);无底部EP,Pin4外扩GND铜皮+9个Ø0.3mm热过孔"
 R_BST,15.10,10.85,180,Top,R0402,20R,no,"自举串联阻尼电阻;紧贴U1.5(BST),抑制SW上升沿振铃(手册p.17)"
 C_BST,13.10,10.65,180,Top,C0603,100nF/50V,no,"自举电容;紧夹在R_BST与SW(U1.3/L1.1)之间,BST回路<3.5mm"
 L1,14.80,7.25,0,Top,IND-SMD_L4.9-W4.9_MPL-SE5040,10uH 3.6A,no,"主功率电感MPL-SE5040-100;左焊盘SW正对U1.3(走线~3mm),右焊盘VOUT_CORE直连C_OUT;下方L2完整地"
-R_SNUB,10.70,7.80,180,Top,R0603,4.75R 1%,no,"SW阻尼电阻(1% E96 C5126125);右端紧接SW铜皮,与C_SNUB组成<=3mm短回路"
-C_SNUB,10.70,6.20,0,Top,C0603,220pF C0G,no,"SW阻尼C0G电容;左端接SNUB,右端2个地过孔直下L2完整地平面"
+R_SNUB,10.70,7.55,180,Top,R0603,4.75R 1%,no,"SW阻尼电阻(1% E96 C5126125);右端紧接SW铜皮,与C_SNUB组成<=3mm短回路"
+C_SNUB,10.70,6.05,0,Top,C0603,220pF C0G,no,"SW阻尼C0G电容;左端接SNUB,右端2个地过孔直下L2完整地平面"
 C_OUT3,18.25,7.60,270,Top,C0603,100nF/50V,no,"VOUT_CORE高频去耦;紧贴L1.2输出端与C_OUT1,压高频开关尖峰"
-C_OUT1,20.60,7.40,270,Top,C1210,22uF/25V,no,"输出主储能电容1;先于L2放置,GND焊盘3个过孔下L2/L4地平面"
-C_OUT2,20.60,12.20,270,Top,C1210,22uF/25V,no,"输出主储能电容2;上焊盘作为VOUT_CORE反馈凯尔文取样点直连R_FB_A"
-C_VCC,16.70,13.30,0,Top,C0603,100nF/50V,no,"内部4.9V LDO退耦;左焊盘紧贴U1.7(VCC)(<1.5mm),右焊盘就近过孔入GND(手册p.18规则3/4)"
+C_OUT1,20.60,7.15,270,Top,C1210,22uF/25V,no,"输出主储能电容1;先于L2放置,GND焊盘3个过孔下L2/L4地平面"
+C_OUT2,20.60,12.20,270,Top,C1210,22uF/25V,no,输出主储能电容2;上焊盘作为VOUT_CORE反馈凯尔文取样点直连R_FB_A
+C_VCC,17.33,13.55,0,Top,C0603,100nF/50V,no,"内部4.9V LDO退耦;左焊盘紧贴U1.7(VCC)(<1.5mm),右焊盘就近过孔入GND(手册p.18规则3/4)"
 R5,16.75,11.95,0,Top,R0402,511k 1%,no,"EN上分压电阻(UVLO升10.0V/降8.9V);紧邻U1.6(EN),远离SW"
 R6,18.35,11.95,0,Top,R0402,100k 1%,no,"EN下分压电阻;紧邻R5与U1.6(EN),右端入GND"
-C_EN,17.55,10.65,0,Top,C0603,DNP 10nF,yes,"预留EN滤波电容焊盘(DNP);紧邻R5/R6节点"
-R_PG,12.70,15.20,0,Top,R0402,100k 1%,no,"PG开漏上拉至VCC(4.9V,绝不拉12V);紧邻U1.1(PG)"
+C_EN,17.55,10.65,0,Top,C0603,DNP 10nF,yes,预留EN滤波电容焊盘(DNP);紧邻R5/R6节点
+R_PG,12.70,15.20,180,Top,R0402,100k 1%,no,"PG开漏上拉至VCC(4.9V,绝不拉12V);紧邻U1.1(PG)"
 RT,15.60,15.20,180,Top,R0402,52.3k 1%,no,"T型补偿串联电阻(E96);左端直入U1.8(FB)<2.2mm,顶层不换层,下有L2完整地屏蔽"
 R2,15.60,16.30,180,Top,R0402,7.68k 1%,no,"反馈下臂电阻;上接FB_NODE,下就近单点接静地过孔"
-R2P_TRIM,15.60,17.40,180,Top,R0402,DNP TrimUp,yes,"预留并联R2微调焊盘(DNP);输出偏低时补焊可将VOUT拉高"
+R2P_TRIM,15.60,17.40,180,Top,R0402,DNP TrimUp,yes,预留并联R2微调焊盘(DNP);输出偏低时补焊可将VOUT拉高
 R1,17.40,15.20,180,Top,R0402,41.2k 1%,no,"反馈上臂主电阻(手册Table 1);左接FB_NODE,右接R1_TOP"
-R1P,17.40,16.30,180,Top,R0402,5.11M 1%,no,"上臂并联精调(C407678);按VFB=0.792V将标称拉至5.007V(0A)/4.989V(1A)"
-R1P_TRIM,17.40,17.40,180,Top,R0402,DNP TrimDn,yes,"预留并联R1微调焊盘(DNP);输出偏高时补焊可将VOUT拉低"
-C_FF,17.40,18.60,180,Top,C0603,DNP 100pF,yes,"预留前馈电容焊盘(DNP);并联于R1_TOP与FB_NODE之间"
-R_FB_A,19.80,15.20,180,Top,R0603,0R,no,"默认装0Ω从C_OUT2焊盘取样VOUT_CORE(避开L2相位滞后)"
+R1P,17.40,16.30,180,Top,R0402,5.11M 1%,no,上臂并联精调(C407678);按VFB=0.792V将标称拉至5.007V(0A)/4.989V(1A)
+R1P_TRIM,17.40,17.40,180,Top,R0402,DNP TrimDn,yes,预留并联R1微调焊盘(DNP);输出偏高时补焊可将VOUT拉低
+C_FF,17.40,18.60,180,Top,C0603,DNP 100pF,yes,预留前馈电容焊盘(DNP);并联于R1_TOP与FB_NODE之间
+R_FB_A,19.80,15.20,180,Top,R0603,0R,no,默认装0Ω从C_OUT2焊盘取样VOUT_CORE(避开L2相位滞后)
 R_FB_B,20.90,17.50,180,Top,R0603,DNP 0R,yes,"预留远端VOUT_LOAD取样切换(DNP),位于核心区右沿邻近C_OUT4"
 L2,24.90,7.10,0,Top,IND-SMD_L4.0-W4.0-A,1uH 13.25mR,no,"后置LC电感XAL4020-102MEC(自购/样品,不进普通表);紧接C_OUT1输出;核心区外"
-R_L2_BYP,24.90,4.10,0,Top,R0603,DNP 0R,yes,"L2旁路0Ω兜底焊盘(DNP);若未取得样品则装0Ω直通"
-C_OUT4,25.00,11.40,0,Top,C0805,10uF/25V,no,"后置LC滤波电容(fc≈50kHz);紧贴L2.2输出与J4.1"
-C_OUT5,25.00,13.30,0,Top,C0603,100nF/50V,no,"输出端子高频去耦;紧邻J4.1与C_OUT4"
-R_LED,25.00,15.40,0,Top,R0603,1k 1%,no,"输出指示灯限流电阻(5V下约3mA);核心区外远离FB/SW"
+R_L2_BYP,24.90,4.10,0,Top,R0603,DNP 0R,yes,L2旁路0Ω兜底焊盘(DNP);若未取得样品则装0Ω直通
+C_OUT4,25.00,11.40,180,Top,C0805,10uF/25V,no,后置LC滤波电容(fc≈50kHz);紧贴L2.2输出与J4.1
+C_OUT5,25.00,13.30,180,Top,C0603,100nF/50V,no,输出端子高频去耦;紧邻J4.1与C_OUT4
+R_LED,25.00,15.40,0,Top,R0603,1k 1%,no,输出指示灯限流电阻(5V下约3mA);核心区外远离FB/SW
 D_LED,25.00,17.20,0,Top,LED0603-RD,RED 0603,no,"5V输出红色指示LED;阳极接LED_A,阴极入GND"
-TP_VIN_RAW,5.50,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"测试点1.2mm焊盘;测保护前输入VIN_RAW"
-TP_GND1,9.00,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"输入侧GND测试点1.2mm;配合示波器短地弹簧"
+TP_VIN_RAW,5.50,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,测试点1.2mm焊盘;测保护前输入VIN_RAW
+TP_GND1,9.00,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,输入侧GND测试点1.2mm;配合示波器短地弹簧
 TP_SW,12.50,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"SW测试点1.2mm;位于L1下方板边,短stub引出(核心区外)"
-TP_BST,16.00,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"BST测试点1.2mm;测自举节点电压"
-TP_VOUT_CORE,19.50,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"L2前VOUT_CORE测试点1.2mm;用于校准与L2压降对照"
-TP_VOUT,23.50,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"最终输出VOUT_LOAD测试点1.2mm;配合TP_GND2测纹波/精度"
+TP_BST,16.00,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,BST测试点1.2mm;测自举节点电压
+TP_VOUT_CORE,19.50,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,L2前VOUT_CORE测试点1.2mm;用于校准与L2压降对照
+TP_VOUT,23.50,2.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,最终输出VOUT_LOAD测试点1.2mm;配合TP_GND2测纹波/精度
 TP_VIN,9.00,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"保护后VIN测试点1.2mm;靠近C_IN1上方,测保护链压降"
-TP_PG,12.10,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"PG信号测试点1.2mm;靠近R_PG上方"
+TP_PG,12.10,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,PG信号测试点1.2mm;靠近R_PG上方
 TP_FB,15.20,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"FB反馈测试点1.2mm;核心区外,用高阻10x探头点测(不长挂线)"
-TP_VCC,18.30,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"内部VCC(4.9V)测试点1.2mm"
-TP_EN,21.40,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"EN/UVLO测试点1.2mm;测12V下约1.96V"
-TP_GND2,24.50,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,"输出侧GND测试点1.2mm;配合示波器测5V输出纹波"
+TP_VCC,18.30,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,内部VCC(4.9V)测试点1.2mm
+TP_EN,21.40,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,EN/UVLO测试点1.2mm;测12V下约1.96V
+TP_GND2,24.50,22.00,0,Top,Test-Point-1.2mm,TP 1.2mm,no,输出侧GND测试点1.2mm;配合示波器测5V输出纹波
