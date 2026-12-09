@@ -1,5 +1,10 @@
 # SilentFlow 原理图 ERC 与网表核验报告（WZL v1.1）
 
+> **2026-12-09 接口变更（v1.2）**：`J1/J3` 5.08mm 端子已删除，只留 `J2/J4` 2.54mm 排针。
+> 网表：**75 装配脚 / 102 全脚**（含 TP+DNP）；`tools/check_netlist.py --strict` → **PASS**；BOM 24 行。
+> DRC：3 warnings（2 `ATTRMATCHCODE` + 1 `CHECKFLOATPIN`）。
+> 下文 §1–§5 为 v1.1 历史记录；以本段和 [`电气连接表.csv`](../电气连接表.csv) 为准。
+
 > 工程：`SilentFlow_SCH_WZL_v1.0.eprj3` · 图页：`P1`（`sch/Schematic1/P1.esch2`）· 日期：2026-12-09
 > 工具：**嘉立创 EDA 专业版 `V4.1.126`**（已由 3.2.149 升级并重导全部交付物）
 > 对照权威：[`完整电气设计_20261209.md`](../完整电气设计_20261209.md)、[`电气连接表.csv`](../电气连接表.csv)、[`BOM_基准版.csv`](../../bom/BOM_基准版.csv)、[`v1.0_审核意见.md`](../../../handoff/v1.0_审核意见.md)

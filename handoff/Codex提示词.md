@@ -37,7 +37,7 @@ hardware/schematic/SilentFlow_SCH_WZL_v1.0/，
   EN/PG/FB/SW 等跨块信号用网络标签；标签放在导线末端。
 - 导线交叉在嘉立创 Source 层可能被当连接；能绕就绕，不能绕就用标签跨块。
 - D2.NC 标 No-Connect。
-- J1/J3 是 5.08mm 端子；J2/J4 是 2.54mm 排针，不要画成 5.08 端子。
+- 只留 `J2/J4` 2.54mm 排针；`J1/J3` 5.08mm 端子已删除，不要再画。
 - DNP 不装配：FB1、C_IN4、R1P_TRIM、R2P_TRIM、C_FF、C_EN、R_FB_B、R_L2_BYP。
 - R_FB_A、R_FB1_BYP 是 0Ω 装配。
 

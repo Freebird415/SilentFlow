@@ -22,5 +22,4 @@ item,refdes,qty,value,description,mpn,package,rating,tolerance,lcsc,source,notes
 21,D_ZENER,3,BZX84-C10,10V zener,BZX84-C10-215,SOT-23,10V,-,C86780,立创采购,防反接 Vgs 保护
 22,D_LED,3,RED,red LED 0603,NCD0603R2,0603,-,-,C90692,立创采购,输出指示；绿色可替换但要另核编号
 23,F1,3,1206L150/30NR,self-resetting fuse 1.5A 30V,1206L150/30NR,1206,1.5A,-,C53280174,立创采购,输入保险
-24,J_IN_OUT,8,WJ500V-5.08-2P,5.08mm 2P screw terminal,WJ500V-5.08-2P,THT,300V/10A,-,C8465,立创采购,每板输入/输出各 2；2 块板
-25,J_HDR,2,2.54-1x40P,2.54mm 1x40P header,2.54-1x40PZ,THT,-,-,C2337,立创采购,剪成 2P/1P 使用
+24,J_HDR,2,2.54-1x40P,2.54mm 1x40P header,2.54-1x40PZ,THT,-,-,C2337,立创采购,剪 2P/1P；只留 J2/J4 排针

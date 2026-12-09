@@ -85,96 +85,6 @@ TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BR
 ]
 [
 DESIGNATOR
-J1
-FOOTPRINT
-CONN-TH_2P-P5.00_WJ500V-5.08-2P
-PARTTYPE
-WJ500V-5.08-2P
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-WJ500V-5.08-2P
-PCB Layer
-Default
-Symbol
-WJ500V-5.08-2P-14-00A
-Designator
-J1
-Unique ID
-gge2
-Name
-5.08mm 2P
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-KANGNEX
-Manufacturer Part
-WJ500V-5.08-2P
-Supplier
-LCSC
-Supplier Part
-C8465
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Number of Positions or Pins
-
-Pitch
-
-Color
-
-Mounting Type
-
-Number of Pins
-
-Number of Rows
-
-Number of PINs Per Row
-
-Screw Specification
-
-Current Rating
-
-Voltage Rating (Max)
-
-Wire Gauge - AWG
-
-Wire Gauge - mm2
-
-Operating Temperature
-
-Height Above Board
-
-Description
-
-Value
-5.08mm 2P
-Assembly
-
-Review
-
-3D Model Title
-CONN-TH_2P-P5.00_WJ500V-5.08-2P
-
-*
-]
-[
-DESIGNATOR
 J2
 FOOTPRINT
 HDR-TH_2P-P2.54-V-M-1
@@ -1972,96 +1882,6 @@ Review
 
 3D Model Title
 C0603_L1.6-W0.8-H0.8
-
-*
-]
-[
-DESIGNATOR
-J3
-FOOTPRINT
-CONN-TH_2P-P5.00_WJ500V-5.08-2P
-PARTTYPE
-WJ500V-5.08-2P
-DESCRIPTION
-
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-WJ500V-5.08-2P
-PCB Layer
-Default
-Symbol
-WJ500V-5.08-2P-14-00A
-Designator
-J3
-Unique ID
-gge30
-Name
-5.08mm 2P
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-KANGNEX
-Manufacturer Part
-WJ500V-5.08-2P
-Supplier
-LCSC
-Supplier Part
-C8465
-LCSC Part Name
-
-Supplier Footprint
-
-JLCPCB Part Class
-
-Datasheet
-
-Number of Positions or Pins
-
-Pitch
-
-Color
-
-Mounting Type
-
-Number of Pins
-
-Number of Rows
-
-Number of PINs Per Row
-
-Screw Specification
-
-Current Rating
-
-Voltage Rating (Max)
-
-Wire Gauge - AWG
-
-Wire Gauge - mm2
-
-Operating Temperature
-
-Height Above Board
-
-Description
-
-Value
-5.08mm 2P
-Assembly
-
-Review
-
-3D Model Title
-CONN-TH_2P-P5.00_WJ500V-5.08-2P
 
 *
 ]
@@ -3899,7 +3719,6 @@ TP_SW-1 Test-Point-1 Input
 (
 GND 
 U1-4 MP4420AGJ-Z-GND Passive 
-J1-2 WJ500V-5.08-2P-2 Passive 
 J2-2 HDR-M_2.54_1x2P-2 Passive 
 D1-2 SMBJ15A_C113988-A Passive 
 C_IN4-2 HGC0805R5106K250NSLJ-2 Passive 
@@ -3915,7 +3734,6 @@ C_OUT2-2 CL32B226KAJNNNE-2 Passive
 C_OUT3-2 CL10B104KB8NNNC-2 Passive 
 C_OUT4-2 HGC0805R5106K250NSLJ-2 Passive 
 C_OUT5-2 CL10B104KB8NNNC-2 Passive 
-J3-2 WJ500V-5.08-2P-2 Passive 
 J4-2 HDR-M_2.54_1x2P-2 Passive 
 D_LED-1 NCD0603R2-- Passive 
 R2-2 FRC0402F7681TS-2 Passive 
@@ -3953,7 +3771,6 @@ TP_FB-1 Test-Point-1 Input
 )
 (
 VIN_RAW 
-J1-1 WJ500V-5.08-2P-1 Passive 
 J2-1 HDR-M_2.54_1x2P-1 Passive 
 F1-1 1206L150/30NR-1 Passive 
 TP_VIN_RAW-1 Test-Point-1 Input   
@@ -3996,10 +3813,8 @@ L2-1 XAL4020-102MEC-1 Passive
 )
 (
 VOUT_LOAD 
-R_L2_BYP-2 RC0603JR-070RL-2 Input   
 C_OUT4-1 HGC0805R5106K250NSLJ-1 Passive 
 C_OUT5-1 CL10B104KB8NNNC-1 Passive 
-J3-1 WJ500V-5.08-2P-1 Passive 
 J4-1 HDR-M_2.54_1x2P-1 Passive 
 R_LED-1 0603WAF1001T5E-1 Input   
 R_FB_B-1 RC0603JR-070RL-1 Input   

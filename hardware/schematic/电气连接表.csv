@@ -1,6 +1,4 @@
 block,refdes,pin,net,function,note
-input,J1,1,VIN_RAW,input terminal positive,5.08mm 2P C8465
-input,J1,2,GND,input terminal ground,5.08mm 2P C8465
 input,J2,1,VIN_RAW,input header positive,2.54mm 2P C2337 cut
 input,J2,2,GND,input header ground,2.54mm 2P C2337 cut
 input,F1,1,VIN_RAW,fuse input,1206L150/30NR C53280174
@@ -90,8 +88,6 @@ led,R_LED,1,VOUT_LOAD,led resistor,1k 0603 C21190
 led,R_LED,2,LED_A,led resistor,
 led,D_LED,A,LED_A,red led,red 0603 C90692
 led,D_LED,K,GND,red led,
-output,J3,1,VOUT_LOAD,output terminal positive,5.08mm 2P C8465
-output,J3,2,GND,output terminal ground,
 output,J4,1,VOUT_LOAD,output header positive,2.54mm 2P C2337 cut
 output,J4,2,GND,output header ground,
 test,TP_VIN_RAW,1,VIN_RAW,test point,
