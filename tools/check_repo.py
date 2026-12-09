@@ -105,6 +105,7 @@ REQUIRED = [
     "hardware/pcb/README.md",
     "hardware/pcb/布局计划_20261209.md",
     "hardware/pcb/MP4420A_手册摘要.md",
+    "hardware/pcb/exchange/README.md",
     "hardware/pcb/布局坐标_20261209.md",
     "hardware/pcb/走线规范_20261209.md",
     "hardware/pcb/布局示意图_20261209.svg",
