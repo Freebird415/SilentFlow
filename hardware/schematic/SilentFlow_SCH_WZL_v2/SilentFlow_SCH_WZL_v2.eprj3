@@ -3,7 +3,7 @@
   "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "created_at": "2026-12-09 00:34:59",
-  "updated_at": "2026-12-09 12:02:00",
+  "updated_at": "2026-12-09 13:35:00",
   "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "content": "",
   "archive": false,
@@ -15,7 +15,7 @@
   "block_symbol_attrs_groups": {},
   "default_sheet": "7c7ed989a680fb81",
   "branch_uuid": "",
-  "pcb_count": 0,
+  "pcb_count": 1,
   "format": "folder",
   "config": {
     "defaultSheet": "7c7ed989a680fb81",

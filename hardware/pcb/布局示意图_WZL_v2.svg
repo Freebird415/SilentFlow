@@ -188,7 +188,7 @@
 <circle cx="2127" cy="423" r="126" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6,4"/>
 <circle cx="2127" cy="423" r="77" fill="#FFFFFF" stroke="#475569" stroke-width="3.5"/>
 <text x="2127" y="429" text-anchor="middle" class="lbl" font-size="16" fill="#334155">MH4</text>
-<rect x="188" y="923.5" width="182" height="357" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="3"/>
+<rect x="100.5" y="1011" width="357" height="182" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="3"/>
 <circle cx="279" cy="1013.1" r="22" fill="#FDE68A" stroke="#0F172A" stroke-width="3.5"/>
 <circle cx="279" cy="1013.1" r="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
 <circle cx="279" cy="1190.9" r="22" fill="#FDE68A" stroke="#0F172A" stroke-width="3.5"/>
@@ -196,8 +196,8 @@
 <text x="279" y="985.1" text-anchor="middle" class="lbl" font-size="18" fill="#DC2626">1 (+)</text>
 <text x="279" y="1232.9" text-anchor="middle" class="lbl" font-size="18" fill="#0F172A">2 (-)</text>
 <text x="279" y="1109" text-anchor="middle" class="lbl" font-size="24" fill="#0F172A">J2</text>
-<text x="303.5" y="909.5" text-anchor="middle" class="lbl" font-size="17" fill="#0F172A">VIN 12V (2.54 2P)</text>
-<rect x="2050" y="923.5" width="182" height="357" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="3"/>
+<text x="303.5" y="997" text-anchor="middle" class="lbl" font-size="17" fill="#0F172A">VIN 12V (2.54 2P)</text>
+<rect x="1962.5" y="1011" width="357" height="182" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="3"/>
 <circle cx="2141" cy="1013.1" r="22" fill="#FDE68A" stroke="#0F172A" stroke-width="3.5"/>
 <circle cx="2141" cy="1013.1" r="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
 <circle cx="2141" cy="1190.9" r="22" fill="#FDE68A" stroke="#0F172A" stroke-width="3.5"/>
@@ -205,7 +205,7 @@
 <text x="2141" y="985.1" text-anchor="middle" class="lbl" font-size="18" fill="#DC2626">1 (+)</text>
 <text x="2141" y="1232.9" text-anchor="middle" class="lbl" font-size="18" fill="#0F172A">2 (-)</text>
 <text x="2141" y="1109" text-anchor="middle" class="lbl" font-size="24" fill="#0F172A">J4</text>
-<text x="2109.5" y="909.5" text-anchor="middle" class="lbl" font-size="17" fill="#0F172A">VOUT 5V/1A (2.54 2P)</text>
+<text x="2109.5" y="997" text-anchor="middle" class="lbl" font-size="17" fill="#0F172A">VOUT 5V/1A (2.54 2P)</text>
 <rect x="398" y="608.5" width="252" height="133" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="3"/>
 <text x="524" y="667" text-anchor="middle" class="lbl" font-size="18" fill="#78350F">F1</text>
 <text x="524" y="692" text-anchor="middle" class="val" font-size="15" fill="#78350F">1.5A/30V PTC</text>
@@ -230,20 +230,20 @@
 <rect x="275.5" y="713.5" width="77" height="133" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="3"/>
 <text x="314" y="772" text-anchor="middle" class="lbl" font-size="15" fill="#78350F">R_GATE</text>
 <text x="314" y="792" text-anchor="middle" class="val" font-size="13" fill="#78350F">10k</text>
-<rect x="695.5" y="780" width="189" height="252" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
-<rect x="703.5" y="786" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
-<rect x="703.5" y="998" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
-<text x="790" y="805" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">+</text>
-<text x="790" y="1018" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">GND</text>
-<text x="790" y="900" text-anchor="middle" class="lbl" font-size="20" fill="#134E4A">C_IN1</text>
-<text x="790" y="924" text-anchor="middle" class="val" font-size="17" fill="#134E4A">22uF/25V</text>
-<rect x="695.5" y="1081" width="189" height="252" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
-<rect x="703.5" y="1087" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
-<rect x="703.5" y="1299" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
-<text x="790" y="1106" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">+</text>
-<text x="790" y="1319" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">GND</text>
-<text x="790" y="1201" text-anchor="middle" class="lbl" font-size="20" fill="#134E4A">C_IN2</text>
-<text x="790" y="1225" text-anchor="middle" class="val" font-size="17" fill="#134E4A">22uF/25V</text>
+<rect x="695.5" y="766" width="189" height="252" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
+<rect x="703.5" y="772" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
+<rect x="703.5" y="984" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
+<text x="790" y="791" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">+</text>
+<text x="790" y="1004" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">GND</text>
+<text x="790" y="886" text-anchor="middle" class="lbl" font-size="20" fill="#134E4A">C_IN1</text>
+<text x="790" y="910" text-anchor="middle" class="val" font-size="17" fill="#134E4A">22uF/25V</text>
+<rect x="695.5" y="1095" width="189" height="252" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
+<rect x="703.5" y="1101" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
+<rect x="703.5" y="1313" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
+<text x="790" y="1120" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">+</text>
+<text x="790" y="1333" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">GND</text>
+<text x="790" y="1215" text-anchor="middle" class="lbl" font-size="20" fill="#134E4A">C_IN2</text>
+<text x="790" y="1239" text-anchor="middle" class="val" font-size="17" fill="#134E4A">22uF/25V</text>
 <rect x="909" y="993.5" width="77" height="133" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
 <text x="947.5" y="1052" text-anchor="middle" class="lbl" font-size="15" fill="#134E4A">C_IN3</text>
 <text x="947.5" y="1072" text-anchor="middle" class="val" font-size="13" fill="#134E4A">0.1uF</text>
@@ -290,20 +290,20 @@
 <rect x="1399" y="1371.5" width="77" height="133" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
 <text x="1437.5" y="1430" text-anchor="middle" class="lbl" font-size="15" fill="#134E4A">C_OUT3</text>
 <text x="1437.5" y="1450" text-anchor="middle" class="val" font-size="13" fill="#134E4A">0.1uF</text>
-<rect x="1507.5" y="1312" width="189" height="252" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
-<rect x="1515.5" y="1318" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
-<rect x="1515.5" y="1530" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
-<text x="1602" y="1337" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">+</text>
-<text x="1602" y="1550" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">GND</text>
-<text x="1602" y="1432" text-anchor="middle" class="lbl" font-size="20" fill="#134E4A">C_OUT1</text>
-<text x="1602" y="1456" text-anchor="middle" class="val" font-size="17" fill="#134E4A">22uF/25V</text>
-<rect x="1507.5" y="1004" width="189" height="252" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
-<rect x="1515.5" y="1010" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
-<rect x="1515.5" y="1222" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
-<text x="1602" y="1029" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">+</text>
-<text x="1602" y="1242" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">GND</text>
-<text x="1602" y="1124" text-anchor="middle" class="lbl" font-size="20" fill="#134E4A">C_OUT2</text>
-<text x="1602" y="1148" text-anchor="middle" class="val" font-size="17" fill="#134E4A">22uF/25V</text>
+<rect x="1507.5" y="1326" width="189" height="252" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
+<rect x="1515.5" y="1332" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
+<rect x="1515.5" y="1544" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
+<text x="1602" y="1351" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">+</text>
+<text x="1602" y="1564" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">GND</text>
+<text x="1602" y="1446" text-anchor="middle" class="lbl" font-size="20" fill="#134E4A">C_OUT1</text>
+<text x="1602" y="1470" text-anchor="middle" class="val" font-size="17" fill="#134E4A">22uF/25V</text>
+<rect x="1507.5" y="990" width="189" height="252" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
+<rect x="1515.5" y="996" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
+<rect x="1515.5" y="1208" width="173" height="28" rx="3" fill="#0F766E" fill-opacity="0.20"/>
+<text x="1602" y="1015" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">+</text>
+<text x="1602" y="1228" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#134E4A">GND</text>
+<text x="1602" y="1110" text-anchor="middle" class="lbl" font-size="20" fill="#134E4A">C_OUT2</text>
+<text x="1602" y="1134" text-anchor="middle" class="val" font-size="17" fill="#134E4A">22uF/25V</text>
 <rect x="1262.5" y="1000.5" width="133" height="77" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="3"/>
 <text x="1329" y="1033" text-anchor="middle" class="lbl" font-size="16" fill="#134E4A">C_VCC</text>
 <text x="1329" y="1053" text-anchor="middle" class="val" font-size="14" fill="#134E4A">100nF/50V</text>
