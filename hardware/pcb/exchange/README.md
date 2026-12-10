@@ -35,8 +35,9 @@ SilentFlow_PCB_2L_routed_20261210.epro2
 
 | 文件 | 内容 | 来源 |
 |---|---|---|
-| `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10_fixed.epro2` | **P0 修正版**：U1 扇出 0.25/0.22、过孔移出焊盘、Q1 过孔移开、C_IN2 VIN 半重合（大焊盘有意保留） | 2026-12-10 |
-| `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10.epro2` | 上一版（WZL P0 评审对象，历史归档） | 2026-12-10 |
+| `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10_v2.epro2` | **修改后 v2**：按 v1 复核意见修 P0/建议；待 WZL 第 2 轮复核 | 2026-12-10 |
+| `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10_fixed.epro2` | 修改后 v1（P0 修正版，历史归档） | 2026-12-10 |
+| `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10.epro2` | 上一版（WZL v1 P0 评审对象，历史归档） | 2026-12-10 |
 | `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-09.epro2` | 更早版本（历史归档） | 2026-12-09 |
 
 ## 打开方式
