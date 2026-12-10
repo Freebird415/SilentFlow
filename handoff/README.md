@@ -7,6 +7,16 @@
 >
 > v2 任务书：[`v2_重做任务书.md`](v2_重做任务书.md) · 留言板：[`留言板.md`](留言板.md)
 
+## 互传格式（2026-12-09 起）
+
+- 嘉立创工程统一 **`.epro2`**，放 [`../hardware/pcb/exchange/`](../hardware/pcb/exchange/)；
+- 不再发 `.eprj3` 文件夹、自己压的 `.zip`、单独的 `.epcb2`；
+- 命名：`SilentFlow_<内容>_<YYYYMMDD>.epro2`；
+- 上传后在本文件/留言板写：谁、什么内容、commit；
+- 对方 `git pull` 后直接双击/导入 `.epro2`。
+- **最新板（2026-12-10）**：[`../hardware/pcb/exchange/ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10.epro2`](../hardware/pcb/exchange/ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10.epro2)；WZL 只做 P0 致命项评审，无 P0 不改。
+- **评审任务**：[`PCB布线评审_任务卡.md`](PCB布线评审_任务卡.md) · 报告模板：[`PCB布线评审_WZL_20261210.md`](PCB布线评审_WZL_20261210.md)
+
 ## v1.1 历史参考（不要照抄）
 
 以下为 v1.1 任务，不是 v2 必做项；v2 以 [`v2_重做任务书.md`](v2_重做任务书.md) 为准。

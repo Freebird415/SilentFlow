@@ -1,6 +1,6 @@
 item,refdes,qty_per_board,qty_order_2boards,value,description,mpn,manufacturer,package,rating,tolerance,lcsc,channel,notes
 1,U1,1,3,MP4420AGJ-Z,2A 36V synchronous buck converter,MP4420AGJ-Z,MPS,TSOT23-8,36V / 2A,-,C7231688,MPS申请表,单板1颗;MPS表按3x申请(需贴PCB截图);不进普通采购表
-2,L1,1,3,10uH,10uH 3.6A 56mOhm shielded inductor,MPL-SE5040-100,MPS,IND-SMD_L4.9-W4.9_MPL-SE5040,3.6A / 56mOhm,20%,C17692103,MPS申请表,单板1颗;MPS表按3x申请(需贴PCB截图);不进普通采购表
+2,L1,1,3,10uH,10uH 5x5 2.5A 61mOhm shielded inductor,VLS5045EX-100M,TDK,IND-SMD_L5.0-W5.0,3.1A sat / 2.5A / 61mOhm,20%,C404485,普通立创采购,替换 MPL-SE5040-100（MPS 上海仓无样品）;5x5 与 4.9x4.9 footprint 需目检/微调;原理图不改
 3,L2,1,3,1uH,1uH 9.6A 13.25mOhm post-filter inductor,XAL4020-102MEC,Coilcraft,IND-SMD_L4.0-W4.0-A,9.6A / 13.25mOhm,20%,C4555951,自购/原厂样品,Coilcraft不进普通采购表;自购/样品优先;未到位时DNP并焊R_L2_BYP=0R兜底
 4,"C_IN1,C_IN2,C_OUT1,C_OUT2",4,8,22uF,22uF 25V X5R 1210 MLCC,CL32B226KAJNNNE,Samsung,C1210,25V,10%,C309062,普通立创采购,输入/输出主储能统一规格;单板4颗,2板8颗(<=20)
 5,"C_IN3,C_OUT3,C_OUT5,C_BST,C_VCC",5,12,0.1uF,100nF 50V X7R 0603 MLCC,CL10B104KB8NNNC,Samsung,C0603,50V,10%,C1591,普通立创采购,高频旁路/BST/VCC统一规格;单板5颗,2板含备件12颗(<=20)
