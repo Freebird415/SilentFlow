@@ -14,8 +14,8 @@
 - 命名：`SilentFlow_<内容>_<YYYYMMDD>.epro2`；
 - 上传后在本文件/留言板写：谁、什么内容、commit；
 - 对方 `git pull` 后直接双击/导入 `.epro2`。
-- **最新板（2026-12-10）**：[`../hardware/pcb/exchange/ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10.epro2`](../hardware/pcb/exchange/ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10.epro2)；WZL 只做 P0 致命项评审，无 P0 不改。
-- **评审任务**：[`PCB布线评审_任务卡.md`](PCB布线评审_任务卡.md) · 报告模板：[`PCB布线评审_WZL_20261210.md`](PCB布线评审_WZL_20261210.md)
+- **最新板（2026-12-10 fixed = 修改后 v1）**：[`../hardware/pcb/exchange/ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10_fixed.epro2`](../hardware/pcb/exchange/ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10_fixed.epro2)；WZL 复核 v1 + 性能建议，最多 3 轮，v3 无显著问题即打板。
+- **复核任务**：[`PCB布线评审_复核_任务卡.md`](PCB布线评审_复核_任务卡.md) · 复核报告：[`PCB布线评审_WZL_复核_20261210.md`](PCB布线评审_WZL_复核_20261210.md)
 
 ## v1.1 历史参考（不要照抄）
 
