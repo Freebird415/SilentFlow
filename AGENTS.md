@@ -84,6 +84,7 @@
 - 官方赛程：11/13 启动；**11/25 报名截止**；11/30 规则答疑；**12/20 线下评审**。
 - 报名：✅ 已完成（采购已启动）。
 - **v2 重做中（王政淋/Codex）**：按 [`handoff/v2_重做任务书.md`](handoff/v2_重做任务书.md)；本轮只要求可打开的原理图 + PCB 摆位工程 + 坐标 + 布线参考图，实际布线可选；只写死硬约束，具体选型/坐标/叠层由 WZL 决策并说明。
+- **v3 重画准备（2026-12-14）**：v2 已 PASS 但实验室缺件；v3 **只允许用现有元件**，按 [`handoff/v3_重画交接.md`](handoff/v3_重画交接.md)；参考方案 [`handoff/现有元件重画方案_20261214.md`](handoff/现有元件重画方案_20261214.md)；交付入口 [`hardware/schematic/incoming/`](hardware/schematic/incoming/README.md)。
 - **嘉立创互传**：统一 `.epro2`，放 [`hardware/pcb/exchange/`](hardware/pcb/exchange/)；不再用 `.eprj3` 文件夹/zip；命名 `SilentFlow_<内容>_<YYYYMMDD>.epro2`。
 - 团队：李沛阳、王政淋；王政淋重做原理图/PCB/坐标/SVG，李沛阳验收/采购/测试。
 - 旧原理图：v0.1/v0.2/v0.3/v1.1 只读参考；**v1.1 坐标/值不要照抄**。
