@@ -34,7 +34,7 @@ hardware/schematic/SilentFlow_SCH_WZL_v1.0/
 ## 当前状态（2026-12-14）
 
 - **v3 重画准备中**：v2 已 PASS 但实验室缺件；v3 只允许用现有元件，按 [`v3_重画交接.md`](v3_重画交接.md) 执行。
-- **v3 两层板复核**：[`../hardware/pcb/exchange/SilentFlow_v3_2L_20261214.epro2`](../hardware/pcb/exchange/SilentFlow_v3_2L_20261214.epro2)；任务卡 [`PCB布线评审_v3_2L_任务卡.md`](PCB布线评审_v3_2L_任务卡.md) · 报告 [`PCB布线评审_WZL_v3_2L_20261214.md`](PCB布线评审_WZL_v3_2L_20261214.md)；目标两轮内打板。
+- **v3 两层板复核**：[`../hardware/pcb/exchange/SilentFlow_v3_2L_v2_20261214.epro2`](../hardware/pcb/exchange/SilentFlow_v3_2L_v2_20261214.epro2)；任务卡 [`PCB布线评审_v3_2L_v2_任务卡.md`](PCB布线评审_v3_2L_v2_任务卡.md) · 报告 [`PCB布线评审_WZL_v3_2L_v2_20261214.md`](PCB布线评审_WZL_v3_2L_v2_20261214.md)；第 2/2 轮，无 P0 即打板。
 - **v3 参考方案**：[`现有元件重画方案_20261214.md`](现有元件重画方案_20261214.md)（不强制照抄）
 - **v3 技术交接**：[`硬件技术交接_20261214.md`](硬件技术交接_20261214.md)
 - **v3 交付入口**：[`../hardware/schematic/incoming/README.md`](../hardware/schematic/incoming/README.md)
