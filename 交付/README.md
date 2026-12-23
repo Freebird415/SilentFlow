@@ -4,8 +4,9 @@
 
 ## 参赛报告
 
-- [PDF 定稿](报告/SilentFlow_v3_电源设计与实验报告.pdf)
-- [Word 定稿](报告/SilentFlow_v3_电源设计与实验报告.docx)
+- [参赛 PDF 定稿（XeLaTeX）](报告/SilentFlow_v3_电源设计与实验报告.pdf)
+- [ElegantPaper 源码](报告/latex/main.tex) 在报告的 latex 目录连续运行两次 xelatex main.tex 即可生成 main.pdf，图片和原理图使用仓库相对路径。
+- [原 Word 版（排版前存档）](报告/SilentFlow_v3_电源设计与实验报告.docx)
 - 实测采用更换短粗导线后在导线端头直接测得的三档数据。空载为 4.9982 V，0.5 A 为 4.9735 V，1 A 为 4.9484 V。
 - 本次沿用已有 MPSmart 仿真并在图注中标明负载和反馈下臂。仿真中的 1.67 kΩ 等效指示灯支路和实物的 LED 串联 8.3 kΩ 分别记录。
 - 报告初稿、旧图纸和补测单保留为历史资料。

@@ -1,0 +1,215 @@
+\documentclass[lang=cn,11pt]{elegantpaper}
+\usepackage{fancyhdr,tabularx,tikz}
+\geometry{a4paper,left=24mm,right=24mm,top=24mm,bottom=23mm,headheight=16pt,headsep=7mm,footskip=11mm}
+\definecolor{ink}{HTML}{163952}
+\definecolor{sea}{HTML}{006967}
+\hypersetup{pdftitle={SilentFlow 无澜 v3 同步降压电源设计与实验报告},pdfauthor={李沛阳、王政淋},urlcolor=sea,linkcolor=sea}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries\color{sea}}{\thesubsection}{1em}{}
+\titlespacing*{\section}{0pt}{1ex}{1ex}
+\titlespacing*{\subsection}{0pt}{1.65ex}{.65ex}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{SilentFlow}\quad 无澜 v3}
+\fancyhead[R]{\small\color{ink}2026 年“芯生杯”电子设计竞赛\quad 电源赛道}
+\fancyfoot[C]{\small\color{ink}\thepage}
+\captionsetup{hypcap=false,font=small,labelfont={bf,color=sea},labelsep=quad,skip=5pt}
+\setlength\parindent{2em}
+\setlength\parskip{3pt}
+\setlength\tabcolsep{5pt}
+\renewcommand{\arraystretch}{1.32}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\net}[1]{\textsf{\small #1}}
+\newcommand{\core}{\net{VOUT\_CORE}}
+\newcommand{\loadnode}{\net{VOUT\_LOAD}}
+\newcommand{\rtop}{\net{R\_TOP}}
+\newcommand{\cff}{\net{C\_FF}}
+\newcommand{\unitx}[1]{\,\mathrm{#1}}
+\newcommand{\pic}[3]{\begin{center}\includegraphics[width=#1\linewidth]{#2}\captionof{figure}{#3}\end{center}}
+\newenvironment{tbl}[2]{\par\medskip\begingroup\small\captionof{table}{#1}\noindent\tabularx{\linewidth}{#2}\toprule}{\bottomrule\endtabularx\par\endgroup\medskip}
+\newcommand{\pairpic}[2]{\begin{minipage}[t]{.486\linewidth}\centering
+\includegraphics[width=\linewidth]{../../图片/#1}\captionof{figure}{#2}\end{minipage}}
+\raggedbottom
+\begin{document}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{6pt}
+\setlength{\belowdisplayshortskip}{6pt}
+\begin{center}
+{\color{sea}\large\textsc{SilentFlow}\quad 无澜 v3}\par
+\vspace{3mm}
+{\huge\bfseries\color{ink}12 V 转 5 V / 1 A 同步降压电源\\[2.5mm]设计与实验报告}\par
+\vspace{3mm}
+{\large 李沛阳\qquad 王政淋}\par
+{\small 双层板第二版\qquad 2026 年 12 月 23 日}
+\end{center}
+\begin{quotation}\small
+\noindent\textbf{摘要}\quad
+本文研究两级 LC 滤波电源中反馈取样位置对环路稳定性和带载电压的影响。样机采用 MP4420A 同步降压芯片，在 $22\unitx{mm}\times18\unitx{mm}$ 的双层板上集成输入保护、功率级和输出滤波电路。将反馈取样点从第二级电感 L2 之后移至其前端，消除了 $5\unitx{\Omega}$ 负载模型中约 $39\unitx{kHz}$ 的持续振荡，改版模型的相位裕度约为 $57^\circ$。样机从空载到 $1\unitx{A}$ 时，导线端头电压由 $4.9982\unitx{V}$ 降至 $4.9484\unitx{V}$，下降 $49.8\unitx{mV}$。
+\end{quotation}
+\section*{设计概况}
+一级 LC 滤波器将开关节点的脉冲电压转换为直流输出，二级 LC 滤波器进一步衰减纹波。取样位置决定了第二级滤波器是否进入反馈环路，也决定了控制器能否直接补偿 L2 上的直流压降。
+\pic{1}{../../图片/power-path.png}{功率传输与反馈路径。反馈取自 L2 前端，输出接口 J4 位于 L2 后端。}
+\begin{tbl}{样机参数与主要结果}{@{}llY@{}}
+项目 & 参数或结果 & 条件与说明\\\midrule
+硬件 & 双面装配，共 33 件 & 两层铜，板框 $22\unitx{mm}\times18\unitx{mm}$\\
+取样 & 一级输出 \core & \rtop{} 与 \cff{} 接在 L2 之前\\
+环路仿真 & 交越频率约 $13.5\unitx{kHz}$ & 负载 $5\unitx{\Omega}$，反馈下臂 $1.882\unitx{k\Omega}$\\
+带载实测 & $1\unitx{A}$ 时偏差 $-1.032\%$ & 端头电压低于规定下限 $26.6\unitx{mV}$\\
+\end{tbl}
+\noindent\textbf{嘉立创开源工程}\quad \url{https://oshwhub.com/freebird_415/project_lzpjvqon}
+
+工程包含可编辑设计、原理图、物料清单、制造文件和仿真波形。发布版与实物均采用 $8.3\unitx{k\Omega}$ 的 LED 限流电阻。
+\newpage
+\section{电路原理与保护设计}
+输入电源经自恢复保险丝 F1 和 P 沟道 MOS 管 Q1 进入主电路。MP4420A 工作在强制连续导通模式。高侧开关导通时，L1 电流上升，低侧开关导通时电流下降，轻载时可短暂反向。控制器根据 FB 引脚电压调节占空比，使一级输出保持在设定值附近。
+\pic{1}{../../开源/SilentFlow_v3_Schematic.pdf}{样机电路原理图。一级输出为 \core，末级输出为 \loadnode。}
+\begin{tbl}{各功能支路的器件及作用}{@{}lY@{}}
+功能 & 电路设计\\\midrule
+输入保护 & F1 为 $1.5\unitx{A}$ 自恢复保险丝。D1 钳位瞬态电压，Q1 提供反接隔离，D2 限制栅源电压。D1 为单向 TVS，反接时可能正向导通，需核实与 F1 的保护配合。\\
+使能与自举 & R5、R6 的空载分压约为 $2.11\unitx{V}$，实际 EN 电压受引脚电流影响。\net{R\_PG} 将 PG 上拉至 VCC。\net{C\_BST} 为高侧驱动供电，\net{R\_BST} 抑制充电尖峰。\\
+开关节点 & SW 经 L1 向输出传能。$20\unitx{\Omega}$ 电阻与 $220\unitx{pF}$ 电容串联接地，构成抑制振铃的吸收支路，效果需用短地探头确认。\\
+输入与输出 & J2 输入、J4 输出，均为 $2.54\unitx{mm}$ 双针孔，1 脚为正，2 脚接地。输出指示灯 \net{D\_LED} 与 $8.3\unitx{k\Omega}$ 电阻 \net{R\_LED} 串联。\\
+\end{tbl}
+\rtop{} 和 \cff{} 从一级输出取样，\net{R\_BOTTOM} 与 RV1 构成可调下臂。调节 RV1 可改变一级输出的设定值。负载电流越大，取样点至负载端之间的 L2 和连接导体产生的压降越大。
+\newpage
+\section{功率级选型与损耗估算}
+输入电压为 $12\unitx{V}$，目标输出为 $5\unitx{V}$、$1\unitx{A}$，额定功率为 $5\unitx{W}$。依据 MP4420A 数据手册第 4、16 页，取典型开关频率 $f_s=410\unitx{kHz}$，按理想连续导通模式计算。
+\subsection{主电感与一级输出电容}
+主电感取手册建议范围的上限 $L_1=10\unitx{\mu H}$，以减小电流纹波。占空比 $D=V_o/V_{\rm in}\approx41.7\%$，开关周期 $T_s=1/f_s\approx2.44\unitx{\mu s}$。由电感伏秒平衡可得
+\begin{equation}
+\Delta I_{L_1}=\frac{(V_{\rm in}-V_o)D}{L_1 f_s}\approx0.711\unitx A,\qquad
+I_{\rm pk}=I_o+\frac{\Delta I_{L_1}}{2}\approx1.356\unitx A .
+\end{equation}
+电感选型还需校核饱和电流和温升裕量。一级输出端将两颗 $22\unitx{\mu F}$ 电容与一颗 $100\unitx{nF}$ 电容并联。忽略寄生参数，电容充放电引起的电压纹波峰峰值为
+\begin{equation}
+\Delta V_{\rm pp}\approx\frac{\Delta I_{L_1}}{8 f_s C_{\rm eff}}=
+\begin{cases}
+4.92\unitx{mV}, & C_{\rm eff}=44.1\unitx{\mu F},\\
+6.55\unitx{mV}, & C_{\rm eff}=33.1\unitx{\mu F}.
+\end{cases}
+\end{equation}
+后一种情况假设直流偏压使每颗主电容的有效容量降至 $16.5\unitx{\mu F}$。
+\subsection{反馈分压与后级谐振}
+忽略 FB 输入电流，取参考电压典型值 $V_{\rm ref}=0.792\unitx V$，一级输出满足
+\begin{equation}
+V_{\rm core}\approx V_{\rm ref}\left(1+\frac{10\unitx{k\Omega}}{1.8\unitx{k\Omega}+R_{\rm V1}}\right).
+\end{equation}
+目标为 $5\unitx V$ 时，RV1 有效阻值约为 $82\unitx\Omega$。在 $25\,^\circ\mathrm C$ 下，参考电压范围为 $0.780$ 至 $0.804\unitx V$，仅靠标称分压比无法保证 $\pm0.5\%$ 的精度。
+
+二级电感 $L_2=4.7\unitx{\mu H}$。由 $f_0=1/(2\pi\sqrt{L_2 C_2})$，当末级电容从标称 $4.8\unitx{\mu F}$ 降至模型有效值 $3.6\unitx{\mu F}$ 时，谐振频率从 $33.5\unitx{kHz}$ 升至 $38.7\unitx{kHz}$，接近初版的振荡频率。
+\subsection{额定负载下的损耗}
+\begin{tbl}{$1\unitx A$ 工况下的分项损耗估算，$I_{\rm rms}^2=I_o^2+\Delta I_{L_1}^2/12$}{@{}lYr@{}}
+项目 & 计算依据 & 估算值\\\midrule
+L1 铜损 & $I_{\rm rms}^2\times110\unitx{m\Omega}$（模型串联电阻） & $115\unitx{mW}$\\
+L2 铜损 & $I_o^2\times40\unitx{m\Omega}$（模型直流电阻） & $40\unitx{mW}$\\
+指示支路 & $5\unitx V\times(5-2)\unitx V/8.3\unitx{k\Omega}$（假设 LED 压降 $2\unitx V$） & $1.8\unitx{mW}$\\
+开关管导通 & $I_{\rm rms}^2[D\times90+(1-D)\times55]\unitx{m\Omega}$（手册典型值） & $73\unitx{mW}$\\
+吸收支路 & $220\unitx{pF}\times(12\unitx V)^2\times410\unitx{kHz}$（全摆幅） & $13\unitx{mW}$\\
+\end{tbl}
+上述估算未计入开关过渡、磁芯、保护器件和走线损耗，无法据此确定整机效率。
+\newpage
+\section{双层 PCB 布局与装配}
+样机板框为 $22\unitx{mm}\times18\unitx{mm}$。输入保护和主控电路集中在左半部，两级电感位于右半部。将大容量电容和微调电阻 RV1 放在背面，缩短了滤波器件之间的距离。
+\begin{center}
+\pairpic{pcb-top-layout.png}{顶层铜箔与主要器件}\hfill
+\pairpic{pcb-bottom-layout.png}{底层铜箔，沿顶层方向透视}
+\end{center}
+{\small\noindent 图中深蓝、青绿分别表示末级和一级输出，橙色表示 SW，紫红表示反馈，浅蓝表示 GND，金色表示输入路径。两图根据布线工程绘制，省略部分丝印。\par}
+\subsection{换流路径与反馈布线}
+输入旁路电容 \net{C\_IN3} 紧靠 U1 的输入脚，以缩短旁路电容与上下开关之间的换流路径。L1 紧邻 SW 铜区，反馈线从 L1 输出铜区沿下方返回 \rtop{} 和 \cff{}，绕开自举电阻 \net{R\_BST}。
+
+电感区限制铺铜，背面局部地铜连接五颗输出电容。全板共 27 个过孔，其中 17 个接地，5 个连接一级输出，2 个连接末级输出，其余 3 个分属其他网络。输入电容焊盘内有 3 个过孔，手焊时需检查两面是否存在缺锡或桥连。
+\subsection{布局尺寸与制造复核}
+\begin{tbl}{布线工程的几何尺寸与网络连接}{@{}lY@{}}
+检查项 & 复核结果\\\midrule
+器件布局 & 不含 J2、J4 的焊盘外包络约为 $14.57\unitx{mm}\times13.10\unitx{mm}$。计入左侧反馈线后，横向跨度至少为 $15.32\unitx{mm}$。\\
+布线连通 & 保存的铜形中，18 个命名网络各自连通。D2 的 2 脚为空脚，最小异网铜间距约为 $0.152\unitx{mm}$。\\
+取样与装配 & L2 前的 \core{} 接 \rtop{} 与 \cff{} 的 1 脚。L2 后的 \loadnode{} 接 J4 的 1 脚、指示灯支路和末级电容。\\
+\end{tbl}
+赛题答疑将 DC-DC 核心及外围电路限制在 $15\unitx{mm}\times15\unitx{mm}$ 内作为紧凑度满分条件，接口和防反接电路除外。焊盘外包络未覆盖全部走线，单凭这一尺寸无法判定该项得分。
+\newpage
+\renewcommand{\arraystretch}{1.6}
+\section{反馈取样位置对环路稳定性的影响}
+样机选用 MP4420AGJ-Z。依据赛题答疑第 17 行，仿真采用 MPQ4420A 模型。本节与下一节使用 2026 年 12 月 14 日的 MPSmart 9.20 仿真记录。
+\subsection{两种反馈方案的比较}
+初版从 L2 后端取样，控制器能够直接补偿 L2 的直流压降，同时也将二级 LC 的谐振引入闭环。模型在约 $39\unitx{kHz}$ 处出现增益抬升和持续振荡，与第 2 节估算的 $38.7\unitx{kHz}$ 谐振频率接近。
+
+改版将 \rtop{} 和前馈电容 \cff{} 的 1 脚移至 \core{}，控制器只对一级输出取样。二级 LC 仍在功率传输路径中，负载端电压随串联压降变化。
+\begin{tbl}{改变取样位置前后的 MPSmart 仿真结果}{@{}lYY@{}}
+对比工况 & L2 后端取样（初版） & L2 前端取样（现版）\\\midrule
+$1\unitx A$ 环路响应 & 约 $39\unitx{kHz}$ 处增益回升至约 $+2\unitx{dB}$ & 交越频率约 $13.5\unitx{kHz}$，相位裕度约 $57^\circ$\\
+$0.1\unitx A$ 环路响应 & 周期稳态求解未收敛，无法确定相位裕度 & 相位裕度约 $54^\circ$\\
+$1\unitx A$ 启动 & 约 $3.5\unitx{ms}$ 起出现振荡，电压约为 $3.7$ 至 $6.3\unitx V$ & 一级输出约 $5.020\unitx V$，末级输出约 $4.980\unitx V$\\
+稳态纹波 & 振荡状态下无法直接比较正常稳态纹波 & 一级峰峰值约 $6\unitx{mV}$，末级峰峰值低于 $0.1\unitx{mV}$\\
+\end{tbl}
+\subsection{模型条件与反馈下臂设置}
+启动仿真中，输入源在 $0.5$ 至 $2\unitx{ms}$ 内由 $0\unitx V$ 升至 $12\unitx V$，仿真持续至 $6\unitx{ms}$。输入源串联 $0.2\unitx\Omega$，一级电容有效值共 $33.1\unitx{\mu F}$。负载为 $5\unitx\Omega$ 或 $50\unitx\Omega$，另并联 $1.67\unitx{k\Omega}$ 模拟指示支路。实物采用 LED 串联 $8.3\unitx{k\Omega}$ 电阻，支路电流与模型不同。
+
+改版环路仿真在一级输出与反馈上臂之间注入交流信号，扫频范围为 $100\unitx{Hz}$ 至 $200\unitx{kHz}$。交越频率约为 $13.5\unitx{kHz}$，低于手册建议的 $40\unitx{kHz}$。RT 与 \rtop{} 共同影响环路带宽。
+
+在 $5\unitx\Omega$ 负载下，启动模型的反馈下臂为 $1.873\unitx{k\Omega}$，环路模型为 $1.882\unitx{k\Omega}$。由式（3）可知，改变下臂阻值会改变直流设定值，启动电压与相位裕度应分别按各自模型解读。
+\subsection{负载端的电压余量}
+若一级输出保持在 $5.020\unitx V$，则 $1\unitx A$ 电流流过模型中的 $40\unitx{m\Omega}$ 后级电阻时，末级电压为
+\begin{equation}
+V_{\rm load}\approx V_{\rm core}-I_o R_{L_2}=5.020\unitx V-0.040\unitx V=4.980\unitx V .
+\end{equation}
+该值仅高于规定下限 $5\unitx{mV}$。实际电路中的走线压降、接触电阻及温漂都可能耗尽这一余量。
+\newpage
+\renewcommand{\arraystretch}{1.32}
+\section{前端取样方案的仿真波形}
+图 5 至图 8 为 MPSmart 9.20 中的 v3 前端取样方案（Fix A）。模型保留两级 LC 滤波器，电感分别为 $10\unitx{\mu H}$ 和 $4.7\unitx{\mu H}$，前馈电容为 $220\unitx{pF}$。各图括号内依次列出负载电阻和反馈下臂阻值。
+\begin{center}
+\pairpic{v3仿真原图/fig5_v3_1A_startup_clean.png}{满载启动电流与输出（$5\unitx\Omega$，$1.873\unitx{k\Omega}$）}\hfill
+\pairpic{v3仿真原图/fig6_v3_0p1A_sw_bst_clean.png}{SW 与自举电压（$50\unitx\Omega$，$1.882\unitx{k\Omega}$）}
+\par\medskip
+\pairpic{v3仿真原图/fig7_v3_1A_steady_il_vout_clean.png}{L1 电流与两级输出（$5\unitx\Omega$，$1.882\unitx{k\Omega}$）}\hfill
+\pairpic{v3仿真原图/fig8_v3_1A_bode_clean.png}{环路波特图（$5\unitx\Omega$，$1.882\unitx{k\Omega}$）}
+\end{center}
+\subsection{开关周期与电感电流}
+图 5 中两级输出随软启动上升，一级约为 $5.020\unitx V$，末级约为 $4.980\unitx V$。图 6 中 SW 在约 $0$ 至 $12\unitx V$ 间切换，自举节点电压约为 $4.9$ 至 $17.0\unitx V$。
+
+按 $41.7\%$ 的占空比和 $2.44\unitx{\mu s}$ 的周期估算，高侧导通约 $1.02\unitx{\mu s}$，L1 电流上升约 $0.71\unitx A$。图 7 中电流约为 $0.64$ 至 $1.36\unitx A$，与式（1）的估算吻合。
+\subsection{环路增益与相位裕度}
+图 8 的增益曲线在约 $13.5\unitx{kHz}$ 处穿越 $0\unitx{dB}$，相位裕度约为 $57^\circ$。在接近二级谐振频率的 $40\unitx{kHz}$ 附近，环路增益已低于 $0\unitx{dB}$，与前端取样模型的启动波形一致。
+\newpage
+\section{带载实验与输出压降}
+更换短粗导线后，在导线端头直接测量直流输出电压。以 $5.000\unitx V$ 为基准，按赛题规定的 $\pm0.5\%$ 计算，允许范围为 $4.975$ 至 $5.025\unitx V$。
+\begin{center}
+\begin{tikzpicture}[x=11.6cm,y=.058cm,font=\small]
+\fill[sea!10](-.045,35) rectangle (1.045,85);
+\foreach \y/\v in {10/4.950,35/4.975,60/5.000,85/5.025}{
+\draw[ink!23](-.045,\y) --(1.045,\y);
+\node[left] at (-.045,\y) {\v};}
+\draw[ink](-.045,92) |- (1.045,0);
+\node[rotate=90] at (-.19,46){端头电压（V）};
+\node[sea] at (.50,73){允许范围 $5.000\unitx V\pm0.5\%$};
+\foreach \x/\v in {0/0,0.5/0.5,1/1.0}{
+\draw[ink](\x,0)--++(0,-1.3)node[below]{\v};}
+\node at (.5,-17){负载电流（A）};
+\draw[ink,thick](0,58.2)--(.5,33.5)--(1,8.4);
+\foreach \x/\y/\v in {0/58.2/4.9982,.5/33.5/4.9735,1/8.4/4.9484}{
+\fill[sea](\x,\y)circle(2.5pt);
+\node[above,ink] at (\x,\y+1){$\v$};}
+\end{tikzpicture}
+\captionof{figure}{导线端头直流电压与负载电流的关系。实心点为实测值，连线仅表示变化趋势。}
+\end{center}
+\begin{tbl}{三档负载下的直流输出电压及相对偏差}{@{}lrr@{\qquad}Y@{}}
+负载 & 端头电压 & 相对 $5\unitx V$ 偏差 & 与允许范围的比较\\\midrule
+空载 & $4.9982\unitx V$ & $-0.036\%$ & 在允许范围内\\
+$0.5\unitx A$ & $4.9735\unitx V$ & $-0.530\%$ & 低于下限 $1.5\unitx{mV}$\\
+$1\unitx A$ & $4.9484\unitx V$ & $-1.032\%$ & 低于下限 $26.6\unitx{mV}$\\
+\end{tbl}
+\subsection{输出电压随负载的变化}
+从空载到 $0.5\unitx A$，端头电压降低 $24.7\unitx{mV}$。从 $0.5\unitx A$ 到 $1\unitx A$，电压又降低 $25.1\unitx{mV}$。两段变化量接近，以空载与满载之差计算压降对电流的平均斜率，得到
+\begin{equation}
+R_{\rm eq}=\frac{V(0)-V(1\unitx A)}{1\unitx A-0\unitx A}
+=\frac{4.9982\unitx V-4.9484\unitx V}{1\unitx A}=49.8\unitx{m\Omega}.
+\end{equation}
+这一斜率反映了闭环调节与整条输出路径的综合表现。仅凭导线端头电压，无法分离一级输出变化、L2、铜箔、接点和导线各自的贡献，因此不能将该值直接作为 L2 的直流电阻。
+\subsection{结论与改进方向}
+将反馈取样点移至 L2 前端改善了仿真模型的环路稳定性，但控制器无法直接补偿取样点之后的压降。样机空载电压在允许范围内，$0.5\unitx A$ 和 $1\unitx A$ 时均低于下限。后续改版可优先降低二级电感及输出路径的串联电阻，并复核反馈走线与地回流路径。
+\par\medskip
+{\small\noindent\textbf{资料依据}\quad 2026 年“芯生杯”电源赛道赛题及答疑、MP4420A 数据手册 Rev.~1.0、MPSmart 9.20 仿真记录、v3 双层板第二版工程及三档导线端头实测记录。\par}
+\end{document}
+
