@@ -105,6 +105,7 @@ REQUIRED = [
     "handoff/硬件技术交接_20261214.md",
     "handoff/现有元件重画方案_20261214.md",
     "handoff/v3_重画交接.md",
+    "handoff/CODEX_当前状态与待办_20261223.md",
     "handoff/PCB布线评审_v3_2L_任务卡.md",
     "handoff/PCB布线评审_WZL_v3_2L_20261214.md",
     "handoff/PCB布线评审_v3_2L_v2_任务卡.md",
