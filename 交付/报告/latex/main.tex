@@ -3,17 +3,17 @@
 \geometry{a4paper,left=24mm,right=24mm,top=24mm,bottom=23mm,headheight=16pt,headsep=7mm,footskip=11mm}
 \definecolor{ink}{HTML}{163952}
 \definecolor{sea}{HTML}{006967}
-\hypersetup{pdftitle={SilentFlow 无澜 v3 同步降压电源设计与实验报告},pdfauthor={李沛阳、王政淋},urlcolor=sea,linkcolor=sea}
+\hypersetup{pdftitle={SilentFlow 无澜 v3 同步降压电源设计与实验报告},pdfauthor={李沛阳、王政淋},urlcolor=black,linkcolor=black}
 \usepackage{titlesec}
-\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection}{1em}{}
-\titleformat{\subsection}{\large\bfseries\color{sea}}{\thesubsection}{1em}{}
+\titleformat{\section}{\Large\bfseries\color{black}}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries\color{black}}{\thesubsection}{1em}{}
 \titlespacing*{\section}{0pt}{1ex}{1ex}
 \titlespacing*{\subsection}{0pt}{1.65ex}{.65ex}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small\color{ink}\textsc{SilentFlow}\quad 无澜 v3}
-\fancyhead[R]{\small\color{ink}2026 年“芯生杯”电子设计竞赛\quad 电源赛道}
-\fancyfoot[C]{\small\color{ink}\thepage}
-\captionsetup{hypcap=false,font=small,labelfont={bf,color=sea},labelsep=quad,skip=5pt}
+\fancyhead[L]{\small\color{black}\textsc{SilentFlow}\quad 无澜 v3}
+\fancyhead[R]{\small\color{black}2026 年“芯生杯”电子设计竞赛\quad 电源赛道}
+\fancyfoot[C]{\small\color{black}\thepage}
+\captionsetup{hypcap=false,font=small,labelfont={bf,color=black},labelsep=quad,skip=5pt}
 \setlength\parindent{2em}
 \setlength\parskip{3pt}
 \setlength\tabcolsep{5pt}
@@ -36,9 +36,9 @@
 \setlength{\abovedisplayshortskip}{6pt}
 \setlength{\belowdisplayshortskip}{6pt}
 \begin{center}
-{\color{sea}\large\textsc{SilentFlow}\quad 无澜 v3}\par
+{\color{black}\large\textsc{SilentFlow}\quad 无澜 v3}\par
 \vspace{3mm}
-{\huge\bfseries\color{ink}12 V 转 5 V / 1 A 同步降压电源\\[2.5mm]设计与实验报告}\par
+{\huge\bfseries\color{black}12 V 转 5 V / 1 A 同步降压电源\\[2.5mm]设计与实验报告}\par
 \vspace{3mm}
 {\large 李沛阳\qquad 王政淋}\par
 {\small 双层板第二版\qquad 2026 年 12 月 23 日}
@@ -183,14 +183,14 @@ V_{\rm load}\approx V_{\rm core}-I_o R_{L_2}=5.020\unitx V-0.040\unitx V=4.980\u
 \node[left] at (-.045,\y) {\v};}
 \draw[ink](-.045,92) |- (1.045,0);
 \node[rotate=90] at (-.19,46){端头电压（V）};
-\node[sea] at (.50,73){允许范围 $5.000\unitx V\pm0.5\%$};
+\node[black] at (.50,73){允许范围 $5.000\unitx V\pm0.5\%$};
 \foreach \x/\v in {0/0,0.5/0.5,1/1.0}{
-\draw[ink](\x,0)--++(0,-1.3)node[below]{\v};}
+\draw[ink](\x,0)--++(0,-1.3)node[below,black]{\v};}
 \node at (.5,-17){负载电流（A）};
 \draw[ink,thick](0,58.2)--(.5,33.5)--(1,8.4);
 \foreach \x/\y/\v in {0/58.2/4.9982,.5/33.5/4.9735,1/8.4/4.9484}{
 \fill[sea](\x,\y)circle(2.5pt);
-\node[above,ink] at (\x,\y+1){$\v$};}
+\node[above,black] at (\x,\y+1){$\v$};}
 \end{tikzpicture}
 \captionof{figure}{导线端头直流电压与负载电流的关系。实心点为实测值，连线仅表示变化趋势。}
 \end{center}
