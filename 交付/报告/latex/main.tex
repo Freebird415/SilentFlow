@@ -3,7 +3,7 @@
 \geometry{a4paper,left=24mm,right=24mm,top=24mm,bottom=23mm,headheight=16pt,headsep=7mm,footskip=11mm}
 \definecolor{ink}{HTML}{163952}
 \definecolor{sea}{HTML}{006967}
-\hypersetup{pdftitle={SilentFlow 无澜 v3 同步降压电源设计与实验报告},pdfauthor={李沛阳、王政淋},urlcolor=black,linkcolor=black}
+\hypersetup{pdftitle={SilentFlow 无澜 v3 同步降压电源设计与实验报告},pdfauthor={李沛阳、王政淋},linktoc=all,urlcolor=black,linkcolor=black}
 \usepackage{titlesec}
 \titleformat{\section}{\Large\bfseries\color{black}}{\thesection}{1em}{}
 \titleformat{\subsection}{\large\bfseries\color{black}}{\thesubsection}{1em}{}
@@ -12,6 +12,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\color{black}\textsc{SilentFlow}\quad 无澜 v3}
 \fancyhead[R]{\small\color{black}2026 年“芯生杯”电子设计竞赛\quad 电源赛道}
+\fancyfoot[R]{\small\ifnum\value{page}=2\else\hyperlink{contents}{返回目录}\fi}
 \fancyfoot[C]{\small\color{black}\thepage}
 \captionsetup{hypcap=false,font=small,labelfont={bf,color=black},labelsep=quad,skip=5pt}
 \setlength\parindent{2em}
@@ -41,11 +42,11 @@
 {\huge\bfseries\color{black}12 V 转 5 V / 1 A 同步降压电源\\[2.5mm]设计与实验报告}\par
 \vspace{3mm}
 {\large 李沛阳\qquad 王政淋}\par
-{\small 双层板第二版\qquad 2026 年 12 月 23 日}
+{\small 2026 年 12 月 23 日}
 \end{center}
 \begin{quotation}\small
 \noindent\textbf{摘要}\quad
-本文研究两级 LC 滤波电源中反馈取样位置对环路稳定性和带载电压的影响。样机采用 MP4420A 同步降压芯片，在 $22\unitx{mm}\times18\unitx{mm}$ 的双层板上集成输入保护、功率级和输出滤波电路。将反馈取样点从第二级电感 L2 之后移至其前端，消除了 $5\unitx{\Omega}$ 负载模型中约 $39\unitx{kHz}$ 的持续振荡，改版模型的相位裕度约为 $57^\circ$。样机从空载到 $1\unitx{A}$ 时，导线端头电压由 $4.9982\unitx{V}$ 降至 $4.9484\unitx{V}$，下降 $49.8\unitx{mV}$。
+本文研究两级 LC 滤波电源中反馈取样位置对环路稳定性和带载电压的影响。样机采用 MP4420A 同步降压芯片，在 $22\unitx{mm}\times18\unitx{mm}$ 的双层板上集成输入保护、功率级和输出滤波电路。将反馈取样点从第二级电感 L2 之后移至其前端，消除了 $5\unitx{\Omega}$ 负载模型中约 $39\unitx{kHz}$ 的持续振荡，改版模型的相位裕度约为 $57^\circ$。空载下经 64 次平均，一级与二级输出纹波峰峰值分别约为 $43\unitx{mV}$ 和 $14\unitx{mV}$。样机从空载到 $1\unitx{A}$ 时，导线端头电压由 $4.9982\unitx{V}$ 降至 $4.9484\unitx{V}$，下降 $49.8\unitx{mV}$。
 \end{quotation}
 \section*{设计概况}
 一级 LC 滤波器将开关节点的脉冲电压转换为直流输出，二级 LC 滤波器进一步衰减纹波。取样位置决定了第二级滤波器是否进入反馈环路，也决定了控制器能否直接补偿 L2 上的直流压降。
@@ -60,6 +61,15 @@
 \noindent\textbf{嘉立创开源工程}\quad \url{https://oshwhub.com/freebird_415/project_lzpjvqon}
 
 工程包含可编辑设计、原理图、物料清单、制造文件和仿真波形。发布版与实物均采用 $8.3\unitx{k\Omega}$ 的 LED 限流电阻。
+\newpage
+\hypertarget{contents}{}
+\pdfbookmark[1]{目录}{tocpage}
+\renewcommand{\contentsname}{目\quad 录}
+\setcounter{tocdepth}{2}
+\begingroup
+\setlength{\parskip}{1pt}
+\tableofcontents
+\endgroup
 \newpage
 \section{电路原理与保护设计}
 输入电源经自恢复保险丝 F1 和 P 沟道 MOS 管 Q1 进入主电路。MP4420A 工作在强制连续导通模式。高侧开关导通时，L1 电流上升，低侧开关导通时电流下降，轻载时可短暂反向。控制器根据 FB 引脚电压调节占空比，使一级输出保持在设定值附近。
@@ -155,6 +165,8 @@ $1\unitx A$ 启动 & 约 $3.5\unitx{ms}$ 起出现振荡，电压约为 $3.7$ �
 V_{\rm load}\approx V_{\rm core}-I_o R_{L_2}=5.020\unitx V-0.040\unitx V=4.980\unitx V .
 \end{equation}
 该值仅高于规定下限 $5\unitx{mV}$。实际电路中的走线压降、接触电阻及温漂都可能耗尽这一余量。
+
+若 LED 正向压降为 $2\unitx V$，限流电阻从 $1\unitx{k\Omega}$ 增至 $8.3\unitx{k\Omega}$ 后，支路电流由 $3.00$ 降至约 $0.36\unitx{mA}$。按 L2 的模型电阻估算，压降仅减少约 $0.11\unitx{mV}$，主要收益是降低指示灯功耗。
 \newpage
 \renewcommand{\arraystretch}{1.32}
 \section{前端取样方案的仿真波形}
@@ -173,8 +185,54 @@ V_{\rm load}\approx V_{\rm core}-I_o R_{L_2}=5.020\unitx V-0.040\unitx V=4.980\u
 \subsection{环路增益与相位裕度}
 图 8 的增益曲线在约 $13.5\unitx{kHz}$ 处穿越 $0\unitx{dB}$，相位裕度约为 $57^\circ$。在接近二级谐振频率的 $40\unitx{kHz}$ 附近，环路增益已低于 $0\unitx{dB}$，与前端取样模型的启动波形一致。
 \newpage
+\section{两级滤波的空载纹波实测}
+外部负载断开时，分别测量 L2 前的 \core{} 和 L2 后的 \loadnode{} 相对地的电压变化。两次采集均使用示波器 CH1，垂直刻度为 $10\unitx{mV/div}$，时基为 $500\unitx{ns/div}$，平均次数为 64。下图保留示波器屏幕上的原始读数。
+\begin{center}
+\pairpic{示波器/core.jpeg}{一级输出对地电压，L2 前端}\hfill
+\pairpic{示波器/load.jpeg}{二级输出对地电压，L2 后端}
+\end{center}
+\subsection{峰峰值与波形变化}
+\begin{tbl}{同一时基下两处测点的空载波形对比}{@{}lllY@{}}
+测点 & 峰峰值 & 屏显频率 & 波形特征\\\midrule
+一级输出 & 约 $43\unitx{mV}$ & 约 $416\unitx{kHz}$ & 上升沿和下降沿陡峭，边沿附近可见振铃\\
+二级输出 & 约 $14\unitx{mV}$ & 约 $417\unitx{kHz}$ & 周期性起伏较平滑，波峰附近仍有小幅振荡\\
+\end{tbl}
+两图中相邻波峰相隔约 4.8 格，对应周期约 $2.4\unitx{\mu s}$，接近第 2 节估算的开关周期 $2.44\unitx{\mu s}$。两处的重复频率基本一致，差别主要体现在幅值和边沿形状。按记录中的近似峰峰值计算，
+\begin{equation}
+\frac{V_{\rm pp,load}}{V_{\rm pp,core}}\approx\frac{14}{43}\approx 0.33 .
+\end{equation}
+二级输出的峰峰值约为一级的三分之一，且陡峭的边沿明显减弱。这与二级 LC 对高频分量的滤波作用相符。两幅图分次采集，且波形含有多种频率成分，因此该比值只能描述本次空载测量，不能直接当作某一频率下的滤波器增益。
+\subsection{实测与仿真的差异}
+第 2 节的 $4.92$ 至 $6.55\unitx{mV}$ 只估算了一级电容充放电产生的纹波。实际电容的等效串联电阻会引入与电流变化相关的压降，寄生电感则使快速电流变化在边沿产生额外电压。探头与地线围成的回路也可能拾取开关干扰。
+
+第 4 节的仿真记录给出一级约 $6\unitx{mV}$、末级低于 $0.1\unitx{mV}$ 的峰峰值。仿真负载、输出支路和实物测量回路均有差异。要判断示波器显示的尖峰有多少来自测量过程，我们对探头接法和采集设置做了两组对照。
+\newpage
+\section{测量回路与开关干扰}
+\subsection{探头短接与同点接地对照}
+将探头地夹直接夹在探钩上，使两端短接，再让地线围成的回路套住电源板。此时探头两端没有跨接输出端子，屏幕上仍可见周期性方波。图 12 的通道倍率误设为 $10\times$，按现场记录修正后峰峰值约为 $55\unitx{mV}$。
+\begin{center}
+\begin{minipage}[t]{.365\linewidth}\centering
+\includegraphics[height=50mm]{../../图片/示波器/loop.png}
+\captionof{figure}{地线与探钩短接形成回路}\end{minipage}\hfill
+\begin{minipage}[t]{.615\linewidth}\centering
+\includegraphics[height=50mm]{../../图片/示波器/pickup.jpeg}
+\captionof{figure}{短接回路拾取的信号，屏显倍率未修正}\end{minipage}
+\end{center}
+短接回路中的信号已大于图 10 的读数，说明探头布置足以影响毫伏级测量。短接时的回路面积和方向与测量输出时不同，不能将 $55\unitx{mV}$ 作为固定误差从输出波形中扣除。
+
+将探钩和地夹都接到输出引出线的同一个地端后，图 13 中仍可见一次短促的衰减振荡。这提示测量回路也可能引入干扰，单次振铃不足以判定电源环路发生持续振荡。
+\begin{center}
+\pairpic{示波器/ground.jpeg}{同一接地点上的局部振铃}\hfill
+\pairpic{示波器/noise.jpeg}{减少平均次数后出现的尖峰与波形展宽}
+\end{center}
+\subsection{平均次数与引线布置}
+测试时曾用约 $30\unitx{cm}$ 的双绞引线将探头移离开关区。双绞有助于减小引线的回路面积，但探头地线仍有自身的回路。图 14 中，周期波形上叠加了许多位置和幅度不一的尖峰，双绞引线也未能消除这类干扰。
+
+64 次平均会减弱与触发不同步的分量，也可能保留与开关同步的拾取信号。因此图 9、图 10 适合比较重复波形，不能据此推断单次采集的最大尖峰。后续可在输出电容两端用短接地弹簧取样，固定带宽和触发条件，对照单次与平均波形。
+\newpage
+
 \section{带载实验与输出压降}
-更换短粗导线后，在导线端头直接测量直流输出电压。以 $5.000\unitx V$ 为基准，按赛题规定的 $\pm0.5\%$ 计算，允许范围为 $4.975$ 至 $5.025\unitx V$。
+为减小排针接触电阻和杜邦线串联电阻引起的压降，将输入、输出改为短粗导线直接焊接到焊盘，并拆除临时测量引线。在导线端头测量直流电压，$1\unitx A$ 工况采用电子负载恒流模式。以 $5.000\unitx V$ 为基准，按赛题规定的 $\pm0.5\%$ 计算，允许范围为 $4.975$ 至 $5.025\unitx V$。
 \begin{center}
 \begin{tikzpicture}[x=11.6cm,y=.047cm,font=\small]
 \fill[sea!10](-.045,35) rectangle (1.045,85);
