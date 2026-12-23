@@ -35,7 +35,8 @@ SilentFlow_PCB_2L_routed_20261210.epro2
 
 | 文件 | 内容 | 来源 |
 |---|---|---|
-| `SilentFlow_v3_2L_v2_20261214.epro2` | **v3 两层板 v2**：采样改 VOUT_CORE；盘中孔/铺铜按说明调整；待 WZL 第 2/2 轮复核 | 2026-12-14 |
+| [SilentFlow_v3_2L_v2_final_20261223.epro2](SilentFlow_v3_2L_v2_final_20261223.epro2) | **v3 两层板 v2 最终工程**：R_LED 为 8.3 kΩ，反馈取自 VOUT_CORE。按实物配置归档。 | 2026-12-23 |
+| `SilentFlow_v3_2L_v2_20261214.epro2` | v3 两层板 v2 评审版（历史归档）：R_LED 为 1 kΩ，反馈取自 VOUT_CORE。 | 2026-12-14 |
 | `SilentFlow_v3_2L_20261214.epro2` | v3 两层板 v1（第 1 轮复核对象，历史归档） | 2026-12-14 |
 | `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10_v2.epro2` | 修改后 v2（历史归档） | 2026-12-10 |
 | `ProPrj_SilentFlow_PCB_WZL_v2_2026-12-10_fixed.epro2` | 修改后 v1（P0 修正版，历史归档） | 2026-12-10 |
